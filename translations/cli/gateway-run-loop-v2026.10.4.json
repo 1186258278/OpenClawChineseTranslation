@@ -2,6 +2,6 @@
   "file": "src/cli/gateway-cli/run-loop-signals.ts",
   "description": "网关授权重启意图读取警告汉化（v2026.10.4）",
   "replacements": {
-    "`Restart intent could not be read; continuing the authorized local restart: ${formatErrorMessage(error)}`": "`无法读取重启意图；继续执行已授权的本地重启：${formatErrorMessage(error)}`"
+    "`Handling SIGUSR2 without stored restart intent: ${formatErrorMessage(error)}`": "`未找到已存储的重启意图，正在处理 SIGUSR2：${formatErrorMessage(error)}`"
   }
 }
