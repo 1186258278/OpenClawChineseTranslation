@@ -8,7 +8,6 @@
     "\"Guest mode is on. Guest replies use the configured repository restrictions and limits.\"": "\"访客模式已开启。访客回复遵循已配置的仓库限制与额度。\"",
     "\"Guest mode is off. Only maintainers can receive replies.\"": "\"访客模式已关闭，仅维护者可以收到回复。\"",
     "\"The request failed. Try again.\"": "\"请求失败，请重试。\"",
-    ">X replies<": ">X 回复<",
     ">Choose whose mentions the bot can answer publicly.<": ">选择机器人可以公开回复哪些用户的提及。<",
     ">Connect to the Gateway to manage X replies.<": ">连接网关后可管理 X 回复。<",
     ">Administrator access is required to manage X replies.<": ">管理 X 回复需要管理员权限。<",
