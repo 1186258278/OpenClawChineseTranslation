@@ -67,7 +67,7 @@ async function panel(models, selected = "auto") {
 }
 
 const ciyapiModels = [
-  "MiniMax-M2.7", "MiniMax-M3", "other-model", "MiniMax-M3.1-Flash",
+  "MiniMax-M2.7", "MiniMax-M4", "MiniMax-M3", "other-model", "MiniMax-M3.1-Flash",
   "MiniMax-M2.5-highspeed", "abab6.5-chat", "minimax/speech-2.8-hd",
 ].map(id => ({ id }));
 
@@ -75,7 +75,7 @@ test("CiyAPI refresh offers advertised current models in order and serializes th
   const app = await panel(ciyapiModels);
   await app.fetchCiyapiModels();
   const select = app.element("ciyapi-model-select");
-  assert.deepEqual(select.options.filter(id => id.startsWith("MiniMax")), ["MiniMax-M3.1-Flash", "MiniMax-M3"]);
+  assert.deepEqual(select.options.filter(id => id.startsWith("MiniMax")), ["MiniMax-M3.1-Flash", "MiniMax-M4", "MiniMax-M3"]);
   assert.ok(select.options.includes("other-model"));
   assert.ok(select.options.includes("minimax/speech-2.8-hd"));
   assert.ok(!select.options.includes("abab6.5-chat"));
@@ -88,7 +88,7 @@ test("CiyAPI refresh offers advertised current models in order and serializes th
   assert.equal(JSON.parse(request.body).model, "auto");
 });
 
-for (const selected of ["MiniMax-M3.1-Flash", "MiniMax-M3", "MiniMax-M2.7", "custom-private-model"]) {
+for (const selected of ["MiniMax-M3.1-Flash", "MiniMax-M4", "MiniMax-M3", "MiniMax-M2.7", "custom-private-model"]) {
   test(`CiyAPI preserves ${selected} across refresh and at the HTTP boundary`, async () => {
     const app = await panel(ciyapiModels, selected);
     await app.fetchCiyapiModels();
@@ -129,13 +129,13 @@ for (const [api, suffix] of [["/v1/chat/completions", "/chat/completions"], ["/v
   test(`Gateway picker preserves explicit legacy model and ${api} request protocol`, async () => {
     const legacy = "minimax/minimax-m2.7";
     const app = await panel([
-      ssyModel(legacy, api), ssyModel("minimax/minimax-m3"),
+      ssyModel(legacy, api), ssyModel("minimax/minimax-m3"), ssyModel("minimax/minimax-m4"),
       ssyModel("minimax/minimax-m3.1-flash"), ssyModel("other-model"),
     ]);
     app.ssyModelState.llmModels = await app.fetchSsyLlmModels("offline-fixture");
     app.renderQuickModelOptions(legacy);
     assert.deepEqual(app.element("ssy-model-select").options.filter(id => id.startsWith("minimax/")), [
-      "minimax/minimax-m3.1-flash", "minimax/minimax-m3",
+      "minimax/minimax-m3.1-flash", "minimax/minimax-m4", "minimax/minimax-m3",
     ]);
     assert.equal(app.element("ssy-model-select").value, "__custom__");
     assert.equal(app.element("ssy-custom-model").value, legacy);
@@ -151,9 +151,9 @@ for (const [api, suffix] of [["/v1/chat/completions", "/chat/completions"], ["/v
   });
 }
 
-for (const selected of ["minimax/minimax-m3", "custom-private-model", "openai/gpt-4.1-nano"]) {
+for (const selected of ["minimax/minimax-m4", "minimax/minimax-m3", "custom-private-model", "openai/gpt-4.1-nano"]) {
   test(`Gateway sends the selected ${selected} without replacement`, async () => {
-    const app = await panel([ssyModel("minimax/minimax-m3"), ssyModel("openai/gpt-4.1-nano")]);
+    const app = await panel([ssyModel("minimax/minimax-m4"), ssyModel("minimax/minimax-m3"), ssyModel("openai/gpt-4.1-nano")]);
     app.ssyModelState.llmModels = await app.fetchSsyLlmModels("offline-fixture");
     app.renderQuickModelOptions(selected);
     assert.ok(!app.element("ssy-model-select").options.includes("minimax/minimax-m3.1-flash"));
@@ -162,10 +162,12 @@ for (const selected of ["minimax/minimax-m3", "custom-private-model", "openai/gp
   });
 }
 
-test("Bundled catalogs avoid unverified routes and use gateway M3 limits", () => {
+test("Bundled catalogs avoid unverified routes and use gateway model limits", () => {
   assert.equal(buildCiyapiProvider().models.some(model => /minimax/i.test(model.id)), false);
   const models = buildShengsuanyunProvider().models;
   assert.deepEqual(models.filter(model => /minimax/i.test(model.id)), [{
+    id: "minimax/minimax-m4", name: "MiniMax M4", contextWindow: 1000000, maxTokens: 524000,
+  }, {
     id: "minimax/minimax-m3", name: "MiniMax M3", contextWindow: 1000000, maxTokens: 81920,
   }]);
 });

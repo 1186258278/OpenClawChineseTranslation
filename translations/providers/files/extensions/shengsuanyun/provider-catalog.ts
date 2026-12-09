@@ -8,6 +8,12 @@ export function buildShengsuanyunProvider(): ModelProviderConfig {
     api: "openai-completions",
     models: [
       {
+        id: "minimax/minimax-m4",
+        name: "MiniMax M4",
+        contextWindow: 1000000,
+        maxTokens: 524000,
+      },
+      {
         id: "minimax/minimax-m3",
         name: "MiniMax M3",
         contextWindow: 1000000,

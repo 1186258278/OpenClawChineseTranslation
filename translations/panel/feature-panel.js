@@ -301,7 +301,7 @@
   // A current ID is eligible only when the gateway actually advertises it.
   function currentMiniMaxTextChoices(models) {
     const modelName = model => model.id.split('/').pop().toLowerCase();
-    const current = ['minimax-m3.1-flash', 'minimax-m3'];
+    const current = ['minimax-m3.1-flash', 'minimax-m4', 'minimax-m3'];
     const rank = model => {
       const index = current.indexOf(modelName(model));
       return index < 0 ? current.length : index;
