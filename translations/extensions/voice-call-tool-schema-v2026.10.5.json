@@ -8,7 +8,6 @@
     "description: \"Message to speak\"": "description: \"要朗读的消息\"",
     "description: \"Call SID\"": "description: \"通话 SID\"",
     "description: \"Optional intro message\"": "description: \"可选开场消息\"",
-    "description: \"OpenClaw session key for the call\"": "description: \"此通话的 OpenClaw 会话键\"",
     "description: \"DTMF digits to play before connect\"": "description: \"接通前播放的 DTMF 数字\"",
     "description: \"Exact active call ID\"": "description: \"当前通话的准确 ID\"",
     "description: \"Owner instruction for the live call\"": "description: \"通话所有者对当前通话的指令\"",

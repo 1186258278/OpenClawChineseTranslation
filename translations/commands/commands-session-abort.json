@@ -2,7 +2,6 @@
   "file": "src/auto-reply/reply/abort.ts",
   "description": "会话中止命令翻译",
   "replacements": {
-    "const label = stoppedSubagents === 1 ? \"sub-agent\" : \"sub-agents\";": "const label = \"子代理\";",
     "` Cancellation was incomplete for ${failedSubagents} sub-agent${failedSubagents === 1 ? \"\" : \"s\"}. Retry /stop.`": "` ${failedSubagents} 个子代理取消不完整。请重试 /stop。`",
     "\"Agent reply is already finalizing and can no longer be aborted.\"": "\"代理回复已进入最终输出阶段，无法再中止。\"",
     "\"⚙️ Agent was aborted.\"": "\"⚙️ 代理已中止。\""

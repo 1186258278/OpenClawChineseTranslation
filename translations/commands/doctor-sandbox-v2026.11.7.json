@@ -2,7 +2,7 @@
   "file": "src/commands/doctor-sandbox.ts",
   "description": "沙箱镜像 Doctor 提示（v2026.11.7）",
   "replacements": {
-    "Unable to locate ${scriptRel}. Run it from the repo root.": "找不到 ${scriptRel}。请在仓库根目录运行。",
+    "Unable to locate ${scriptRel} in this OpenClaw installation. Run it from a trusted source checkout.": "在此 OpenClaw 安装中找不到 ${scriptRel}。请从可信的源代码检出目录运行。",
     "Running ${scriptRel}...": "正在运行 ${scriptRel}……",
     "Completed ${scriptRel}.": "已完成 ${scriptRel}。",
     "Run ${formatCliCommand(\"openclaw doctor --fix\")} to build it with ${params.buildScript}.": "运行 ${formatCliCommand(\"openclaw doctor --fix\")}，使用 ${params.buildScript} 构建。",

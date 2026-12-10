@@ -2,7 +2,7 @@
   "file": "extensions/workboard/browser/i18n/locales/en.ts",
   "description": "任务看板本次新增操作的英文回退文案",
   "replacements": {
-    "\"Workboard could not load. Check your connection and reload this page.\"": "\"任务看板加载失败。请检查连接并重新加载页面。\"",
+    "\"Couldn’t load Workboard. Reload this page.\"": "\"任务看板加载失败。请重新加载页面。\"",
     "\"Pin to sidebar\"": "\"固定到侧栏\"",
     "\"Unpin from sidebar\"": "\"取消固定到侧栏\"",
     "\"Delete board…\"": "\"删除看板…\"",

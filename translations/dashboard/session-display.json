@@ -1,7 +1,5 @@
 {
   "file": "ui/src/lib/session-display.ts",
   "description": "会话显示名解析（主会话/子代理/定时任务）",
-  "replacements": {
-    "\"Cron Job:\"": "\"定时任务:\""
-  }
+  "replacements": {}
 }
