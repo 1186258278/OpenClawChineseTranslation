@@ -201,6 +201,9 @@ jobs:
           # 不再依赖旧汉化 runner 已移除的模块导出或吞掉内部 stderr。
           pnpm config:schema:gen
           pnpm config:channels:gen
+          # Stable tags can carry a stale generated launcher asset; regenerate it
+          # before build:package so the upstream runtime asset check is reproducible.
+          pnpm runtime:scripts:gen
 
       - name: 构建 OpenClaw
         working-directory: openclaw
