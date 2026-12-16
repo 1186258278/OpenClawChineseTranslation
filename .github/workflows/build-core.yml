@@ -482,9 +482,15 @@ jobs:
             const result = spawnSync(
               "npm",
               ["pack", "--ignore-scripts", "--json", "--pack-destination", destination],
-              { cwd: directory, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] },
+              {
+                cwd: directory,
+                encoding: "utf8",
+                stdio: ["ignore", "pipe", "pipe"],
+                maxBuffer: 64 * 1024 * 1024,
+              },
             );
             if (result.status !== 0) {
+              if (result.error) process.stderr.write(`${result.error.message}\n`);
               process.stderr.write(result.stderr ?? "");
               process.exit(result.status ?? 1);
             }
