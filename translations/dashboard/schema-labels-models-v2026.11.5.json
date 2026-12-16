@@ -67,6 +67,7 @@
     "  \"models.providers.*.models[].mediaInput.image.tokenMode\": \"Model Image Token Mode\"": "  \"models.providers.*.models[].mediaInput.image.tokenMode\": \"模型图像令牌计数模式\"",
     "  \"models.usage\": \"Provider Usage\"": "  \"models.usage\": \"提供商用量\"",
     "  \"models.usage.cacheTtlMs\": \"Provider Usage Cache TTL (ms)\"": "  \"models.usage.cacheTtlMs\": \"提供商用量缓存有效期（毫秒）\"",
-    "  \"models.providers.*.remote\": \"Model Provider Hosted Watchdog Timing\"": "  \"models.providers.*.remote\": \"模型提供商托管服务看门狗计时\""
+    "  \"models.providers.*.remote\": \"Model Provider Hosted Watchdog Timing\"": "  \"models.providers.*.remote\": \"模型提供商托管服务看门狗计时\"",
+    "  \"models.providers.*.nativeCodexRouting\": \"Preserve Native Codex Routes\"": "  \"models.providers.*.nativeCodexRouting\": \"保留原生 Codex 路由\""
   }
 }

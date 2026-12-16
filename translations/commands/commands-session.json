@@ -5,13 +5,10 @@
     "\"⚙️ Group activation only applies to group chats.\"": "\"⚙️ 群组激活仅适用于群聊。\"",
     "\"⚙️ Usage: /activation mention|always\"": "\"⚙️ 用法：/activation mention|always\"",
     "\"⚙️ Usage: /send on|off|inherit\"": "\"⚙️ 用法：/send on|off|inherit\"",
-    "`⚠️ Only ${boundBy} can update session lifecycle settings for this conversation.`": "`⚠️ 只有 ${boundBy} 可以更新此对话的会话生命周期设置。`",
+    "`Only ${boundBy} can change when this chat unlinks from its session.`": "`只有 ${boundBy} 可以更改此聊天与其会话解除关联的时间。`",
     "\"⚙️ Usage: /usage off|tokens|full|reset|cost\"": "\"⚙️ 用法：/usage off|tokens|full|reset|cost\"",
-    "\"⚠️ /session commands must be run inside a bindable conversation.\"": "\"⚠️ /session 命令必须在可绑定的对话中运行。\"",
-    "\"⚠️ /session idle and /session max-age are currently available only on channels that support conversation binding lifecycle updates.\"": "\"⚠️ /session idle 和 /session max-age 当前仅适用于支持对话绑定生命周期更新的渠道。\"",
-    "\"ℹ️ This conversation is not currently bound.\"": "\"ℹ️ 此对话当前未绑定。\"",
     "\"Usage: /session idle <duration|off> | /session max-age <duration|off> | /session unbind (example: /session idle 24h)\"": "\"用法：/session idle <时长|off> | /session max-age <时长|off> | /session unbind（示例：/session idle 24h）\"",
-    "`⚠️ Only ${boundBy} can unbind this conversation.`": "`⚠️ 只有 ${boundBy} 可以解绑此对话。`",
+    "`Only ${boundBy} can unlink this chat from its session.`": "`只有 ${boundBy} 可以解除此聊天与其会话的关联。`",
     "\"✅ Conversation unbound.\"": "\"✅ 对话已解绑。\"",
     "` Details: ${restartMethod.detail}`": "` 详情：${restartMethod.detail}`",
     "\"⚠️ Restart failed: could not persist the post-restart acknowledgement.\"": "\"⚠️ 重启失败：无法保存重启后的确认消息。\"",
@@ -23,6 +20,10 @@
     "`ℹ️ ${settingLabel} active (${formatThreadBindingDurationLabel(durationMs)}, ${expiryDescription} at ${formatSessionExpiry(expiresAt)}).`": "`ℹ️ ${settingLabel} 已启用（${formatThreadBindingDurationLabel(durationMs)}，${expiryDescription}时间：${formatSessionExpiry(expiresAt)}）。`",
     "`ℹ️ ${settingLabel} is currently disabled for this bound session.`": "`ℹ️ 当前绑定会话的${settingLabel}已禁用。`",
     "`✅ ${settingLabel} disabled for ${updatedBindings.length} binding${updatedBindings.length === 1 ? \"\" : \"s\"}.`": "`✅ 已为 ${updatedBindings.length} 个绑定禁用${settingLabel}。`",
-    "`⚠️ Failed to update ${settingLabel.toLowerCase()} for the current binding.`": "`⚠️ 无法更新当前绑定的${settingLabel.toLowerCase()}。`"
+    "`⚠️ Failed to update ${settingLabel.toLowerCase()} for the current binding.`": "`⚠️ 无法更新当前绑定的${settingLabel.toLowerCase()}。`",
+    "\"OpenClaw can’t use /session in this chat.\"": "\"OpenClaw 无法在此聊天中使用 /session。\"",
+    "`This channel doesn’t support /session ${action}.`": "`此渠道不支持 /session ${action}。`",
+    "\"This chat isn’t linked to a session.\"": "\"此聊天未关联到任何会话。\"",
+    "\"OpenClaw couldn’t confirm that this chat is unlinked from its session.\"": "\"OpenClaw 无法确认此聊天已与其会话解除关联。\""
   }
 }

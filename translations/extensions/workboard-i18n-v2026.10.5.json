@@ -9,7 +9,22 @@
     "\"Delete “{name}”?\"": "\"删除“{name}”？\"",
     "\"Delete board\"": "\"删除看板\"",
     "\"This permanently deletes the board and its saved session placements. Sessions are kept. Boards with cards must be emptied first.\"": "\"此操作会永久删除看板及其保存的会话位置，会话仍会保留。请先清空看板中的卡片。\"",
-    "\"Connect with write access to delete this board.\"": "\"请使用具有写入权限的连接删除此看板。\"",
-    "\"Color\"": "\"颜色\""
+    "\"Couldn’t delete this board. Connect to the Gateway with write access.\"": "\"无法删除此看板。请以写入权限连接 Gateway。\"",
+    "\"Color\"": "\"颜色\"",
+    "\"Undo\"": "\"撤销\"",
+    "\"The card changed, and Workboard kept your edits. Review the form before you save again.\"": "\"卡片已发生变化，Workboard 已保留你的修改。请先检查表单，再重新保存。\"",
+    "\"No Workboard card is linked to this widget.\"": "\"此组件未关联任何 Workboard 卡片。\"",
+    "\"The linked Workboard card isn’t available here.\"": "\"关联的 Workboard 卡片在此处不可用。\"",
+    "\"The board session didn’t open because OpenClaw couldn’t identify which agent to use.\"": "\"看板会话未能打开，因为 OpenClaw 无法确定要使用哪个智能体。\"",
+    "\"Couldn’t confirm that a session was created for this board.\"": "\"无法确认已为此看板创建会话。\"",
+    "\"Unlink\"": "\"取消关联\"",
+    "\"None linked\"": "\"未关联\"",
+    "\"Couldn’t load the linked automation\"": "\"无法加载关联的自动化\"",
+    "\"Card unavailable\"": "\"卡片不可用\"",
+    "\"View board\"": "\"查看看板\"",
+    "\"Waiting for {parent}\"": "\"正在等待 {parent}\"",
+    "\"Waiting for {parent} and {count} more\"": "\"正在等待 {parent} 及另外 {count} 项\"",
+    "\"First problem starting a card: {message}\"": "\"启动卡片时遇到的第一个问题：{message}\"",
+    "\"Workboard didn’t refresh fully\"": "\"Workboard 未完全刷新\""
   }
 }

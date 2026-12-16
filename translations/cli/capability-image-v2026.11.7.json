@@ -1,5 +1,5 @@
 {
-  "file": "src/cli/capability-cli/image.ts",
+  "file": "src/media-understanding/image.ts",
   "description": "图像描述 CLI 提示（v2026.11.7）",
   "replacements": {
     "Describe the image.": "描述图像。"

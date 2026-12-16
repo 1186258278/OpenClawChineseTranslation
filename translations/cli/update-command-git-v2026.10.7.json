@@ -1,5 +1,5 @@
 {
-  "file": "src/cli/update-cli/update-command-git.ts",
+  "file": "src/update/git-wrapper.ts",
   "description": "v2026.10.7 update-command-git 用户可见提示",
   "replacements": {
     "`Could not retire ${wrapperPath}: ${String(error)}`": "`无法移除旧包装脚本 ${wrapperPath}：${String(error)}`"

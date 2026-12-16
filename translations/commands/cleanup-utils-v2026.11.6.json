@@ -2,8 +2,22 @@
   "file": "src/commands/cleanup-utils.ts",
   "description": "v2026.11.6 保留路径与补全注册清理提示",
   "replacements": {
-    "`Cannot verify preserved path ${shortenHomeInString(target)}. Fix the path or its parent folder and retry.`": "`无法验证要保留的路径 ${shortenHomeInString(target)}。请修复该路径或其父目录后重试。`",
+    "`Cannot verify preserved workspace path ${shortenHomeInString(unresolved.requested)}. Use the exact on-disk entry spelling, restore access or repair its links, then retry.`": "`无法验证要保留的工作区路径 ${shortenHomeInString(unresolved.requested)}。请使用磁盘条目的精确拼写，恢复访问权限或修复其链接，然后重试。`",
     "terminalText`[dry-run] remove completion registration from ${shortenHomeInString(profilePath)}`": "terminalText`[dry-run] 从 ${shortenHomeInString(profilePath)} 移除补全注册`",
-    "terminalText`Removed completion registration from ${shortenHomeInString(profilePath)}`": "terminalText`已从 ${shortenHomeInString(profilePath)} 移除补全注册`"
+    "terminalText`Removed completion registration from ${shortenHomeInString(profilePath)}`": "terminalText`已从 ${shortenHomeInString(profilePath)} 移除补全注册`",
+    "Cannot remove the selected config because it is not a file or symlink.": "无法移除所选配置，因为它不是文件或符号链接。",
+    "Cannot remove the selected config because a preserved workspace needs that path. Select a separate config file and retry.": "无法移除所选配置，因为某个受保留的工作区需要该路径。请选择单独的配置文件后重试。",
+    "Cannot preserve the configuration needed to identify custom workspaces because its lookup depends on removable state. Move the custom workspaces outside the state directory, update the configuration, and retry.": "无法保留识别自定义工作区所需的配置，因为其查找依赖可移除的状态。请将自定义工作区移出状态目录，更新配置后重试。",
+    "Cannot remove credentials because a preserved workspace needs that link. Select a separate credentials directory and retry.": "无法移除凭据，因为某个受保留的工作区需要该链接。请选择单独的凭据目录后重试。",
+    "Cannot remove credentials at ${shortenHomeInString(cleanup.oauthDir)} because the selected path is unsafe. Select the actual credentials directory and retry.": "无法移除 ${shortenHomeInString(cleanup.oauthDir)} 处的凭据，因为所选路径不安全。请选择实际的凭据目录后重试。",
+    "Cannot remove credentials because the credentials directory is also a preserved workspace. Select a separate credentials directory and retry.": "无法移除凭据，因为凭据目录同时也是受保留的工作区。请选择单独的凭据目录后重试。",
+    "Cannot remove selected path ${shortenHomeInString(expected.requested)} because it changed after cleanup planning. Stop concurrent path changes and retry.": "无法移除所选路径 ${shortenHomeInString(expected.requested)}，因为它在清理规划后发生了变化。请停止并发的路径更改后重试。",
+    "${dryRun ? \"[dry-run] \" : \"\"}Retained config ${shortenHomeInString(cleanup.configPath)} because it is needed to identify custom workspaces. Other safe cleanup continues. On retry, explicitly supply the same OPENCLAW_CONFIG_PATH, OPENCLAW_STATE_DIR, OPENCLAW_WORKSPACE_DIR, and other path-resolution environment context; removed environment files may no longer supply them. Move the custom workspaces outside the state directory and update the configuration, or intentionally select --workspace to remove them.": "${dryRun ? \"[dry-run] \" : \"\"}已保留配置 ${shortenHomeInString(cleanup.configPath)}，因为识别自定义工作区需要它。其他安全清理会继续进行。重试时，请显式提供相同的 OPENCLAW_CONFIG_PATH、OPENCLAW_STATE_DIR、OPENCLAW_WORKSPACE_DIR 及其他路径解析环境上下文；已移除的环境文件可能无法再提供这些信息。请将自定义工作区移出状态目录并更新配置，或有意选择 --workspace 将其移除。",
+    "Failed to remove the selected credentials directory.": "无法移除所选凭据目录。",
+    "Cannot remove selected state because a preserved workspace needs the link ${shortenHomeInString(link.requested)}. Restore read access to its parent directory and retry.": "无法移除所选状态，因为某个受保留的工作区需要链接 ${shortenHomeInString(link.requested)}。请恢复其父目录的读取权限后重试。",
+    "Cannot remove an unsafe workspace path. Choose a dedicated workspace directory.": "无法移除不安全的工作区路径。请选择专用工作区目录。",
+    "Selected config handled by state cleanup: ${shortenHomeInString(cleanup.configPath)}": "所选配置已由状态清理处理：${shortenHomeInString(cleanup.configPath)}",
+    "Removed ${shortenHomeInString(cleanup.configPath)}": "已移除 ${shortenHomeInString(cleanup.configPath)}",
+    "Resource inventory: ${warning}": "资源清单：${warning}"
   }
 }
