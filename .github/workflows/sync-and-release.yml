@@ -117,10 +117,14 @@ jobs:
       - name: 验证 npm 安装包
         run: |
           SMOKE_DIR="$RUNNER_TEMP/openclaw-npm-smoke"
-          mkdir -p "$SMOKE_DIR"
-          npm install --prefix "$SMOKE_DIR" "$PWD/docker-context/openclaw-runtime.tgz" --omit=dev --no-audit --no-fund
-          node "$SMOKE_DIR/node_modules/@qingchencloud/openclaw-zh/openclaw.mjs" --version
-          node "$SMOKE_DIR/node_modules/@qingchencloud/openclaw-zh/openclaw.mjs" gateway --help >/dev/null
+          SMOKE_PREFIX="$SMOKE_DIR/global"
+          mkdir -p "$SMOKE_PREFIX"
+          # 与 Dockerfile 一样使用全局安装布局，提前拦截依赖目录缺失或元数据损坏。
+          npm install --global --prefix "$SMOKE_PREFIX" "$PWD/docker-context/openclaw-runtime.tgz" --omit=dev --no-audit --no-fund
+          SMOKE_PACKAGE="$SMOKE_PREFIX/lib/node_modules/@qingchencloud/openclaw-zh"
+          node "$SMOKE_PACKAGE/openclaw.mjs" --version
+          node "$SMOKE_PACKAGE/openclaw.mjs" gateway --help >/dev/null
+          (cd "$SMOKE_PACKAGE" && npm ls --omit=dev --depth=0 >/dev/null)
 
       - name: 发布到 npm (@latest)
         # 与双架构 Docker 使用同一个已完成 prepack 的归档，避免重打包丢失隐藏元数据。

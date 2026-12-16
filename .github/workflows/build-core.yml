@@ -469,7 +469,30 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p ../docker-context
-          PACK_JSON=$(npm pack --ignore-scripts --json --pack-destination ../docker-context)
+          # 先在上游打包工具的隔离副本中物化 bundleDependencies 的真实依赖，
+          # 避免 pnpm 的 .pnpm 存储路径进入 tarball 后让 npm --global 生成空目录。
+          # 隔离副本内仍执行 npm pack --ignore-scripts --json --pack-destination <dir>。
+          PACK_JSON=$(node --import ./scripts/tsx.mjs --input-type=module <<'NODE'
+          import { spawnSync } from "node:child_process";
+          import path from "node:path";
+          import { withNpmPackSource } from "./scripts/lib/package-bundled-links.mts";
+
+          const destination = path.resolve("../docker-context");
+          const packJson = await withNpmPackSource(process.cwd(), (directory) => {
+            const result = spawnSync(
+              "npm",
+              ["pack", "--ignore-scripts", "--json", "--pack-destination", destination],
+              { cwd: directory, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] },
+            );
+            if (result.status !== 0) {
+              process.stderr.write(result.stderr ?? "");
+              process.exit(result.status ?? 1);
+            }
+            return result.stdout;
+          });
+          process.stdout.write(packJson);
+          NODE
+          )
           PACKAGE_FILE=$(printf '%s' "$PACK_JSON" | node -e 'let s="";process.stdin.on("data",c=>s+=c).on("end",()=>process.stdout.write(JSON.parse(s)[0].filename))')
           mv "../docker-context/$PACKAGE_FILE" ../docker-context/openclaw-runtime.tgz
           if [ "${UPSTREAM_PACKAGE_PREPARED:-false}" = "true" ]; then
@@ -477,6 +500,10 @@ jobs:
             grep -q '^package/dist/worker-artifacts/.*\.tar\.gz$' "$RUNNER_TEMP/openclaw-package-files.txt"
             grep -qx 'package/dist/postinstall-inventory.json' "$RUNNER_TEMP/openclaw-package-files.txt"
             grep -qx 'package/dist/postinstall-content-inventory.json' "$RUNNER_TEMP/openclaw-package-files.txt"
+            if grep -q '^package/node_modules/\.pnpm/' "$RUNNER_TEMP/openclaw-package-files.txt"; then
+              echo '❌ Docker 运行时仍包含 pnpm 存储路径，无法可靠进行全局安装'
+              exit 1
+            fi
           fi
           sha256sum ../docker-context/openclaw-runtime.tgz
 
