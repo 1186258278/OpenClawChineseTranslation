@@ -118,8 +118,9 @@ jobs:
         run: |
           SMOKE_DIR="$RUNNER_TEMP/openclaw-npm-smoke"
           mkdir -p "$SMOKE_DIR"
-          npm install --prefix "$SMOKE_DIR" "$PWD/docker-context/openclaw-runtime.tgz" --ignore-scripts --no-audit --no-fund
+          npm install --prefix "$SMOKE_DIR" "$PWD/docker-context/openclaw-runtime.tgz" --omit=dev --no-audit --no-fund
           node "$SMOKE_DIR/node_modules/@qingchencloud/openclaw-zh/openclaw.mjs" --version
+          node "$SMOKE_DIR/node_modules/@qingchencloud/openclaw-zh/openclaw.mjs" gateway --help >/dev/null
 
       - name: 发布到 npm (@latest)
         # 与双架构 Docker 使用同一个已完成 prepack 的归档，避免重打包丢失隐藏元数据。

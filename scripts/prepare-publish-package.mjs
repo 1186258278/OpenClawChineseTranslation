@@ -11,7 +11,14 @@ const SUPPORTED_WORKSPACE_DEPENDENCIES = new Set(['@openclaw/ai'])
 const PROMOTED_RUNTIME_DEV_DEPENDENCIES = ['tree-sitter-bash']
 // Bundled native integrations load koffi directly at runtime, but upstream does
 // not expose it from the root package manifest used for the published tarball.
-const REQUIRED_RUNTIME_DEPENDENCIES = { koffi: '3.3.2' }
+// Upstream 2026.12.13 also ships ajv from the pnpm store without its transitive
+// runtime dependencies. Declare them explicitly so npm installs a complete tree.
+const REQUIRED_RUNTIME_DEPENDENCIES = {
+  koffi: '3.3.2',
+  'fast-deep-equal': '3.1.3',
+  'json-schema-traverse': '1.0.0',
+  'require-from-string': '2.0.2',
+}
 
 function publishedWorkspaceVersion(specifier, upstreamVersion) {
   const workspaceRange = specifier.slice('workspace:'.length)
