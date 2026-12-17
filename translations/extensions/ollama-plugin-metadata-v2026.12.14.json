@@ -1,0 +1,10 @@
+{
+  "file": "extensions/ollama/openclaw.plugin.json",
+  "description": "v2026.12.14 Ollama Cloud 停用模型与替代模型提示",
+  "replacements": {
+    "\"statusReason\": \"Ollama retired this model on 2026-11-09.\"": "\"statusReason\": \"Ollama 已于 2026-11-09 停用此模型。\"",
+    "\"reason\": \"Ollama retired MiniMax M2.7 on 2026-11-09. Pick a current model with `openclaw models list --refresh --provider ollama-cloud`.\"": "\"reason\": \"Ollama 已于 2026-11-09 停用 MiniMax M2.7。请使用 `openclaw models list --refresh --provider ollama-cloud` 选择当前可用模型。\"",
+    "\"reason\": \"Ollama retired Mistral Large 3 675B on 2026-11-09. Pick a current model with `openclaw models list --refresh --provider ollama-cloud`.\"": "\"reason\": \"Ollama 已于 2026-11-09 停用 Mistral Large 3 675B。请使用 `openclaw models list --refresh --provider ollama-cloud` 选择当前可用模型。\"",
+    "\"reason\": \"Ollama retired Nemotron 3 Nano 30B on 2026-11-09. Pick a current model with `openclaw models list --refresh --provider ollama-cloud`.\"": "\"reason\": \"Ollama 已于 2026-11-09 停用 Nemotron 3 Nano 30B。请使用 `openclaw models list --refresh --provider ollama-cloud` 选择当前可用模型。\""
+  }
+}

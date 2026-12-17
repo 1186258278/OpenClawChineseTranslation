@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/doctor/shared/legacy-web-tools-migrate.ts",
+  "description": "v2026.12.14 X Search 目标结构迁移错误提示",
+  "replacements": {
+    "`Cannot migrate tools.web.x_search. Fix ${path.slice(0, index + 1).join(\".\")} to be an object, then rerun \"openclaw doctor --fix\".`": "`无法迁移 tools.web.x_search。请将 ${path.slice(0, index + 1).join(\".\")} 修复为对象，然后重新运行 \"openclaw doctor --fix\"。`"
+  }
+}

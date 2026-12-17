@@ -1,0 +1,15 @@
+{
+  "file": "src/commands/agent-via-gateway.ts",
+  "description": "v2026.12.14 Gateway 代理连接重试与超时恢复提示",
+  "replacements": {
+    "\"Gateway agent connection closed during handshake\"": "\"网关代理连接在握手期间断开\"",
+    "\"Gateway refused the connection\"": "\"网关拒绝了连接\"",
+    "\"Gateway is restarting\"": "\"网关正在重启\"",
+    "\"timed out\"": "\"已超时\"",
+    "\"connection closed\"": "\"连接已关闭\"",
+    "` (accepted run ${acceptedRun.runId})`": "`（已接受的运行：${acceptedRun.runId}）`",
+    "`Gateway agent call ${failureHint}; the Gateway may still be running this turn${acceptedNote}. `": "`网关代理调用${failureHint}；网关可能仍在运行本轮${acceptedNote}。 `",
+    "\"Check `openclaw gateway status` and the session transcript before retrying or rerunning with --local, so the turn does not execute twice.\"": "\"重试或使用 --local 重新运行前，请先检查 `openclaw gateway status` 和会话记录，以免本轮被执行两次。\"",
+    "`${failure}; retrying in ${retryDelayMs}ms before failing.`": "`${failure}；将在 ${retryDelayMs} 毫秒后重试，若仍失败则停止。`"
+  }
+}

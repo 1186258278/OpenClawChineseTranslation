@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/doctor-config-analysis.ts",
+  "description": "v2026.12.14 Doctor 弃用模型回退说明",
+  "replacements": {
+    "`This model is deprecated. Consider ${row.provider}/${row.replacedBy}.`": "`此模型已弃用，请考虑改用 ${row.provider}/${row.replacedBy}。`",
+    "\"This model is deprecated. Choose a replacement model.\"": "\"此模型已弃用，请选择替代模型。\""
+  }
+}

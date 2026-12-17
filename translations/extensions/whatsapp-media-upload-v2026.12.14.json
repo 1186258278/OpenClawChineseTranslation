@@ -1,0 +1,7 @@
+{
+  "file": "extensions/whatsapp/src/inbound/socket-session.ts",
+  "description": "v2026.12.14 WhatsApp 媒体上传失败的用户提示",
+  "replacements": {
+    "`WhatsApp ${BAILEYS_MEDIA_UPLOAD_FAILED}`": "`WhatsApp 媒体上传在所有主机上均失败`"
+  }
+}

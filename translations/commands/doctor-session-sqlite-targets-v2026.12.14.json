@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/doctor-session-sqlite-targets.ts",
+  "description": "v2026.12.14 Doctor SQLite 智能体目标校验提示",
+  "replacements": {
+    "\"--session-sqlite-agent must not be empty. Supply an agent ID or omit --session-sqlite-agent.\"": "\"--session-sqlite-agent 不能为空。请提供智能体 ID，或省略 --session-sqlite-agent。\"",
+    "`Unknown agent id \"${trimmed}\". Run ${formatCliCommand(\"openclaw agents list\")} to see configured agents.`": "`未知智能体 ID \"${trimmed}\"。请运行 ${formatCliCommand(\"openclaw agents list\")} 查看已配置的智能体。`"
+  }
+}

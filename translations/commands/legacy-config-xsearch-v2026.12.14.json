@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/doctor/shared/legacy-config-migrations.runtime.providers.ts",
+  "description": "v2026.12.14 X Search 旧配置迁移提示",
+  "replacements": {
+    "'Use plugins.entries.xai.config.xSearch for tools.web.x_search settings and plugins.entries.xai.config.webSearch.apiKey for the API key. Run \"openclaw doctor --fix\".'": "'请在 plugins.entries.xai.config.xSearch 中配置 tools.web.x_search 设置，并在 plugins.entries.xai.config.webSearch.apiKey 中配置 API 密钥。请运行 \"openclaw doctor --fix\"。'"
+  }
+}

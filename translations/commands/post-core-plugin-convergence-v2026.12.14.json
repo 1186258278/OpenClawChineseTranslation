@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/doctor/shared/post-core-plugin-convergence.ts",
+  "description": "v2026.12.14 核心更新后新插件未配置时的停用提示",
+  "replacements": {
+    "`Disabled plugin \"${id}\" until it is configured.`": "`已停用插件 \"${id}\"，直至完成配置。`",
+    "`Installed plugin \"${id}\" without enabling it because it requires configuration first. Configure it, then run \\`openclaw plugins enable ${id}\\`.`": "`已安装插件 \"${id}\"，但由于需要先完成配置，尚未启用。请先完成配置，然后运行 \\`openclaw plugins enable ${id}\\`。`"
+  }
+}

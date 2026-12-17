@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/plugins-update-command.ts",
+  "description": "v2026.12.14 插件更新 dry-run 配置错误上下文",
+  "replacements": {
+    "terminalText`Config: ${snapshot.path}`": "terminalText`配置：${snapshot.path}`"
+  }
+}
