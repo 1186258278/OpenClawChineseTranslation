@@ -4,6 +4,18 @@
   "replacements": {
     "\"llama.cpp runtime\"": "\"llama.cpp 运行时\"",
     "`Managed llama.cpp setup is unavailable on this host. ${detail}`": "`此主机不支持托管 llama.cpp 设置。${detail}`",
-    "`Managed llama.cpp setup failed. Run openclaw doctor, fix the reported runtime or model issue, then retry. ${detail}`": "`托管 llama.cpp 设置失败。请运行 openclaw doctor，修复报告的运行时或模型问题后重试。${detail}`"
+    "`Managed llama.cpp setup failed. Run openclaw doctor, fix the reported runtime or model issue, then retry. ${detail}`": "`托管 llama.cpp 设置失败。请运行 openclaw doctor，修复报告的运行时或模型问题后重试。${detail}`",
+    "`uses up to ${formatLlamaCppMemory(target.memoryBytes + draft.memoryBytes)} graphics card memory`": "`最多使用 ${formatLlamaCppMemory(target.memoryBytes + draft.memoryBytes)} 显存`",
+    "Turn it off": "将其关闭",
+    "Turn it on": "将其开启",
+    "Leave it off": "保持关闭",
+    "Keep it on": "保持开启",
+    "`This computer no longer meets the needs of the speed-up model, so ${candidate.model.name} will run without it.`": "`此计算机不再满足加速模型的要求，因此 ${candidate.model.name} 将在不启用它的情况下运行。`",
+    "`The speed-up model is ${on ? \"on\" : \"off\"}. With it, ${plan.candidate.model.name} replies faster and runs on the NVIDIA graphics card instead of the CPU (${plan.draft.cost}).`": "`加速模型已${on ? \"开启\" : \"关闭\"}。启用后，${plan.candidate.model.name} 的回复更快，并运行在 NVIDIA 显卡而非 CPU 上（${plan.draft.cost}）。`",
+    "Local model speed-up unavailable": "本地模型加速不可用",
+    "llama.cpp setup cancelled": "llama.cpp 设置已取消",
+    "llama.cpp graphics card runtime": "llama.cpp 显卡运行时",
+    "`Could not prepare the speed-up model: ${error instanceof Error ? error.message : String(error)} ${plan.candidate.model.name} runs without it on the CPU.`": "`无法准备加速模型：${error instanceof Error ? error.message : String(error)}。${plan.candidate.model.name} 将在 CPU 上不启用它运行。`",
+    "`${(downloadBytes / BYTES_PER_GB).toFixed(2)} GB download, ${memory}`": "`${(downloadBytes / BYTES_PER_GB).toFixed(2)} GB 下载，${memory}`"
   }
 }

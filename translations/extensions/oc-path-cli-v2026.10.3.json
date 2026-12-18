@@ -3,6 +3,12 @@
   "description": "oc-path UTF-8 输入保护提示汉化（v2026.10.3）",
   "replacements": {
     "`input is not valid UTF-8; the file was left unchanged: ${absPath}. ` +": "`输入不是有效的 UTF-8；文件未作改动：${absPath}。` +",
-    "`Convert or repair a backed-up copy as UTF-8, then retry.`": "`请将备份副本转换或修复为 UTF-8 后重试。`"
+    "`Convert or repair a backed-up copy as UTF-8, then retry.`": "`请将备份副本转换或修复为 UTF-8 后重试。`",
+    "`failed to read ${absPath}: ${message}. Check that the file exists and that you can read it, then retry.`": "`读取 ${absPath} 失败：${message}。请检查文件是否存在以及是否可读，然后重试。`",
+    "`failed to write ${fsPath}: ${message}. `": "`写入 ${fsPath} 失败：${message}。`",
+    "The file was left unchanged. Check that you can write it, then retry.": "文件保持不变。请检查是否可写，然后重试。",
+    "Check that you can write the file and that the volume has free space. A write that ": "请检查文件是否可写，以及卷是否有可用空间。如果写入",
+    "failed partway may have left the file incomplete, so restore it from a backup ": "中途失败，文件可能不完整，请从备份恢复",
+    "before retrying.": "后再重试。"
   }
 }

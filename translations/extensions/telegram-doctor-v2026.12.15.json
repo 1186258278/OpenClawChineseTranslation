@@ -1,0 +1,12 @@
+{
+  "file": "extensions/telegram/src/doctor.ts",
+  "description": "v2026.12.15 Telegram allowFrom 诊断",
+  "replacements": {
+    "`- Telegram allowFrom contains ${senders.length} invalid sender ${senders.length === 1 ? \"entry\" : \"entries\"} (e.g. ${sampleEntry}); Telegram authorization requires positive numeric sender user IDs.`": "`- Telegram allowFrom 包含 ${senders.length} 个无效发送者条目（例如 ${sampleEntry}）；Telegram 授权要求发送者用户 ID 为正数数字。`",
+    "`- Run \"${params.doctorFixCommand}\" to auto-resolve @username entries to numeric IDs (requires a Telegram bot token). Move negative chat IDs under channels.telegram.groups instead of allowFrom.`": "`- 运行 \"${params.doctorFixCommand}\" 可将 @username 条目自动解析为数字 ID（需要 Telegram 机器人令牌）。请将负数聊天 ID 移到 channels.telegram.groups 下，而不是放在 allowFrom 中。`",
+    "\"an invalid sender group\"": "\"一个无效的发送者分组\"",
+    "`${references.length} invalid sender groups`": "`${references.length} 个无效的发送者分组`",
+    "`- Telegram allowFrom references ${summary} (${examples}). Check the group names or define the missing message.senders groups in accessGroups.`": "`- Telegram allowFrom 引用了 ${summary}（${examples}）。请检查分组名称，或在 accessGroups 中定义缺失的 message.senders 分组。`",
+    "`- ${sanitizeForLog(member.path)} contains an invalid sender entry (e.g. ${sanitizeForLog(member.entry)}); use positive numeric Telegram user IDs.`": "`- ${sanitizeForLog(member.path)} 包含无效的发送者条目（例如 ${sanitizeForLog(member.entry)}）；请使用正数 Telegram 用户 ID。`"
+  }
+}

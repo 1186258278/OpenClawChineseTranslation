@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/id-cli.ts",
+  "description": "v2026.12.15 OpenClaw ID 远程访问状态",
+  "replacements": {
+    "`Remote access: relay offline. ${sanitizeTerminalText(status.tunnel.relayError)}`": "`远程访问：中继离线。${sanitizeTerminalText(status.tunnel.relayError)}`"
+  }
+}

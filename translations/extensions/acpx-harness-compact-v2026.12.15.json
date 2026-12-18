@@ -1,0 +1,11 @@
+{
+  "file": "extensions/acpx/src/harness-compact.ts",
+  "description": "v2026.12.15 ACPX 压缩反馈",
+  "replacements": {
+    "No chat history to compact.": "没有可压缩的聊天历史。",
+    "`${label} does not offer a compact command.`": "`${label} 不提供 compact 命令。`",
+    "`${label} does not confirm compaction; the new size shows after your next message`": "`${label} 未确认压缩完成；新大小会在你的下一条消息后显示`",
+    "`${label} compaction was cancelled or timed out.`": "`${label} 压缩已取消或超时。`",
+    "`${label} asked for a tool permission while compacting; OpenClaw refused it.`": "`${label} 在压缩时请求了工具权限；OpenClaw 已拒绝。`"
+  }
+}

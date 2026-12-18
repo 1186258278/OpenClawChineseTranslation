@@ -1,0 +1,9 @@
+{
+  "file": "src/commands/doctor-session-transcripts.ts",
+  "description": "v2026.12.15 子代理父子会话检查提示",
+  "replacements": {
+    "`Could not complete the subagent parent check for ${incomplete} store(s). Doctor did not change unchecked sessions.`": "`无法完成 ${incomplete} 个存储的子代理父级检查。Doctor 未更改未检查的会话。`",
+    "Check that the affected session stores are accessible, then rerun ": "请检查受影响的会话存储是否可访问，然后重新运行 ",
+    "If the check still fails, include the error above when reporting it.": "如果检查仍然失败，请在报告问题时附上上述错误。"
+  }
+}

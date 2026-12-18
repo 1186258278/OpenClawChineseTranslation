@@ -105,7 +105,12 @@
       "cli/update-state-migrated-v2026.11.7.json",
       "cli/update-package-doctor-v2026.11.7.json",
       "cli/one-shot-exit-v2026.11.7.json",
-      "cli/plugins-update-command-v2026.12.14.json"
+      "cli/plugins-update-command-v2026.12.14.json",
+      "cli/message-actions-v2026.12.15.json",
+      "cli/daemon-guidance-v2026.12.15.json",
+      "cli/id-remote-access-v2026.12.15.json",
+      "cli/pairing-owner-v2026.12.15.json",
+      "cli/update-restart-status-v2026.12.15.json"
     ],
     "wizard": [
       "wizard/onboarding.json",
@@ -242,7 +247,12 @@
       "commands/doctor-session-sqlite-targets-v2026.12.14.json",
       "commands/legacy-config-xsearch-v2026.12.14.json",
       "commands/legacy-web-tools-migrate-v2026.12.14.json",
-      "commands/post-core-plugin-convergence-v2026.12.14.json"
+      "commands/post-core-plugin-convergence-v2026.12.14.json",
+      "commands/export-trajectories-v2026.12.15.json",
+      "commands/doctor-post-upgrade-v2026.12.15.json",
+      "commands/doctor-cron-repair-plan-v2026.12.15.json",
+      "commands/doctor-session-transcripts-v2026.12.15.json",
+      "commands/doctor-gateway-legacy-services-v2026.12.15.json"
     ],
     "daemon": [
       "daemon/systemd-hints.json"
@@ -413,7 +423,15 @@
       "extensions/opencode-console-oauth-v2026.11.7.json",
       "extensions/opencode-go-console-oauth-v2026.11.7.json",
       "extensions/ollama-plugin-metadata-v2026.12.14.json",
-      "extensions/whatsapp-media-upload-v2026.12.14.json"
+      "extensions/whatsapp-media-upload-v2026.12.14.json",
+      "extensions/acpx-harness-compact-v2026.12.15.json",
+      "extensions/acpx-harness-attempt-v2026.12.15.json",
+      "extensions/acpx-agy-contained-v2026.12.15.json",
+      "extensions/acpx-harness-v2026.12.15.json",
+      "extensions/ollama-pull-gateway-v2026.12.15.json",
+      "extensions/ollama-setup-pull-v2026.12.15.json",
+      "extensions/telegram-doctor-v2026.12.15.json",
+      "extensions/synology-doctor-v2026.12.15.json"
     ],
     "plugins": [
       "plugins/provider-auth-mode.json",

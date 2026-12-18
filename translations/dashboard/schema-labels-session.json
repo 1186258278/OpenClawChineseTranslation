@@ -50,6 +50,9 @@
     "  \"agents.entries.*.subagents.delegateToolsTo\": \"Delegated Tool Targets\",": "  \"agents.entries.*.subagents.delegateToolsTo\": \"委派工具目标\",",
     "  \"session.communication\": \"Session Communication Defaults\",": "  \"session.communication\": \"会话通信默认设置\",",
     "  \"session.communication.send\": \"Send Messages to Other Sessions\",": "  \"session.communication.send\": \"向其他会话发送消息\",",
-    "  \"session.communication.receive\": \"Receive Messages from Other Sessions\",": "  \"session.communication.receive\": \"接收其他会话消息\","
+    "  \"session.communication.receive\": \"Receive Messages from Other Sessions\",": "  \"session.communication.receive\": \"接收其他会话消息\",",
+    "  \"session.maintenance.coldStorage.detachArchivedAfterDays\": \"Detach Archived Chats After Days\",": "  \"session.maintenance.coldStorage.detachArchivedAfterDays\": \"归档聊天分离等待天数\",",
+    "  \"session.maintenance.trajectoryMaxBytes\": \"Session Trajectory Byte Budget\",": "  \"session.maintenance.trajectoryMaxBytes\": \"会话轨迹字节预算\",",
+    "  \"session.maintenance.trajectoryArchiveGuard\": \"Trajectory Archive Guard\",": "  \"session.maintenance.trajectoryArchiveGuard\": \"轨迹归档保护\","
   }
 }

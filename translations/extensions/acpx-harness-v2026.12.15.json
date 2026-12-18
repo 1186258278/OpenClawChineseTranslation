@@ -1,0 +1,7 @@
+{
+  "file": "extensions/acpx/src/harness.ts",
+  "description": "v2026.12.15 ACPX 运行时可用性",
+  "replacements": {
+    "`${params.label} is disabled or not installed.`": "`${params.label} 已禁用或未安装。`"
+  }
+}

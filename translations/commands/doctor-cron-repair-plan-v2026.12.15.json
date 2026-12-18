@@ -1,0 +1,18 @@
+{
+  "file": "src/commands/doctor/cron/repair-plan.ts",
+  "description": "v2026.12.15 Cron 计划任务工具权限修复指引",
+  "replacements": {
+    "Review the complete tool cap and explicitly reauthorize it from a trusted operator shell: `openclaw automations edit <id> --tools <tool,...>`, or recreate the job from a fresh authenticated creator turn.": "请查看完整的工具权限上限，并在受信任的操作员 shell 中使用 `openclaw automations edit <id> --tools <tool,...>` 明确重新授权，或通过全新的已认证创建者轮次重新创建任务。",
+    "Legacy scheduled tool authority": "旧版计划任务工具权限",
+    "Invalid scheduled tool authority provenance": "无效的计划任务工具权限来源",
+    "Retired `gateway_exec` alias": "已停用的 `gateway_exec` 别名",
+    "Recreate the job from a fresh authenticated creator turn or explicitly reauthorize its complete tool cap from a trusted operator shell.": "请通过全新的已认证创建者轮次重新创建任务，或在受信任的操作员 shell 中明确重新授权其完整工具权限上限。",
+    "Doctor will not convert this alias to `exec` because the stored name does not prove its original producer or approval restrictions.": "Doctor 不会将此别名转换为 `exec`，因为存储的名称无法证明其原始生成者或审批限制。",
+    "` (+${jobs.length - 5} more; see Doctor lint JSON)`": "`（另有 ${jobs.length - 5} 个；请查看 Doctor lint JSON）`",
+    "`${reason}: ${enabled} enabled, ${disabled} disabled. Jobs: ${jobList}.`": "`${reason}：已启用 ${enabled} 个，已禁用 ${disabled} 个。任务：${jobList}。`",
+    "Review the jobs with `openclaw automations list --all`.": "请使用 `openclaw automations list --all` 查看这些任务。",
+    "Leave disabled jobs unchanged unless needed again.": "如无需再次使用，请保持禁用任务不变。",
+    "Doctor does not infer tool authority from delivery or current configuration.": "Doctor 不会根据投递配置或当前配置推断工具权限。",
+    "`Before reusing an affected job: ${remedy}`": "`复用受影响任务前：${remedy}`"
+  }
+}

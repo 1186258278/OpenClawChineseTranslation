@@ -1,0 +1,7 @@
+{
+  "file": "extensions/ollama/src/setup-pull.ts",
+  "description": "v2026.12.15 Ollama 拉取停滞提示",
+  "replacements": {
+    "`${serverLabel} pull stalled: no data received for ${Math.round(OLLAMA_PULL_STREAM_IDLE_TIMEOUT_MS / 1000)}s`": "`${serverLabel} 拉取停滞：已有 ${Math.round(OLLAMA_PULL_STREAM_IDLE_TIMEOUT_MS / 1000)} 秒未收到数据`"
+  }
+}

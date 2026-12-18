@@ -1,0 +1,8 @@
+{
+  "file": "src/cli/daemon-cli/lifecycle-core.ts",
+  "description": "v2026.12.15 Gateway 重启与就绪提示",
+  "replacements": {
+    "`If the Gateway is reachable, run \\`${formatCliCommand(\"openclaw gateway restart --safe\")}\\` to have it restart itself after active work drains.`": "`如果 Gateway 可访问，请运行 \\`${formatCliCommand(\"openclaw gateway restart --safe\")}\\`，让它在当前工作排空后自行重启。`",
+    "`Otherwise, fix the reported startup failure, then run \\`${formatCliCommand(\"openclaw gateway start\")}\\` to wait for readiness without restarting the process.`": "`否则，请修复报告的启动故障，然后运行 \\`${formatCliCommand(\"openclaw gateway start\")}\\`，在不重启进程的情况下等待就绪。`"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/program/register.message.ts",
+  "description": "v2026.12.15 消息能力发现提示",
+  "replacements": {
+    "Supported actions vary by channel. To list actions for configured channels, run `openclaw channels capabilities`.": "支持的操作因渠道而异。要列出已配置渠道支持的操作，请运行 `openclaw channels capabilities`。"
+  }
+}

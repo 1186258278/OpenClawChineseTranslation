@@ -1,0 +1,11 @@
+{
+  "file": "extensions/ollama/src/pull-gateway.ts",
+  "description": "v2026.12.15 Ollama 模型拉取请求校验",
+  "replacements": {
+    "Send pullId, provider and model.": "请发送 pullId、provider 和 model。",
+    "pullId must be a non-empty string.": "pullId 必须是非空字符串。",
+    "provider must be llmman or ollama.": "provider 必须是 llmman 或 ollama。",
+    "Enter a model reference without spaces.": "请输入不含空格的模型引用。",
+    "This pull is already running.": "此拉取任务已在运行。"
+  }
+}

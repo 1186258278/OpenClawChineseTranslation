@@ -3,8 +3,8 @@
   "description": "TUI 终端界面 - 配对提示和连接状态",
   "replacements": {
     "isLocalMode ? \"starting local runtime\" : \"connecting\"": "isLocalMode ? \"正在启动本地运行时\" : \"正在连接\"",
-    "? \"local ready\"\n            : \"connected\"": "? \"本地就绪\"\n            : \"已连接\"",
-    "? \"local stopped\"\n            : \"disconnected\"": "? \"本地已停止\"\n            : \"已断开\"",
+    "const readyStatus = isLocalMode ? \"local ready\" : \"connected\";": "const readyStatus = isLocalMode ? \"本地就绪\" : \"已连接\";",
+    "const stoppedStatus = isLocalMode ? \"local stopped\" : \"disconnected\";": "const stoppedStatus = isLocalMode ? \"本地已停止\" : \"已断开\";",
     "\"local ready\"": "\"本地就绪\"",
     "isLocalMode ? \"local ready\" : reconnected ? \"gateway reconnected\" : \"gateway connected\"": "isLocalMode ? \"本地就绪\" : reconnected ? \"网关已重连\" : \"网关已连接\"",
     "`local runtime stopped${reason ? `: ${reason}` : \"\"}`": "`本地运行时已停止${reason ? `：${reason}` : \"\"}`",

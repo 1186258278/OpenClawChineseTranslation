@@ -1,0 +1,9 @@
+{
+  "file": "src/commands/doctor-gateway-legacy-services.ts",
+  "description": "v2026.12.15 旧版 Gateway 服务检查",
+  "replacements": {
+    "(missing plist path)": "（缺少 plist 路径）",
+    "(could not verify the loaded service)": "（无法验证已加载的服务）",
+    "`Doctor couldn't verify ${unitName} and left it unchanged. Check the service file listed above. If systemctl is available, run systemctl --user status -- ${unitName}`": "`Doctor 无法验证 ${unitName}，因此保持不变。请检查上方列出的服务文件。如果 systemctl 可用，请运行 systemctl --user status -- ${unitName}`"
+  }
+}

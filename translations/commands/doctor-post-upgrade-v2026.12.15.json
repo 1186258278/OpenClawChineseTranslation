@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/doctor-post-upgrade.ts",
+  "description": "v2026.12.15 更新后 Gateway 重启指引",
+  "replacements": {
+    "`Stop the Gateway, run \\`${updateCommand}\\`, then start the Gateway.`": "`请停止 Gateway，运行 \\`${updateCommand}\\`，然后启动 Gateway。`"
+  }
+}

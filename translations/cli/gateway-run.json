@@ -19,6 +19,7 @@
     ".option(\"--raw-stream\", \"Log raw model stream events to jsonl\", false)": ".option(\"--raw-stream\", \"将原始模型流事件记录到 jsonl\", false)",
     ".option(\"--raw-stream-path <path>\", \"Raw stream jsonl path\")": ".option(\"--raw-stream-path <path>\", \"原始流 jsonl 路径\")",
     "'Gateway auth mode (\"none\"|\"token\"|\"password\"|\"trusted-proxy\")'": "'网关认证模式（\"none\"|\"token\"|\"password\"|\"trusted-proxy\"）'",
-    "'Tailscale exposure mode (\"off\"|\"serve\"|\"funnel\")'": "'Tailscale 暴露模式（\"off\"|\"serve\"|\"funnel\"）'"
+    "'Tailscale exposure mode (\"off\"|\"serve\"|\"funnel\")'": "'Tailscale 暴露模式（\"off\"|\"serve\"|\"funnel\"）'",
+    "Dangerous: let this agent start sessions as you, with each worker's own permissions": "危险：允许此代理以你的身份启动会话，并让每个工作进程使用各自权限"
   }
 }

@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/pairing-cli.ts",
+  "description": "v2026.12.15 配对命令所有者提示",
+  "replacements": {
+    "`No command owner added because one is already configured. ${ownerBootstrap.hint}`": "`已配置命令所有者，因此未添加新的命令所有者。${ownerBootstrap.hint}`"
+  }
+}

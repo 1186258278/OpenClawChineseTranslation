@@ -1,0 +1,20 @@
+{
+  "file": "src/commands/export-trajectories.ts",
+  "description": "v2026.12.15 SQLite 轨迹归档导出与确认",
+  "replacements": {
+    "--agent is required": "必须提供 --agent",
+    "Use --ack or --status alone, without export options": "--ack 或 --status 必须单独使用，不能与导出选项同时使用",
+    "--ack requires a positive cursor returned by the exporter": "--ack 需要导出器返回的正整数游标",
+    "Archive status and acknowledgment require the configured local Gateway": "归档状态查询和确认需要已配置的本地 Gateway",
+    "Trajectory archive acknowledgment recorded.": "已记录轨迹归档确认。",
+    "Export requires --raw and --output-dir; files can contain private runtime data": "导出需要同时提供 --raw 和 --output-dir；文件可能包含私有运行时数据",
+    "--after requires a cursor returned by the exporter": "--after 需要导出器返回的游标",
+    "--limit-runs must be an integer from 1 to 128": "--limit-runs 必须是 1 到 128 之间的整数",
+    "--max-logical-bytes must be positive and no greater than 128mb": "--max-logical-bytes 必须为正数且不能超过 128mb",
+    "Trajectory archive backfill is not complete; check --status on the local Gateway and retry": "轨迹归档回填尚未完成；请在本地 Gateway 上检查 --status 后重试",
+    "The next whole run exceeds --max-logical-bytes; increase the limit": "下一条完整运行超出 --max-logical-bytes；请提高该上限",
+    "Trajectory archive run changed; retry from the current archive listing": "轨迹归档运行已变化；请从当前归档列表重试",
+    "No completed trajectory runs are ready to export.": "没有可导出的已完成轨迹运行。",
+    "\"Exported \" + artifacts.length + \" trajectory runs; next cursor: \" + nextCursor": "\"已导出 \" + artifacts.length + \" 条轨迹运行；下一个游标：\" + nextCursor"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "file": "extensions/synology-chat/src/doctor-contract.ts",
+  "description": "v2026.12.15 Synology Chat 配对迁移诊断",
+  "replacements": {
+    "`${path}.dmPolicy: changed pairing to allowlist; configure allowedUserIds to admit senders.`": "`${path}.dmPolicy：配对已改为 allowlist；请配置 allowedUserIds 以允许发送者。`",
+    "`${path}.accounts.${id}.dmPolicy: changed pairing to allowlist; configure allowedUserIds to admit senders.`": "`${path}.accounts.${id}.dmPolicy：配对已改为 allowlist；请配置 allowedUserIds 以允许发送者。`"
+  }
+}

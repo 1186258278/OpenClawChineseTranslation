@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/update-cli/status.ts",
+  "description": "v2026.12.15 更新后重启检查提示",
+  "replacements": {
+    "`OpenClaw couldn’t check how to restart the Gateway: ${message}`": "`OpenClaw 无法检查如何重启 Gateway：${message}`"
+  }
+}

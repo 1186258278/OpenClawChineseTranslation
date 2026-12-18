@@ -1,0 +1,14 @@
+{
+  "file": "extensions/acpx/src/harness-attempt.ts",
+  "description": "v2026.12.15 ACPX 会话尝试错误提示",
+  "replacements": {
+    "`${params.label} needs Google account verification (HTTP 403). The verification link is in Antigravity's log: search ${contained?.geminiDir ?? \"~/.gemini\"}/antigravity-cli/log/ for validation_url and open it in a browser signed in to that Google account.`": "`${params.label} 需要验证 Google 账户（HTTP 403）。验证链接位于 Antigravity 日志中：请在 ${contained?.geminiDir ?? \"~/.gemini\"}/antigravity-cli/log/ 中查找 validation_url，并在已登录该 Google 账户的浏览器中打开。`",
+    "`${params.label} is not accepting input for this turn`": "`${params.label} 当前轮次不接受输入`",
+    "`${params.label} did not start steered input before its delivery deadline`": "`${params.label} 未在投递截止时间前开始处理引导输入`",
+    "`${params.label} did not confirm steered input before its delivery deadline`": "`${params.label} 未在投递截止时间前确认引导输入`",
+    "`Your message was not sent: ${params.label}’s conversation history or available tools no longer match. Send your message again.`": "`消息未发送：${params.label} 的会话历史或可用工具已不再匹配。请重新发送消息。`",
+    "`${params.label} backend error: ${code} (code ${httpStatus}): ${message}`": "`${params.label} 后端错误：${code}（代码 ${httpStatus}）：${message}`",
+    "`ACP ${kind} transcript was not committed`": "`ACP ${kind} 转录未提交`",
+    "ACP steered input was not committed to its transcript": "ACP 引导输入未提交到其转录。"
+  }
+}
