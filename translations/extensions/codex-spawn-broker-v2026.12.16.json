@@ -1,0 +1,7 @@
+{
+  "file": "extensions/codex/src/app-server/transport-stdio.ts",
+  "description": "v2026.12.16 Codex 启动代理回退日志",
+  "replacements": {
+    "Codex app-server spawn broker unavailable; using the stdio worker.": "Codex app-server 的进程启动代理不可用；将使用 stdio 工作进程。"
+  }
+}

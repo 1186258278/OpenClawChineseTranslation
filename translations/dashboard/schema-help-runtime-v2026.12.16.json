@@ -1,0 +1,7 @@
+{
+  "file": "src/config/schema.help.runtime.ts",
+  "description": "v2026.12.16 Node 工作进程容器镜像帮助",
+  "replacements": {
+    "  \"nodeHost.workerRuns.containerImage\":\n    'Optional Node 24.24.0+ or 26.15.1+ image for container-isolated workers (default: \"node:24.24.0-slim\"). Use a digest-pinned, private-registry, or preloaded image when needed; missing images are pulled on first use.',": "  \"nodeHost.workerRuns.containerImage\":\n    '用于容器隔离工作进程的可选 Node 24.24.0+ 或 26.15.1+ 镜像（默认值：\"node:24.24.0-slim\"）。可根据需要使用固定摘要镜像、私有仓库镜像或预加载镜像；缺失镜像会在首次使用时拉取。',"
+  }
+}

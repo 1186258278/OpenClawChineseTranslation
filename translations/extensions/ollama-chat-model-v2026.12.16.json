@@ -1,0 +1,9 @@
+{
+  "file": "extensions/ollama/src/setup.runtime.ts",
+  "description": "v2026.12.16 Ollama 非聊天模型拒绝提示",
+  "replacements": {
+    "only supports embeddings": "仅支持嵌入",
+    "does not support chat": "不支持聊天",
+    "`Ollama model ${model.name} ${reason}. Choose a chat model instead.`": "`Ollama 模型 ${model.name} ${reason}。请改选聊天模型。`"
+  }
+}

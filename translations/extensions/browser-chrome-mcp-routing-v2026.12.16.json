@@ -1,0 +1,8 @@
+{
+  "file": "extensions/browser/src/browser/chrome-mcp-routing.ts",
+  "description": "v2026.12.16 浏览器 Chrome MCP 检查超时提示",
+  "replacements": {
+    "Browser document inspection timed out. Retry the request.": "浏览器文档检查超时。请重试请求。",
+    "Browser field inspection timed out. Retry the snapshot.": "浏览器字段检查超时。请重试快照。"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "file": "extensions/google/plan-errors.ts",
+  "description": "v2026.12.16 Google AI Ultra 套餐可用模型提示更新",
+  "replacements": {
+    "This model or feature isn't included in your Google AI Ultra plan.\\nChoose Gemini Helium, Hydrogen, Neon, Carbon, or Gemini 3.5 Flash-Lite, or use a Gemini API key. Guide: https://ai.dev/connect": "此模型或功能未包含在您的 Google AI Ultra 套餐中。\\n请选择 Gemini Helium、Hydrogen、Neon、Carbon 或 Gemini 3.5 Flash-Lite，或使用 Gemini API 密钥。指南：https://ai.dev/connect"
+  }
+}

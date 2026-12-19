@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/media-output.ts",
+  "description": "v2026.12.16 禁止覆盖派生输出文件提示",
+  "replacements": {
+    "`Refusing to overwrite existing file at derived output path ${params.filePath} (requested --output ${params.outputPath}).`": "`拒绝覆盖派生输出路径中的现有文件 ${params.filePath}（请求的 --output 为 ${params.outputPath}）。`"
+  }
+}

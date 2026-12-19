@@ -1,0 +1,8 @@
+{
+  "file": "extensions/memory-core/src/tools.shared.ts",
+  "description": "v2026.12.16 记忆嵌入计费失效指引",
+  "replacements": {
+    "The embedding provider account has inactive billing.": "嵌入提供商账户的计费已失效。",
+    "Restore billing on the current provider or use keyword-only memory search.": "请恢复当前提供商的计费，或改用仅关键词记忆搜索。"
+  }
+}

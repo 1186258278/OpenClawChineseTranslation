@@ -1,0 +1,7 @@
+{
+  "file": "extensions/browser/src/browser/chrome-mcp-actions.ts",
+  "description": "v2026.12.16 浏览器密码字段检查失败提示",
+  "replacements": {
+    "Could not inspect a possible password field. Retry the snapshot before revealing any password.": "无法检查可能的密码字段。在显示任何密码前，请重试快照。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "file": "extensions/google/realtime-transcription-provider-factory.ts",
+  "description": "v2026.12.16 Gemini Live 实时转录提示与错误",
+  "replacements": {
+    "Gemini Live Transcription": "Gemini Live 实时转录",
+    "Google did not confirm all speech before the connection ended. Retry the missing segment.": "Google 在连接结束前未能确认所有语音。请重试缺失的片段。",
+    "Gemini Live transcription error": "Gemini Live 转录出错",
+    "`Google streaming transcription requires ${GOOGLE_REALTIME_TRANSCRIPTION_DEFAULT_MODEL}. Correct or omit the requested model override.`": "`Google 流式转录要求使用 ${GOOGLE_REALTIME_TRANSCRIPTION_DEFAULT_MODEL}。请更正或省略所请求的模型覆盖设置。`",
+    "Gemini API key missing. Set GEMINI_API_KEY or configure a Google API key.": "缺少 Gemini API 密钥。请设置 GEMINI_API_KEY 或配置 Google API 密钥。",
+    "Gemini Live transcription connection timeout": "Gemini Live 转录连接超时",
+    "Gemini Live transcription connection closed before ready": "Gemini Live 转录在就绪前已关闭连接",
+    "Gemini Live transcription reconnect limit reached": "Gemini Live 转录已达重连上限"
+  }
+}

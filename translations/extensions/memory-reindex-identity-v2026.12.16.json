@@ -1,0 +1,8 @@
+{
+  "file": "extensions/memory-core/src/memory/manager-reindex-state.ts",
+  "description": "v2026.12.16 记忆索引模型与维度变化提示",
+  "replacements": {
+    "embedding model identity changed": "嵌入模型标识已更改",
+    "index vector dimensions changed": "索引向量维度已更改"
+  }
+}

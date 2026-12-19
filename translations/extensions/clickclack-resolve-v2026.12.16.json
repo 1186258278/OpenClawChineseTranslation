@@ -1,0 +1,8 @@
+{
+  "file": "extensions/clickclack/src/resolve.ts",
+  "description": "v2026.12.16 ClickClack 选择器歧义提示",
+  "replacements": {
+    "`Ambiguous ClickClack ${kind} \"${selector}\" (${matches.map((match) => match.id).join(\", \")}): `": "`ClickClack ${kind} 存在歧义：“${selector}”（${matches.map((match) => match.id).join(\", \")}）：`",
+    "provide a unique name or an explicit id": "请提供唯一名称或显式 id"
+  }
+}

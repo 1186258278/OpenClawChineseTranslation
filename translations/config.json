@@ -110,7 +110,10 @@
       "cli/daemon-guidance-v2026.12.15.json",
       "cli/id-remote-access-v2026.12.15.json",
       "cli/pairing-owner-v2026.12.15.json",
-      "cli/update-restart-status-v2026.12.15.json"
+      "cli/update-restart-status-v2026.12.15.json",
+      "cli/video-resolution-v2026.12.16.json",
+      "cli/media-output-v2026.12.16.json",
+      "cli/secrets-warning-v2026.12.16.json"
     ],
     "wizard": [
       "wizard/onboarding.json",
@@ -252,7 +255,9 @@
       "commands/doctor-post-upgrade-v2026.12.15.json",
       "commands/doctor-cron-repair-plan-v2026.12.15.json",
       "commands/doctor-session-transcripts-v2026.12.15.json",
-      "commands/doctor-gateway-legacy-services-v2026.12.15.json"
+      "commands/doctor-gateway-legacy-services-v2026.12.15.json",
+      "commands/update-cleanup-report-v2026.12.16.json",
+      "commands/cleanup-credentials-v2026.12.16.json"
     ],
     "daemon": [
       "daemon/systemd-hints.json"
@@ -297,7 +302,8 @@
       "dashboard/lobster-pet-lore-v2026.10.5.json",
       "dashboard/schema-labels-environment-v2026.11.2.json",
       "dashboard/schema-labels-messages-v2026.11.2.json",
-      "dashboard/schema-database-v2026.11.2.json"
+      "dashboard/schema-database-v2026.11.2.json",
+      "dashboard/schema-help-runtime-v2026.12.16.json"
     ],
     "extensions": [
       "extensions/feishu.json",
@@ -431,7 +437,23 @@
       "extensions/ollama-pull-gateway-v2026.12.15.json",
       "extensions/ollama-setup-pull-v2026.12.15.json",
       "extensions/telegram-doctor-v2026.12.15.json",
-      "extensions/synology-doctor-v2026.12.15.json"
+      "extensions/synology-doctor-v2026.12.15.json",
+      "extensions/memory-billing-v2026.12.16.json",
+      "extensions/memory-reindex-identity-v2026.12.16.json",
+      "extensions/msteams-attachment-v2026.12.16.json",
+      "extensions/litellm-models-v2026.12.16.json",
+      "extensions/lmstudio-models-v2026.12.16.json",
+      "extensions/ollama-chat-model-v2026.12.16.json",
+      "extensions/clickclack-resolve-v2026.12.16.json",
+      "extensions/google-video-v2026.12.16.json",
+      "extensions/google-plan-error-v2026.12.16.json",
+      "extensions/google-realtime-transcription-v2026.12.16.json",
+      "extensions/browser-origin-barrier-v2026.12.16.json",
+      "extensions/browser-relay-debugger-v2026.12.16.json",
+      "extensions/browser-snapshot-capture-v2026.12.16.json",
+      "extensions/browser-chrome-mcp-actions-v2026.12.16.json",
+      "extensions/browser-chrome-mcp-routing-v2026.12.16.json",
+      "extensions/codex-spawn-broker-v2026.12.16.json"
     ],
     "plugins": [
       "plugins/provider-auth-mode.json",

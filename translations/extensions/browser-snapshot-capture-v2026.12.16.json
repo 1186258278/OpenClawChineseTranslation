@@ -1,0 +1,8 @@
+{
+  "file": "extensions/browser/src/browser/pw-role-snapshot-capture.ts",
+  "description": "v2026.12.16 浏览器快照捕获限制提示",
+  "replacements": {
+    "Browser snapshot capture timed out.": "浏览器快照捕获超时。",
+    "Snapshot selector crossed a frame boundary. Select the frame explicitly.": "快照选择器跨越了框架边界。请显式选择框架。"
+  }
+}

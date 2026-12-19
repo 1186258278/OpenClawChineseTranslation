@@ -1,0 +1,7 @@
+{
+  "file": "extensions/lmstudio/src/models.ts",
+  "description": "v2026.12.16 LM Studio 模型推理能力不匹配提示",
+  "replacements": {
+    "`LM Studio model does not support ${params.modelType} inference`": "`LM Studio 模型不支持 ${params.modelType} 推理`"
+  }
+}

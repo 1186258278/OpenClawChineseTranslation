@@ -1,0 +1,7 @@
+{
+  "file": "extensions/msteams/src/messenger.ts",
+  "description": "v2026.12.16 Teams 附件 URL 安全拒绝提示",
+  "replacements": {
+    "Teams attachment rejected. Use a public HTTP or HTTPS URL and remove any embedded username or password.": "Teams 附件已被拒绝。请使用公开的 HTTP 或 HTTPS URL，并移除其中嵌入的用户名或密码。"
+  }
+}

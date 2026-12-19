@@ -1,0 +1,7 @@
+{
+  "file": "extensions/litellm/index.ts",
+  "description": "v2026.12.16 LiteLLM 无可用聊天模型提示",
+  "replacements": {
+    "the proxy returned no eligible chat models": "代理未返回符合条件的聊天模型"
+  }
+}

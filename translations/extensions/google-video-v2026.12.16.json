@@ -1,0 +1,24 @@
+{
+  "file": "extensions/google/video-generation-provider.ts",
+  "description": "v2026.12.16 Google 视频生成错误与交互响应提示",
+  "replacements": {
+    "Select Google video explicitly. Google stores the prompt and any reference image.": "请明确选择 Google 视频模型。Google 会存储提示词和任何参考图像。",
+    "`Google shut down the Veo preview video models; ${model} is no longer available. `": "`Google 已停止 Veo 预览视频模型；${model} 已不再可用。 `",
+    "`Use google/${DEFAULT_GOOGLE_VIDEO_MODEL} instead.`": "`请改用 google/${DEFAULT_GOOGLE_VIDEO_MODEL}。`",
+    "Google video generation does not support input videos.": "Google 视频生成不支持输入视频。",
+    "Google video generation can't use an image URL. Attach the image or pass a local image file instead.": "Google 视频生成无法使用图像 URL。请附加图像或传入本地图像文件。",
+    "`Google video generation does not support the ${inputImage.role} image role; use first_frame or reference_image.`": "`Google 视频生成不支持 ${inputImage.role} 图像角色；请使用 first_frame 或 reference_image。`",
+    "`Google video interaction response exceeds ${maxBytes} bytes`": "`Google 视频交互响应超过 ${maxBytes} 字节`",
+    "Google video interaction response": "Google 视频交互响应",
+    "`Google video generation returned no video (${details.join(\"; \")})`": "`Google 视频生成未返回视频（${details.join(\"; \")}）`",
+    "`Google generated video download exceeds ${maxVideoBytes} bytes`": "`Google 生成的视频下载超过 ${maxVideoBytes} 字节`",
+    "Google video generation returned malformed base64 video data": "Google 视频生成返回了格式错误的 base64 视频数据",
+    "Google generated video missing bounded download URL": "Google 生成的视频缺少受限的下载 URL",
+    "Google video generation did not finish in time": "Google 视频生成未及时完成",
+    "`Google generated video file ${state === \"FAILED\" ? \"failed processing\" : `has state ${String(state)}`}${detail.length ? `: ${detail.join(\" \")}` : \"\"}`": "`Google 生成的视频文件${state === \"FAILED\" ? \"处理失败\" : `状态为 ${String(state)}`}${detail.length ? `：${detail.join(\" \")}` : \"\"}`",
+    "Google generated video download": "Google 生成的视频下载",
+    "`Failed to download Google generated video: ${response.status} ${response.statusText}`": "`无法下载 Google 生成的视频：${response.status} ${response.statusText}`",
+    "`${downloadLabel} exceeds ${maxBytes} bytes`": "`${downloadLabel}超过 ${maxBytes} 字节`",
+    "`${downloadLabel} stalled after ${chunkTimeoutMs}ms`": "`${downloadLabel}在 ${chunkTimeoutMs}ms 后停滞`"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/update-automatic-cleanup-report.ts",
+  "description": "v2026.12.16 更新清理保留原因",
+  "replacements": {
+    "its database file is not the one the migration wrote; kept for manual verification": "其数据库文件并非迁移所写入的文件；已保留以供手动核验"
+  }
+}

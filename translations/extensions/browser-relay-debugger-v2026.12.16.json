@@ -1,0 +1,8 @@
+{
+  "file": "extensions/browser/chrome-extension/modules/relay-debugger.js",
+  "description": "v2026.12.16 浏览器中继调试器错误",
+  "replacements": {
+    "Debugger frame tree unavailable": "调试器框架树不可用",
+    "Cannot attach to this target.": "无法附加到此目标。"
+  }
+}
