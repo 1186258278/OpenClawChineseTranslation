@@ -135,7 +135,21 @@ jobs:
           if npm view "@qingchencloud/openclaw-zh@$VERSION" version >/dev/null 2>&1; then
             echo "✅ npm 已存在 @qingchencloud/openclaw-zh@$VERSION，跳过重复发布。"
           else
-            npm publish ./docker-context/openclaw-runtime.tgz --access public --tag latest --ignore-scripts
+            PUBLISH_LOG="$RUNNER_TEMP/npm-publish.log"
+            set +e
+            npm publish ./docker-context/openclaw-runtime.tgz --access public --tag latest --ignore-scripts 2>&1 | tee "$PUBLISH_LOG"
+            PUBLISH_STATUS=${PIPESTATUS[0]}
+            set -e
+            if [ "$PUBLISH_STATUS" -eq 0 ]; then
+              exit 0
+            fi
+            if npm view "@qingchencloud/openclaw-zh@$VERSION" version >/dev/null 2>&1; then
+              echo "✅ npm 已可回读 @qingchencloud/openclaw-zh@$VERSION，按幂等成功处理。"
+            elif grep -Eqi 'cannot publish over.*previously published|EPUBLISHCONFLICT' "$PUBLISH_LOG"; then
+              echo "✅ npm 已接受 @qingchencloud/openclaw-zh@$VERSION（重发返回版本冲突），按幂等成功处理。"
+            else
+              exit "$PUBLISH_STATUS"
+            fi
           fi
 
       - name: 同步 npmmirror 镜像源
