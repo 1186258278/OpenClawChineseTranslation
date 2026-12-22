@@ -128,7 +128,15 @@ jobs:
 
       - name: 发布到 npm (@latest)
         # 与双架构 Docker 使用同一个已完成 prepack 的归档，避免重打包丢失隐藏元数据。
-        run: npm publish ./docker-context/openclaw-runtime.tgz --access public --tag latest --ignore-scripts
+        env:
+          VERSION: ${{ needs.prepare.outputs.release_version }}
+        run: |
+          set -euo pipefail
+          if npm view "@qingchencloud/openclaw-zh@$VERSION" version >/dev/null 2>&1; then
+            echo "✅ npm 已存在 @qingchencloud/openclaw-zh@$VERSION，跳过重复发布。"
+          else
+            npm publish ./docker-context/openclaw-runtime.tgz --access public --tag latest --ignore-scripts
+          fi
 
       - name: 同步 npmmirror 镜像源
         run: |
