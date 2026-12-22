@@ -1,7 +1,7 @@
 {
   "file": "src/cli/capability-cli/video.ts",
-  "description": "v2026.12.16 视频分辨率提示补充 4K",
+  "description": "v2026.12.17 视频分辨率参数改为提供商自定义提示",
   "replacements": {
-    "Resolution hint: 360P, 480P, 540P, 720P, 768P, 1080P, or 4K": "分辨率提示：360P、480P、540P、720P、768P、1080P 或 4K"
+    "Provider resolution hint, such as 720p or 4K": "提供商分辨率提示，例如 720p 或 4K"
   }
 }

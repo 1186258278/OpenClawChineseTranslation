@@ -1,7 +1,8 @@
 {
-  "file": "extensions/whatsapp/src/inbound/socket-session.ts",
-  "description": "v2026.12.14 WhatsApp 媒体上传失败的用户提示",
+  "file": "extensions/whatsapp/src/inbound/socket-send.ts",
+  "description": "WhatsApp 媒体上传与主动外联时间锁错误提示",
   "replacements": {
-    "`WhatsApp ${BAILEYS_MEDIA_UPLOAD_FAILED}`": "`WhatsApp 媒体上传在所有主机上均失败`"
+    "`WhatsApp ${BAILEYS_MEDIA_UPLOAD_FAILED}`": "`WhatsApp 媒体上传在所有主机上均失败`",
+    "`WhatsApp reachout timelock is active; direct messages are temporarily blocked${details.length ? ` (${details.join(\", \")})` : \"\"}`": "`WhatsApp 外联时间锁当前生效，暂时无法发送私聊消息${details.length ? `（${details.join(\"、\")}）` : \"\"}`"
   }
 }

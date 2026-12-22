@@ -1,0 +1,7 @@
+{
+  "file": "extensions/whatsapp/src/auto-reply/deliver-reply.ts",
+  "description": "v2026.12.17 WhatsApp 媒体与文本回退均失败的提示",
+  "replacements": {
+    "\"WhatsApp media and text fallback failed\"": "\"WhatsApp 媒体与文本回退发送均失败\""
+  }
+}

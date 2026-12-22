@@ -1,0 +1,8 @@
+{
+  "file": "extensions/codex/src/app-server/transcript-mirror.ts",
+  "description": "v2026.12.17 Codex 异步消息投递状态提示",
+  "replacements": {
+    "\"OpenClaw couldn’t deliver a Codex update after a problem saving it to chat history.\"": "\"OpenClaw 因聊天记录保存问题，无法投递这条 Codex 更新。\"",
+    "\"OpenClaw couldn’t load a saved Codex update to send it here.\"": "\"OpenClaw 无法加载已保存的 Codex 更新来在此处发送。\""
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "file": "src/commands/doctor/shared/google-adaptive-config-repair.ts",
+  "description": "v2026.12.17 Google adaptive 思考配置迁移记录",
+  "replacements": {
+    "`Migrated ${params.scopeLabel}.${key}.params.thinking from \"adaptive\" to \"${resolved.level}\".`": "`已将 ${params.scopeLabel}.${key}.params.thinking 从 \"adaptive\" 迁移为 \"${resolved.level}\"。`",
+    "`Pinned ${params.scopeLabel}.${targetKey}.params.thinking to \"${resolved.level}\" ${params.reason}.`": "`已将 ${params.scopeLabel}.${targetKey}.params.thinking 固定为 \"${resolved.level}\"，${params.reason}。`",
+    "to preserve prior \"adaptive\" behavior while keeping agents.defaults.thinkingDefault=\"adaptive\" for other models": "以保留此前 \"adaptive\" 行为，同时为其他模型保留 agents.defaults.thinkingDefault=\"adaptive\"",
+    "`Pinned ${scopePrefix}.models.${key}.params.thinking to \"${resolved.level}\" to preserve prior effective agent thinkingDefault=\"adaptive\" precedence.`": "`已将 ${scopePrefix}.models.${key}.params.thinking 固定为 \"${resolved.level}\"，以保留此前有效的智能体 thinkingDefault=\"adaptive\" 优先级。`",
+    "`Pinned ${scopePrefix}.models.${key}.params.thinking to \"adaptive\" to preserve prior effective agent thinkingDefault=\"adaptive\" precedence.`": "`已将 ${scopePrefix}.models.${key}.params.thinking 固定为 \"adaptive\"，以保留此前有效的智能体 thinkingDefault=\"adaptive\" 优先级。`",
+    "`Replaced ${scopePrefix}.thinkingDefault=\"adaptive\" with per-model pins so unaffected models preserve prior effective \"adaptive\" behavior.`": "`已将 ${scopePrefix}.thinkingDefault=\"adaptive\" 替换为按模型分别固定的设置，使未受影响的模型保留此前有效的 \"adaptive\" 行为。`",
+    "to preserve prior \"adaptive\" behavior without affecting other models in this agent": "以保留此前 \"adaptive\" 行为，同时不影响此智能体中的其他模型",
+    "`Migrated ${scopePrefix}.thinkingDefault from \"adaptive\" to \"${uniformLevel}\" for allowlist-scoped Google models.`": "`已将允许列表范围内的 Google 模型所用 ${scopePrefix}.thinkingDefault 从 \"adaptive\" 迁移为 \"${uniformLevel}\"。`",
+    "to preserve prior \"adaptive\" behavior for this agent route": "以保留此前 \"adaptive\" 行为，适用于此智能体路由"
+  }
+}

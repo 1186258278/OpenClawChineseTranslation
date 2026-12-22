@@ -1,11 +1,10 @@
 {
   "file": "src/commands/cleanup-utils.ts",
-  "description": "v2026.11.6 保留路径与补全注册清理提示",
+  "description": "v2026.12.17 保留路径、补全注册与配置文件清理保护提示",
   "replacements": {
     "`Cannot verify preserved workspace path ${shortenHomeInString(unresolved.requested)}. Use the exact on-disk entry spelling, restore access or repair its links, then retry.`": "`无法验证要保留的工作区路径 ${shortenHomeInString(unresolved.requested)}。请使用磁盘条目的精确拼写，恢复访问权限或修复其链接，然后重试。`",
     "terminalText`[dry-run] remove completion registration from ${shortenHomeInString(profilePath)}`": "terminalText`[dry-run] 从 ${shortenHomeInString(profilePath)} 移除补全注册`",
     "terminalText`Removed completion registration from ${shortenHomeInString(profilePath)}`": "terminalText`已从 ${shortenHomeInString(profilePath)} 移除补全注册`",
-    "Cannot remove the selected config because it is not a file or symlink.": "无法移除所选配置，因为它不是文件或符号链接。",
     "Cannot remove the selected config because a preserved workspace needs that path. Select a separate config file and retry.": "无法移除所选配置，因为某个受保留的工作区需要该路径。请选择单独的配置文件后重试。",
     "Cannot preserve the configuration needed to identify custom workspaces because its lookup depends on removable state. Move the custom workspaces outside the state directory, update the configuration, and retry.": "无法保留识别自定义工作区所需的配置，因为其查找依赖可移除的状态。请将自定义工作区移出状态目录，更新配置后重试。",
     "Cannot remove credentials because a preserved workspace needs that link. Select a separate credentials directory and retry.": "无法移除凭据，因为某个受保留的工作区需要该链接。请选择单独的凭据目录后重试。",
@@ -18,6 +17,7 @@
     "Cannot remove an unsafe workspace path. Choose a dedicated workspace directory.": "无法移除不安全的工作区路径。请选择专用工作区目录。",
     "Selected config handled by state cleanup: ${shortenHomeInString(cleanup.configPath)}": "所选配置已由状态清理处理：${shortenHomeInString(cleanup.configPath)}",
     "Removed ${shortenHomeInString(cleanup.configPath)}": "已移除 ${shortenHomeInString(cleanup.configPath)}",
-    "Resource inventory: ${warning}": "资源清单：${warning}"
+    "Resource inventory: ${warning}": "资源清单：${warning}",
+    "Cannot remove the selected config because it is not a file or symlink. Check OPENCLAW_CONFIG_PATH and retry with the config file path.": "无法移除所选配置，因为它不是文件或符号链接。请检查 OPENCLAW_CONFIG_PATH，并使用配置文件路径重试。"
   }
 }

@@ -113,7 +113,8 @@
       "cli/update-restart-status-v2026.12.15.json",
       "cli/video-resolution-v2026.12.16.json",
       "cli/media-output-v2026.12.16.json",
-      "cli/secrets-warning-v2026.12.16.json"
+      "cli/secrets-warning-v2026.12.16.json",
+      "cli/update-owed-v2026.12.17.json"
     ],
     "wizard": [
       "wizard/onboarding.json",
@@ -257,7 +258,9 @@
       "commands/doctor-session-transcripts-v2026.12.15.json",
       "commands/doctor-gateway-legacy-services-v2026.12.15.json",
       "commands/update-cleanup-report-v2026.12.16.json",
-      "commands/cleanup-credentials-v2026.12.16.json"
+      "commands/cleanup-credentials-v2026.12.16.json",
+      "commands/google-adaptive-config-v2026.12.17.json",
+      "commands/doctor-google-adaptive-preview-v2026.12.17.json"
     ],
     "daemon": [
       "daemon/systemd-hints.json"
@@ -453,7 +456,10 @@
       "extensions/browser-snapshot-capture-v2026.12.16.json",
       "extensions/browser-chrome-mcp-actions-v2026.12.16.json",
       "extensions/browser-chrome-mcp-routing-v2026.12.16.json",
-      "extensions/codex-spawn-broker-v2026.12.16.json"
+      "extensions/codex-spawn-broker-v2026.12.16.json",
+      "extensions/codex-transcript-mirror-v2026.12.17.json",
+      "extensions/irc-send-v2026.12.17.json",
+      "extensions/whatsapp-reply-delivery-v2026.12.17.json"
     ],
     "plugins": [
       "plugins/provider-auth-mode.json",

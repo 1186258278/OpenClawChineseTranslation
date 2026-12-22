@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/update-cli/update-command-owed.ts",
+  "description": "v2026.12.17 待补服务定义检查错误提示",
+  "replacements": {
+    "`Owed service definition check failed: ${formatErrorMessage(error)}`": "`待补服务定义检查失败：${formatErrorMessage(error)}`"
+  }
+}

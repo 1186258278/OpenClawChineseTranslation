@@ -1,9 +1,8 @@
 {
   "file": "extensions/acpx/src/agy-contained.ts",
-  "description": "v2026.12.15 Antigravity 受限会话诊断",
+  "description": "受限会话诊断（v2026.12.17 移除登录令牌文件预检提示）",
   "replacements": {
     "`${path.join(cwd, \".agents\")} must not exist.`": "`${path.join(cwd, \".agents\")} 不得存在。`",
-    "`${token} is missing. Sign in with \\`agy --login\\`, then retry.`": "`${token} 缺失。请使用 \\`agy --login\\` 登录后重试。`",
     "`${cwd} is inside the git repository at ${dir}. Move the OpenClaw state directory outside any git repository.`": "`${cwd} 位于 Git 仓库 ${dir} 内。请将 OpenClaw 状态目录移出所有 Git 仓库。`",
     "`its launch must not pass ${SKIP_PERMISSIONS_FLAG}.`": "`启动时不得传入 ${SKIP_PERMISSIONS_FLAG}。`",
     "`it stayed in permission mode \"${applied?.currentValue ?? mode?.currentValue ?? \"unknown\"}\" instead of \"default\".`": "`它停留在权限模式“${applied?.currentValue ?? mode?.currentValue ?? \"unknown\"}”，而不是 \"default\"。`",

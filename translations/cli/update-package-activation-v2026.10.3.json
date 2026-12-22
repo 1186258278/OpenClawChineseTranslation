@@ -1,5 +1,7 @@
 {
   "file": "src/cli/update-cli/update-command-run.ts",
-  "description": "更新包激活恢复提示汉化（v2026.10.3）",
-  "replacements": {}
+  "description": "更新包激活恢复及 v2026.12.17 Git 更新参数校验提示",
+  "replacements": {
+    "`--sha cannot be used with --channel ${requestedChannel} because it switches to a package install.`": "`--sha 不能与 --channel ${requestedChannel} 一起使用，因为该渠道会切换为软件包安装。`"
+  }
 }

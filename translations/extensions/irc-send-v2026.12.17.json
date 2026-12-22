@@ -1,0 +1,7 @@
+{
+  "file": "extensions/irc/src/send.ts",
+  "description": "v2026.12.17 IRC 禁用账户发送错误",
+  "replacements": {
+    "`IRC is disabled for account \"${account.accountId}\".`": "`账户 \"${account.accountId}\" 的 IRC 已禁用。`"
+  }
+}
