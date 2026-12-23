@@ -1,0 +1,10 @@
+{
+  "file": "src/commands/doctor-session-legacy-worker-prompts.ts",
+  "description": "v2026.12.18 Doctor 旧版工作器指令检查与修复提示",
+  "replacements": {
+    "`OpenClaw kept the instructions in session ${session.sessionId} because it couldn’t verify who added them.`": "`由于无法核验添加者，OpenClaw 保留了会话 ${session.sessionId} 中的指令。`",
+    "`Found outdated worker instructions in ${countLabel(count, \"session\")}. Run \"openclaw doctor --fix\" to remove them.`": "`在 ${countLabel(count, \"session\")} 中发现过时的工作器指令。请运行 \"openclaw doctor --fix\" 将其移除。`",
+    "`Saved pre-repair SQLite backup: ${backup}`": "`已保存修复前 SQLite 备份：${backup}`",
+    "`Removed outdated worker instructions from ${countLabel(count, \"session\")}. Your messages and attachments are unchanged.`": "`已从 ${countLabel(count, \"session\")} 移除过时的工作器指令。你的消息和附件未改变。`"
+  }
+}

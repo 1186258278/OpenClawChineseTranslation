@@ -1,0 +1,13 @@
+{
+  "file": "src/config/schema.help.agents.ts",
+  "description": "v2026.12.18 智能体公开卡片、上下文交接与拒绝恢复配置帮助",
+  "replacements": {
+    "  \"agents.entries.*.publicCard\":\n    \"Set an optional background color or public illustration for this agent’s session previews. This does not publish a session.\"": "  \"agents.entries.*.publicCard\":\n    \"为此智能体的会话预览设置可选背景色或公开插图。此设置不会发布会话。\"",
+    "  \"agents.entries.*.publicCard.backgroundColor\":\n    \"Optional solid background in #RRGGBB format instead of the default dark gradient. Text switches between light and dark for contrast.\"": "  \"agents.entries.*.publicCard.backgroundColor\":\n    \"可选的 #RRGGBB 格式纯色背景，用于替代默认深色渐变。文字会根据对比度在浅色和深色之间切换。\"",
+    "  \"agents.entries.*.publicCard.artwork\":\n    \"Public artwork for the right side of the card. Use a base64 PNG data URI up to 256 KiB and 2048 pixels per side, not a path or URL.\"": "  \"agents.entries.*.publicCard.artwork\":\n    \"卡片右侧的公开插图。请使用最大 256 KiB、每边最多 2048 像素的 base64 PNG data URI，勿填写路径或 URL。\"",
+    "  \"agents.defaults.embeddedAgent.cyberFailover.mode\":\n    'Enable automatic refusal recovery (\"auto\", default) or keep provider refusals terminal (\"off\").',": "  \"agents.defaults.embeddedAgent.cyberFailover.mode\":\n    \"启用自动拒绝恢复（“auto”，默认），或让提供商的拒绝保持为最终结果（“off”）。\",",
+    "  \"agents.defaults.contextHandoff\":\n    \"Controls the bounded history cap sent when switching models, falling back, or resuming a large session after prompt cache expiry.\"": "  \"agents.defaults.contextHandoff\":\n    \"控制切换模型、回退，或在提示缓存过期后恢复大型会话时发送的有界历史记录上限。\"",
+    "  \"agents.defaults.contextHandoff.maxBytes\":\n    'Maximum history bytes included in a context handoff view (bytes or size string such as \"256kb\" or \"1mb\"; default: 64000 bytes). Set to 0 to disable the fixed byte ceiling; when windowShare is also unset, handoff truncation is disabled and full history is kept (still narrowed by compaction.maxActiveTranscriptBytes if set).',": "  \"agents.defaults.contextHandoff.maxBytes\":\n    \"上下文交接视图包含的最大历史字节数（可填字节数或“256kb”、“1mb”等大小字符串；默认 64000 字节）。设为 0 可禁用固定字节上限；同时未设置 windowShare 时，交接截断会停用并保留完整历史（若已设置 compaction.maxActiveTranscriptBytes，仍受其约束）。\",",
+    "  \"agents.defaults.contextHandoff.windowShare\":\n    \"Maximum share of the target model context window (0 < share <= 1, at 4 bytes per token) that a context handoff view may use (default: 0.08 when maxBytes is unset). When set without maxBytes, only this share and compaction.maxActiveTranscriptBytes bound the handoff.\"": "  \"agents.defaults.contextHandoff.windowShare\":\n    \"上下文交接视图最多可使用的目标模型上下文窗口占比（0 < share <= 1，按每 token 4 字节计算；未设置 maxBytes 时默认为 0.08）。仅设置此项而未设置 maxBytes 时，只有此占比和 compaction.maxActiveTranscriptBytes 约束交接。\""
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "file": "src/commands/doctor/shared/legacy-config-migrations.runtime.tts.ts",
+  "description": "v2026.12.18 旧版 TTS 说话人字段迁移提示",
+  "replacements": {
+    "'tts speaker selection fields voice/voiceName/voiceId are legacy; use speakerVoice or speakerVoiceId. Run \"openclaw doctor --fix\".'": "'TTS 说话人选择字段 voice/voiceName/voiceId 已过时；请使用 speakerVoice 或 speakerVoiceId。运行 \"openclaw doctor --fix\"。'",
+    "'agents.entries.*.tts speaker selection fields voice/voiceName/voiceId are legacy; use speakerVoice or speakerVoiceId. Run \"openclaw doctor --fix\".'": "'agents.entries.*.tts 的说话人选择字段 voice/voiceName/voiceId 已过时；请使用 speakerVoice 或 speakerVoiceId。运行 \"openclaw doctor --fix\"。'",
+    "'supported channel TTS speaker selection fields voice/voiceName/voiceId are legacy; use speakerVoice or speakerVoiceId. Run \"openclaw doctor --fix\".'": "'受支持的渠道 TTS 说话人选择字段 voice/voiceName/voiceId 已过时；请使用 speakerVoice 或 speakerVoiceId。运行 \"openclaw doctor --fix\"。'"
+  }
+}

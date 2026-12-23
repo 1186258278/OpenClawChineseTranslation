@@ -1,0 +1,22 @@
+{
+  "file": "extensions/requesty/oauth.ts",
+  "description": "v2026.12.18 Requesty 登录、分组选择和 API 密钥创建提示",
+  "replacements": {
+    "`${params.label} returned malformed JSON.`": "`${params.label} 返回了格式错误的 JSON。`",
+    "`${params.label} failed (${error.status})`": "`${params.label} 失败（${error.status}）`",
+    "\"Requesty OAuth token exchange returned no usable access token.\"": "\"Requesty OAuth 令牌交换未返回可用的访问令牌。\"",
+    "\"Requesty group lookup returned an unexpected response.\"": "\"Requesty 分组查询返回了意外响应。\"",
+    "`Requesty signed you in, but your account is not in a group that can own an API key yet. Sign in again in a moment, or create a key at ${REQUESTY_API_KEYS_URL} and choose Requesty API key.`": "`Requesty 已为你登录，但你的账户尚未加入可拥有 API 密钥的分组。请稍后重试登录，或在 ${REQUESTY_API_KEYS_URL} 创建密钥并选择 Requesty API 密钥。`",
+    "\"Choose the Requesty group for this API key\"": "\"选择此 API 密钥所属的 Requesty 分组\"",
+    "\"Requesty sign-in stopped because the chosen group is not one of your Requesty groups. No API key was created. Sign in again and choose a listed group.\"": "\"所选分组不属于你的 Requesty 分组，Requesty 登录已停止。未创建 API 密钥。请重新登录并选择列表中的分组。\"",
+    "\"Requesty API key creation returned no API key.\"": "\"Requesty API 密钥创建操作未返回密钥。\"",
+    "`\\nOpen this URL in your LOCAL browser:\\n\\n${signInUrl}\\n`": "`\\n请在本地浏览器中打开此 URL：\\n\\n${signInUrl}\\n`",
+    "\"Paste the Requesty redirect URL\"": "\"粘贴 Requesty 重定向 URL\"",
+    "\"Starting Requesty sign-in...\"": "\"正在启动 Requesty 登录……\"",
+    "\"Sign-in link ready\"": "\"登录链接已就绪\"",
+    "\"Creating your Requesty API key...\"": "\"正在创建 Requesty API 密钥……\"",
+    "\"Requesty API key created\"": "\"Requesty API 密钥已创建\"",
+    "\"Requesty sign-in created a new API key.\"": "\"Requesty 登录已创建新的 API 密钥。\"",
+    "`Sign in again to create a new key. Earlier keys stay active until you delete them at ${REQUESTY_API_KEYS_URL}.`": "`请重新登录以创建新密钥。较早的密钥在 ${REQUESTY_API_KEYS_URL} 被删除前仍保持有效。`"
+  }
+}

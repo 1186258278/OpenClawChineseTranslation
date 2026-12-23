@@ -1,0 +1,8 @@
+{
+  "file": "extensions/whatsapp/src/setup-dm-access.ts",
+  "description": "v2026.12.18 WhatsApp 私聊访问号码校验错误",
+  "replacements": {
+    "\"Invalid WhatsApp owner number (expected E.164 after validation).\"": "\"WhatsApp 所有者号码无效（验证后应符合 E.164 格式）。\"",
+    "\"Invalid WhatsApp allowFrom list (expected at least one E.164 number).\"": "\"WhatsApp allowFrom 列表无效（至少需要一个符合 E.164 格式的号码）。\""
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "file": "extensions/openshell/src/backend.ts",
+  "description": "v2026.12.18 OpenShell 规范工作区和镜像错误提示",
+  "replacements": {
+    "\"Could not identify the OpenShell canonical workspace node\"": "\"无法识别 OpenShell 规范工作区节点\"",
+    "\"Could not validate the OpenShell mirror reset root\"": "\"无法验证 OpenShell 镜像重置根目录\"",
+    "\"Could not resolve the OpenShell canonical workspace root\"": "\"无法解析 OpenShell 规范工作区根目录\"",
+    "\"File Transfer canonical workspace must use its resolved root: \"": "\"File Transfer 规范工作区必须使用其已解析的根目录：\"",
+    "\"OpenShell memory mutation overlaps multiple canonical workspaces\"": "\"OpenShell 记忆变更涉及多个规范工作区\"",
+    "\"OpenShell mirror source has no workspace owner\"": "\"OpenShell 镜像来源没有工作区归属\""
+  }
+}

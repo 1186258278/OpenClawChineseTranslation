@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/agent-local-turn.ts",
+  "description": "v2026.12.18 本地代理停止未完成工作的提示",
+  "replacements": {
+    "`Stopped unfinished work this run started: ${stopped.join(\", \")}`": "`已停止本次运行启动但尚未完成的工作：${stopped.join(\", \")}`"
+  }
+}

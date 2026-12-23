@@ -1,0 +1,8 @@
+{
+  "file": "src/cli/failure-output.ts",
+  "description": "v2026.12.18 本地客户端凭据或数据被占用时的提示",
+  "replacements": {
+    "\"[openclaw] Another OpenClaw process is using the local client credentials. Wait for it to finish before trying again.\"": "\"[openclaw] 另一个 OpenClaw 进程正在使用本地客户端凭据。请等待其结束后再试。\"",
+    "\"[openclaw] Another OpenClaw process is using your data. Wait for it to finish before trying again.\"": "\"[openclaw] 另一个 OpenClaw 进程正在使用你的数据。请等待其结束后再试。\""
+  }
+}

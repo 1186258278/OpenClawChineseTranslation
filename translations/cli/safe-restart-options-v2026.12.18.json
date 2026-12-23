@@ -1,0 +1,8 @@
+{
+  "file": "src/cli/daemon-cli/register-service-commands.ts",
+  "description": "v2026.12.18 立即重启和跳过等待选项",
+  "replacements": {
+    "\"Begin restart now, even if this interrupts active work\"": "\"立即开始重启，即使会中断活动工作\"",
+    "\"Skip the wait for active work (requires --safe). This can interrupt replies.\"": "\"跳过等待活动工作（需配合 --safe）。这可能中断回复。\""
+  }
+}

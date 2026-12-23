@@ -1,0 +1,16 @@
+{
+  "file": "extensions/acpx/src/native-session-command.ts",
+  "description": "v2026.12.18 ACP 代理会话列表、恢复、分叉及受限回合提示",
+  "replacements": {
+    "`Usage: /${COMMAND} threads [filter] [--agent <id>]`": "`用法：/${COMMAND} threads [filter] [--agent <id>]`",
+    "`Usage: /${COMMAND} resume <session-id> [--fork] [--agent <id>]`": "`用法：/${COMMAND} resume <session-id> [--fork] [--agent <id>]`",
+    "\"This command needs an OpenClaw chat session.\"": "\"此命令需要在 OpenClaw 聊天会话中使用。\"",
+    "\"This chat has no ACP agent session yet.\"": "\"此聊天尚无 ACP 代理会话。\"",
+    "`\\nRestricted turns run ${agent.label} in a private session store and do not continue these sessions.`": "`\\n受限回合会在私有会话存储中运行 ${agent.label}，不会继续这些会话。`",
+    "\"\\nThe search did not finish. More sessions may match; try again.\"": "\"\\n搜索未完成，可能有更多匹配会话；请重试。\"",
+    "`Forked ${agent.label} session ${escapeText(target)} into ${escapeText(sessionId)} and attached this OpenClaw session to the fork. The original session is unchanged.`": "`已将 ${agent.label} 会话 ${escapeText(target)} 分叉为 ${escapeText(sessionId)}，并把此 OpenClaw 会话附加到分叉。原会话未改变。`",
+    "`Attached this OpenClaw session to ${agent.label} session ${escapeText(sessionId)}.`": "`已将此 OpenClaw 会话附加到 ${agent.label} 会话 ${escapeText(sessionId)}。`",
+    "` Restricted turns still use a private session store.`": "` 受限回合仍使用私有会话存储。`",
+    "\"List and resume the current ACP agent's own sessions\"": "\"列出并恢复当前 ACP 代理自己的会话\""
+  }
+}

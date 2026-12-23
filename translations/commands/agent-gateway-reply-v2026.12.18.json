@@ -1,0 +1,9 @@
+{
+  "file": "src/commands/agent-gateway-reply.ts",
+  "description": "v2026.12.18 子代理停止等待状态",
+  "replacements": {
+    "\"The run stopped before its subagents finished.\"": "\"本次运行在子代理完成前已停止。\"",
+    "`Stopped waiting after ${timeoutSeconds}s. The subagents' result will be added to ${where}.`": "`等待 ${timeoutSeconds} 秒后已停止。子代理的结果仍会添加到 ${where}。`",
+    "`Stopped waiting for the subagents. Their result will still be added to ${where}.`": "`已停止等待子代理。它们的结果仍会添加到 ${where}。`"
+  }
+}

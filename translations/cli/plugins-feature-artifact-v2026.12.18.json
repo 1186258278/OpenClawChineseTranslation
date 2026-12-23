@@ -1,0 +1,11 @@
+{
+  "file": "src/cli/plugins-feature-artifact.ts",
+  "description": "v2026.12.18 插件技能产物目录和元数据校验提示",
+  "replacements": {
+    "`Skill path ${JSON.stringify(relativePath)} conflicts with generated plugin files. Move the skill resources to a separate directory or use the regular package-install flow.`": "`技能路径 ${JSON.stringify(relativePath)} 与生成的插件文件冲突。请将技能资源移至单独目录，或使用常规包安装流程。`",
+    "\"Plugin artifact skills must be in a dedicated directory, not the package root. Move the skills or use the regular package-install flow.\"": "\"插件产物技能必须放在专用目录中，不能放在包根目录。请移动这些技能，或使用常规包安装流程。\"",
+    "`Skill directory ${JSON.stringify(directory)} is inside excluded .git or node_modules content. Move the skills to a dedicated directory.`": "`技能目录 ${JSON.stringify(directory)} 位于被排除的 .git 或 node_modules 内容中。请将技能移至专用目录。`",
+    "`Skill directory ${JSON.stringify(directory)} inherits package imports that are not included in the artifact. Keep their package.json within the declared skill directory or use the regular package-install flow.`": "`技能目录 ${JSON.stringify(directory)} 继承了产物中未包含的包导入配置。请将其 package.json 保留在声明的技能目录内，或使用常规包安装流程。`",
+    "\"Skill package metadata conflicts with the bundled backend module format. Move the skills to a separate directory or use the regular package-install flow.\"": "\"技能包元数据与捆绑的后端模块格式冲突。请将技能移至单独目录，或使用常规包安装流程。\""
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/cleanup-utils.ts",
+  "description": "v2026.12.18 无法核验代理数据库时的清理保护提示",
+  "replacements": {
+    "Cannot verify which agent databases to keep because the registry is unavailable. Check OPENCLAW_OAUTH_DIR and select a credentials directory without SQLite files before retrying.": "无法核验要保留哪些代理数据库，因为注册表不可用。请检查 OPENCLAW_OAUTH_DIR，选择一个不含 SQLite 文件的凭据目录后重试。"
+  }
+}

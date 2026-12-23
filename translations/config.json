@@ -114,7 +114,12 @@
       "cli/video-resolution-v2026.12.16.json",
       "cli/media-output-v2026.12.16.json",
       "cli/secrets-warning-v2026.12.16.json",
-      "cli/update-owed-v2026.12.17.json"
+      "cli/update-owed-v2026.12.17.json",
+      "cli/plugins-feature-artifact-v2026.12.18.json",
+      "cli/hooks-deprecation-v2026.12.18.json",
+      "cli/failure-output-v2026.12.18.json",
+      "cli/safe-restart-lifecycle-v2026.12.18.json",
+      "cli/safe-restart-options-v2026.12.18.json"
     ],
     "wizard": [
       "wizard/onboarding.json",
@@ -260,7 +265,12 @@
       "commands/update-cleanup-report-v2026.12.16.json",
       "commands/cleanup-credentials-v2026.12.16.json",
       "commands/google-adaptive-config-v2026.12.17.json",
-      "commands/doctor-google-adaptive-preview-v2026.12.17.json"
+      "commands/doctor-google-adaptive-preview-v2026.12.17.json",
+      "commands/cleanup-utils-v2026.12.18.json",
+      "commands/doctor-session-legacy-worker-prompts-v2026.12.18.json",
+      "commands/agent-gateway-reply-v2026.12.18.json",
+      "commands/agent-local-turn-v2026.12.18.json",
+      "commands/legacy-config-migrations-tts-v2026.12.18.json"
     ],
     "daemon": [
       "daemon/systemd-hints.json"
@@ -306,7 +316,9 @@
       "dashboard/schema-labels-environment-v2026.11.2.json",
       "dashboard/schema-labels-messages-v2026.11.2.json",
       "dashboard/schema-database-v2026.11.2.json",
-      "dashboard/schema-help-runtime-v2026.12.16.json"
+      "dashboard/schema-help-runtime-v2026.12.16.json",
+      "dashboard/schema-labels-v2026.12.18.json",
+      "dashboard/schema-help-agents-v2026.12.18.json"
     ],
     "extensions": [
       "extensions/feishu.json",
@@ -459,7 +471,13 @@
       "extensions/codex-spawn-broker-v2026.12.16.json",
       "extensions/codex-transcript-mirror-v2026.12.17.json",
       "extensions/irc-send-v2026.12.17.json",
-      "extensions/whatsapp-reply-delivery-v2026.12.17.json"
+      "extensions/whatsapp-reply-delivery-v2026.12.17.json",
+      "extensions/llama-cpp-external-setup-v2026.12.18.json",
+      "extensions/requesty-oauth-v2026.12.18.json",
+      "extensions/acpx-sessions-v2026.12.18.json",
+      "extensions/openshell-errors-v2026.12.18.json",
+      "extensions/whatsapp-dm-access-v2026.12.18.json",
+      "extensions/voice-call-tts-v2026.12.18.json"
     ],
     "plugins": [
       "plugins/provider-auth-mode.json",

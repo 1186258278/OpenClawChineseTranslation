@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/daemon-cli/lifecycle-safe-restart.ts",
+  "description": "v2026.12.18 安全重启等待提示",
+  "replacements": {
+    "\"safe restart requested. The Gateway will skip the wait for active work and may interrupt replies.\"": "\"已请求安全重启。Gateway 将跳过等待活动工作，可能会中断回复。\""
+  }
+}

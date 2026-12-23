@@ -1,0 +1,9 @@
+{
+  "file": "extensions/voice-call/doctor-contract-api.ts",
+  "description": "v2026.12.18 Voice Call 旧版 TTS 说话人字段检查和规范化提示",
+  "replacements": {
+    "\"Check Voice Call TTS defaults, numbers and global TTS together. Choose speakerVoice or speakerVoiceId for each provider after comparing native and streaming playback.\"": "\"请一并检查 Voice Call TTS 默认值、号码设置和全局 TTS。比较原生播放与流式播放后，为每个提供商选择 speakerVoice 或 speakerVoiceId。\"",
+    "'Voice Call TTS settings use legacy speaker fields. Run \"openclaw doctor --fix\".'": "'Voice Call TTS 设置使用了旧版说话人字段。运行 \"openclaw doctor --fix\"。'",
+    "\"Normalized Voice Call TTS speaker settings for defaults and number routes.\"": "\"已规范化默认路由和号码路由的 Voice Call TTS 说话人设置。\""
+  }
+}

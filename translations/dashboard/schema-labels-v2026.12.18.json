@@ -1,0 +1,13 @@
+{
+  "file": "src/config/schema.labels.ts",
+  "description": "v2026.12.18 新增配置字段标签",
+  "replacements": {
+    "\"logging.audit.profileChanges\": \"Profile Change Audit\"": "\"logging.audit.profileChanges\": \"配置文件变更审计\"",
+    "\"agents.entries.*.publicCard\": \"Public Session Card\"": "\"agents.entries.*.publicCard\": \"公开会话卡片\"",
+    "\"agents.entries.*.publicCard.backgroundColor\": \"Card Background Color\"": "\"agents.entries.*.publicCard.backgroundColor\": \"卡片背景色\"",
+    "\"agents.entries.*.publicCard.artwork\": \"Public Card Artwork\"": "\"agents.entries.*.publicCard.artwork\": \"公开卡片插图\"",
+    "\"agents.defaults.contextHandoff.maxBytes\": \"Context Handoff Max Bytes\"": "\"agents.defaults.contextHandoff.maxBytes\": \"上下文交接最大字节数\"",
+    "\"agents.defaults.contextHandoff.windowShare\": \"Context Handoff Window Share\"": "\"agents.defaults.contextHandoff.windowShare\": \"上下文交接窗口占比\"",
+    "\"cron.labelResults\": \"Label Announced Automation Results\"": "\"cron.labelResults\": \"标注已播报的自动化结果\""
+  }
+}

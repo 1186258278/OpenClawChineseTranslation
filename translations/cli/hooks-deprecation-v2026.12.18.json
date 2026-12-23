@@ -1,0 +1,11 @@
+{
+  "file": "src/cli/hooks-cli.ts",
+  "description": "v2026.12.18 hooks update 弃用引导",
+  "replacements": {
+    "\"Deprecated alias for `openclaw plugins update`\"": "\"`openclaw plugins update` 的弃用别名\"",
+    "\"Plugin or hook-pack id or npm spec (omit with --all)\"": "\"插件或 hook 包 ID，或 npm 规格（与 --all 同用时省略）\"",
+    "\"Update all tracked plugins and hook packs\"": "\"更新所有已跟踪的插件和 hook 包\"",
+    "\"`hooks update` is deprecated. Use `plugins update` with the same options. `--all` selects both tracked plugins and hook packs.\"": "\"`hooks update` 已弃用。请改用使用相同选项的 `plugins update`。`--all` 会同时选择已跟踪的插件和 hook 包。\"",
+    "\"`openclaw hooks update` is deprecated. Use `openclaw plugins update` instead.\"": "\"`openclaw hooks update` 已弃用。请改用 `openclaw plugins update`。\""
+  }
+}
