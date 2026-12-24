@@ -1,0 +1,9 @@
+{
+  "file": "extensions/telegram/src/setup-surface.ts",
+  "description": "v2026.12.19 Telegram 机器人令牌在线检查与离线完成提示",
+  "replacements": {
+    "`OpenClaw couldn’t check your bot. You can finish setup offline.\\nDocs: ${formatDocsLink(\"/cli/channels#common-commands\")}`": "`OpenClaw 无法检查你的机器人。你可以离线完成设置。\\n文档：${formatDocsLink(\"/cli/channels#common-commands\")}`",
+    "\"Telegram connection\"": "\"Telegram 连接\"",
+    "Telegram rejected this bot token. Copy it again from @BotFather.": "Telegram 拒绝了此机器人令牌。请再次从 @BotFather 复制。"
+  }
+}

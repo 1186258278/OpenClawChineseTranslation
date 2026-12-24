@@ -1,0 +1,11 @@
+{
+  "file": "src/commands/doctor-session-sqlite-archive-coverage.ts",
+  "description": "v2026.12.19 会话归档数据库覆盖检查保护提示",
+  "replacements": {
+    "\"archived session index is not readable\"": "\"无法读取已归档会话索引\"",
+    "`${missing} of ${entries.length} chats are not in the database of agent ${ref.target.agentId}.`": "`${missing}/${entries.length} 个聊天记录不在代理 ${ref.target.agentId} 的数据库中。`",
+    "`Messages of this chat are not in the database of agent ${ref.target.agentId}.`": "`此聊天记录中的消息不在代理 ${ref.target.agentId} 的数据库中。`",
+    "`Could not check whether these chats are in the database: ${String(error)}.`": "`无法检查这些聊天记录是否在数据库中：${String(error)}。`",
+    "`${problem} Chats you deleted are counted too.`": "`${problem} 已删除的聊天记录也会计入。`"
+  }
+}

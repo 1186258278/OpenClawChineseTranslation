@@ -1,0 +1,7 @@
+{
+  "file": "extensions/browser/chrome-extension/modules/relay-connection.js",
+  "description": "v2026.12.19 Browser Relay 协议协商错误",
+  "replacements": {
+    "relay did not negotiate the selected browser relay protocol": "中继未能协商选定的浏览器中继协议"
+  }
+}

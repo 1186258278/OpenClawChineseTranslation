@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/cleanup-utils.ts",
+  "description": "v2026.12.19 Windows 登录项核验与清理试运行提示",
+  "replacements": {
+    "OpenClaw couldn’t verify the Windows login item. Check the Gateway launcher in your Startup folder before resetting.": "OpenClaw 无法核验 Windows 登录项。重置前请检查“启动”文件夹中的 Gateway 启动器。",
+    "terminalText`[dry-run] remove Windows login item ${shortenHomeInString(file)}`": "terminalText`[试运行] 移除 Windows 登录项 ${shortenHomeInString(file)}`"
+  }
+}

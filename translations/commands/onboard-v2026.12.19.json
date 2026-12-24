@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/onboard.ts",
+  "description": "v2026.12.19 导入迁移源目录与提供商参数提示",
+  "replacements": {
+    "Provide a source directory for --import-source or omit the flag.": "请为 --import-source 提供源目录，或省略该参数。",
+    "`--import-from is required for migration import. Run ${formatCliCommand(\"openclaw migrate list\")} to choose a provider.`": "`迁移导入需要指定 --import-from。运行 ${formatCliCommand(\"openclaw migrate list\")} 选择提供商。`"
+  }
+}

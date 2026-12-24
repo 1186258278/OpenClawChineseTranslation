@@ -1,0 +1,9 @@
+{
+  "file": "extensions/agentsapi/agentsapi-harness.ts",
+  "description": "v2026.12.19 Agents API 自动化命令执行与工具限制提示",
+  "replacements": {
+    "This automation requires commands to run on the Gateway, but Agents API uses its own execution environment.": "此自动化要求在 Gateway 上运行命令，但 Agents API 使用自己的执行环境。",
+    "Agents API cannot enforce the tool restrictions for this automation on its native tools.": "Agents API 无法在其原生工具上执行此自动化的工具限制。",
+    "`${reason} Choose an authorized runtime that enforces the same restrictions.`": "`${reason} 请选择可执行相同限制的已授权运行时。`"
+  }
+}

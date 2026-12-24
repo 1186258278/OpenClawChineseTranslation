@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/setup.ts",
+  "description": "v2026.12.19 无效工作区参数提示",
+  "replacements": {
+    "`Invalid --workspace: ${message}`": "`无效的 --workspace：${message}`"
+  }
+}

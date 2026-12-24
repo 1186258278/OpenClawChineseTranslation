@@ -1,0 +1,13 @@
+{
+  "file": "extensions/stencil/openclaw.plugin.json",
+  "description": "v2026.12.19 omp pass 插件描述与认证选项",
+  "replacements": {
+    "\"description\": \"omp pass models through Stencil Cloud\"": "\"description\": \"通过 Stencil Cloud 使用 omp pass 模型\"",
+    "\"choiceLabel\": \"omp pass (browser sign-in)\"": "\"choiceLabel\": \"omp pass（浏览器登录）\"",
+    "\"choiceHint\": \"Approve OpenClaw in your browser\"": "\"choiceHint\": \"在浏览器中批准 OpenClaw\"",
+    "\"groupHint\": \"Browser sign-in or API key\"": "\"groupHint\": \"浏览器登录或 API 密钥\"",
+    "\"choiceLabel\": \"omp pass API key\"": "\"choiceLabel\": \"omp pass API 密钥\"",
+    "\"choiceHint\": \"Claude, GPT, Gemini and DeepSeek on one omp pass\"": "\"choiceHint\": \"通过一个 omp pass 使用 Claude、GPT、Gemini 和 DeepSeek\"",
+    "\"cliDescription\": \"omp pass (Stencil Cloud) API key\"": "\"cliDescription\": \"omp pass（Stencil Cloud）API 密钥\""
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "file": "extensions/browser/chrome-extension/modules/relay-auth-v2.js",
+  "description": "v2026.12.19 Browser Relay v3 监听器重新配对提示",
+  "replacements": {
+    "Re-pair the extension to establish the browser relay listener.": "请重新配对扩展，以建立浏览器中继监听器。"
+  }
+}

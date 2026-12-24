@@ -1,0 +1,9 @@
+{
+  "file": "src/commands/doctor-engine-selection.ts",
+  "description": "v2026.12.19 Doctor 配置源损坏时的状态与修复提示",
+  "replacements": {
+    "Unknown. Fix the config file, then run Doctor again.": "未知。请修复配置文件，然后再次运行 Doctor。",
+    "`Doctor cannot repair this file automatically. It remains unchanged. ${sourceHint}`": "`Doctor 无法自动修复此文件。文件保持不变。${sourceHint}`",
+    "Doctor can’t check your settings until you fix the config file.": "请先修复配置文件，Doctor 才能检查你的设置。"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "file": "extensions/llama-cpp/src/external-server/setup.ts",
+  "description": "v2026.12.19 llama-server 模型加载失败提示",
+  "replacements": {
+    "`${label} reported a model load failure at ${discovery.endpoint.origin}. Check the server logs, then retry setup.`": "`${label} 报告模型在 ${discovery.endpoint.origin} 加载失败。请检查服务器日志，然后重试设置。`"
+  }
+}

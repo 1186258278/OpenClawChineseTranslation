@@ -1,0 +1,19 @@
+{
+  "file": "extensions/stencil/oauth.ts",
+  "description": "v2026.12.19 omp pass 设备登录、账户加载与令牌刷新提示",
+  "replacements": {
+    "`omp pass sign-in request failed (HTTP ${status}). Retry sign-in or use an API key.`": "`omp pass 登录请求失败（HTTP ${status}）。请重试登录或使用 API 密钥。`",
+    "omp pass sign-in returned invalid credentials. Retry sign-in.": "omp pass 登录返回了无效凭据。请重试登录。",
+    "omp pass sign-in returned an invalid device authorization response.": "omp pass 登录返回了无效的设备授权响应。",
+    "omp pass sign-in": "omp pass 登录",
+    "Approve this one-time code to connect your omp pass.": "请批准此一次性代码以连接你的 omp pass。",
+    "`Open ${verificationUrl} and enter code ${userCode} to connect your omp pass.`": "`打开 ${verificationUrl} 并输入代码 ${userCode}，以连接你的 omp pass。`",
+    "Waiting for omp pass approval…": "正在等待 omp pass 批准…",
+    "omp pass sign-in returned no account id. Retry sign-in.": "omp pass 登录未返回账户 ID。请重试登录。",
+    "omp pass sign-in could not load your account. Retry sign-in.": "omp pass 登录无法加载你的账户。请重试登录。",
+    "omp pass connected": "omp pass 已连接",
+    "omp pass sign-in stopped": "omp pass 登录已停止",
+    "omp pass refresh token is missing. Sign in again.": "缺少 omp pass 刷新令牌。请重新登录。",
+    "omp pass token refresh returned invalid credentials. Sign in again.": "omp pass 令牌刷新返回了无效凭据。请重新登录。"
+  }
+}

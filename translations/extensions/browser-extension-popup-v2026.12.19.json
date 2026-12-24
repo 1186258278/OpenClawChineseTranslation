@@ -1,0 +1,7 @@
+{
+  "file": "extensions/browser/chrome-extension/popup.js",
+  "description": "v2026.12.19 Browser Relay 错误状态提示",
+  "replacements": {
+    "Relay unavailable. Open Settings for help.": "中继不可用。请打开设置查看帮助。"
+  }
+}

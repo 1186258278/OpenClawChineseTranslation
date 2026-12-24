@@ -1,0 +1,11 @@
+{
+  "file": "extensions/browser/src/browser/extension-pairing.ts",
+  "description": "v2026.12.19 Browser Relay v3 配对前置条件与错误提示",
+  "replacements": {
+    "Browser relay pairing requires an existing extension profile": "浏览器中继配对需要已有扩展配置文件",
+    "The selected browser relay has not been paired on this host": "所选浏览器中继尚未在此主机上配对",
+    "--gateway-url must not include a path prefix; Browser Relay Authentication v3 binds the exact /browser/extension path": "--gateway-url 不能包含路径前缀；Browser Relay Authentication v3 绑定固定的 /browser/extension 路径",
+    "The selected Gateway does not own this browser relay pairing": "所选 Gateway 不拥有此浏览器中继配对",
+    "Update the running browser relay before requesting a v3 pairing.": "请先更新正在运行的浏览器中继，再请求 v3 配对。"
+  }
+}

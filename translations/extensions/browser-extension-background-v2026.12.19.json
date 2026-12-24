@@ -1,0 +1,9 @@
+{
+  "file": "extensions/browser/chrome-extension/background.js",
+  "description": "v2026.12.19 Browser Relay 重新配对、断线与超时提示",
+  "replacements": {
+    "The extension couldn’t verify the relay. Update and restart OpenClaw. If you paired manually, paste a new pairing string below and select Pair manually.": "扩展无法验证中继。请更新并重启 OpenClaw。如果是手动配对，请在下方粘贴新的配对字符串，然后选择“手动配对”。",
+    "OpenClaw is unavailable. Reconnecting automatically.": "OpenClaw 不可用，正在自动重新连接。",
+    "OpenClaw didn’t respond. Reconnecting automatically.": "OpenClaw 未响应，正在自动重新连接。"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "file": "src/cli/templates-cli.runtime.ts",
+  "description": "v2026.12.19 模板添加代理后的完成与检查提示",
+  "replacements": {
+    "`Added agent: ${finalId}`": "`已添加代理：${finalId}`",
+    "`Workspace: ${workspace}`": "`工作区：${workspace}`",
+    "`Check agent ${finalId}: ${workspace}`": "`请检查代理 ${finalId}：${workspace}`",
+    "`Check workspace: ${workspace}`": "`请检查工作区：${workspace}`"
+  }
+}

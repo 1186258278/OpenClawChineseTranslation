@@ -1,0 +1,19 @@
+{
+  "file": "extensions/stencil/index.ts",
+  "description": "v2026.12.19 omp pass/Stencil Cloud 提供商连接、登录与用量提示",
+  "replacements": {
+    "omp pass Provider": "omp pass 提供商",
+    "omp pass models through Stencil Cloud": "通过 Stencil Cloud 使用 omp pass 模型",
+    "Use a personal sk-omp-... key from your Stencil Cloud account (https://cloud.stencil.so).": "请使用 Stencil Cloud 账户中的个人 sk-omp-... 密钥（https://cloud.stencil.so）。",
+    "Stencil may limit some models on a new pass to the omp CLI; OpenClaw shows those as unavailable.": "Stencil 可能会将新的 omp pass 中部分模型限制为仅限 omp CLI 使用；OpenClaw 会将这些模型显示为不可用。",
+    "omp pass sign-in": "omp pass 登录",
+    "Approve OpenClaw in your browser": "在浏览器中批准 OpenClaw",
+    "omp pass (browser sign-in)": "omp pass（浏览器登录）",
+    "Browser sign-in or API key": "浏览器登录或 API 密钥",
+    "Usage unavailable": "用量不可用",
+    "Malformed usage response": "用量响应格式错误",
+    "`omp pass usage response stalled for ${chunkTimeoutMs}ms`": "`omp pass 用量响应停滞超过 ${chunkTimeoutMs}ms`",
+    "readWindow(\"Week\", windows.weekly7d)": "readWindow(\"周\", windows.weekly7d)",
+    "`Pass ${plan.status}`": "`套餐状态：${plan.status}`"
+  }
+}

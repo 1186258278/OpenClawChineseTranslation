@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/doctor-session-sqlite-targets.ts",
+  "description": "v2026.12.19 空会话 SQLite 存储路径参数提示",
+  "replacements": {
+    "--session-sqlite-store must not be empty. Supply a store path or omit --session-sqlite-store.": "--session-sqlite-store 不能为空。请提供存储路径，或省略 --session-sqlite-store。"
+  }
+}

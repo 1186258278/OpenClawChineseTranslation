@@ -119,7 +119,11 @@
       "cli/hooks-deprecation-v2026.12.18.json",
       "cli/failure-output-v2026.12.18.json",
       "cli/safe-restart-lifecycle-v2026.12.18.json",
-      "cli/safe-restart-options-v2026.12.18.json"
+      "cli/safe-restart-options-v2026.12.18.json",
+      "cli/config-recovery-hints-v2026.12.19.json",
+      "cli/templates-cli-runtime-v2026.12.19.json",
+      "cli/nodes-pairing-capabilities-v2026.12.19.json",
+      "cli/session-target-v2026.12.19.json"
     ],
     "wizard": [
       "wizard/onboarding.json",
@@ -270,7 +274,17 @@
       "commands/doctor-session-legacy-worker-prompts-v2026.12.18.json",
       "commands/agent-gateway-reply-v2026.12.18.json",
       "commands/agent-local-turn-v2026.12.18.json",
-      "commands/legacy-config-migrations-tts-v2026.12.18.json"
+      "commands/legacy-config-migrations-tts-v2026.12.18.json",
+      "commands/cleanup-utils-v2026.12.19.json",
+      "commands/doctor-config-preflight-legacy-v2026.12.19.json",
+      "commands/doctor-engine-selection-v2026.12.19.json",
+      "commands/doctor-session-sqlite-archive-coverage-v2026.12.19.json",
+      "commands/doctor-session-sqlite-targets-v2026.12.19.json",
+      "commands/onboard-v2026.12.19.json",
+      "commands/sandbox-explain-v2026.12.19.json",
+      "commands/sessions-lifecycle-v2026.12.19.json",
+      "commands/setup-v2026.12.19.json",
+      "commands/update-automatic-cleanup-report-v2026.12.19.json"
     ],
     "daemon": [
       "daemon/systemd-hints.json"
@@ -477,7 +491,24 @@
       "extensions/acpx-sessions-v2026.12.18.json",
       "extensions/openshell-errors-v2026.12.18.json",
       "extensions/whatsapp-dm-access-v2026.12.18.json",
-      "extensions/voice-call-tts-v2026.12.18.json"
+      "extensions/voice-call-tts-v2026.12.18.json",
+      "extensions/agentsapi-harness-v2026.12.19.json",
+      "extensions/browser-extension-background-v2026.12.19.json",
+      "extensions/browser-extension-popup-v2026.12.19.json",
+      "extensions/browser-relay-auth-v2-v2026.12.19.json",
+      "extensions/browser-relay-core-v2026.12.19.json",
+      "extensions/browser-relay-connection-v2026.12.19.json",
+      "extensions/browser-extension-pairing-v2026.12.19.json",
+      "extensions/browser-cli-extension-v2026.12.19.json",
+      "extensions/browser-gateway-request-v2026.12.19.json",
+      "extensions/codex-thread-lifecycle-errors-v2026.12.19.json",
+      "extensions/codex-session-binding-orphans-v2026.12.19.json",
+      "extensions/llama-cpp-external-setup-v2026.12.19.json",
+      "extensions/ollama-pull-gateway-v2026.12.19.json",
+      "extensions/stencil-index-v2026.12.19.json",
+      "extensions/stencil-oauth-v2026.12.19.json",
+      "extensions/stencil-plugin-manifest-v2026.12.19.json",
+      "extensions/telegram-setup-surface-v2026.12.19.json"
     ],
     "plugins": [
       "plugins/provider-auth-mode.json",

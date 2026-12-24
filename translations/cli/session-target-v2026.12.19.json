@@ -1,0 +1,8 @@
+{
+  "file": "src/cli/session-target.ts",
+  "description": "v2026.12.19 旧版 Gateway 会话短链接与字面量链接解析提示",
+  "replacements": {
+    "linkSelector === \"shortId\" ? \"short-link resolution\" : \"literal link resolution\"": "linkSelector === \"shortId\" ? \"短链接解析\" : \"字面量链接解析\"",
+    "`This gateway predates ${feature}; pass the full session key. ${sessionsListHint(gatewayUrl)}`": "`此 Gateway 尚未支持 ${feature}；请传入完整会话密钥。${sessionsListHint(gatewayUrl)}`"
+  }
+}

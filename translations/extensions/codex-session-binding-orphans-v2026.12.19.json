@@ -1,0 +1,8 @@
+{
+  "file": "extensions/codex/src/migration/session-binding-orphans.ts",
+  "description": "v2026.12.19 Codex 恢复会话的线程链接迁移预览与结果",
+  "replacements": {
+    "- Codex app-server bindings: restore thread links for recovered sessions": "- Codex app-server 绑定：恢复已恢复会话的线程链接",
+    "`Restored ${restored} Codex app-server thread link(s) for recovered sessions`": "`已为恢复的会话还原 ${restored} 个 Codex app-server 线程链接`"
+  }
+}

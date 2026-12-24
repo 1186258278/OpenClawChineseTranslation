@@ -1,0 +1,7 @@
+{
+  "file": "extensions/codex/src/app-server/thread-lifecycle-errors.ts",
+  "description": "v2026.12.19 Codex 后台命令占用时的用户提示",
+  "replacements": {
+    "Your message did not run because a background command is still running. Wait for it to finish, or send /stop, then resend your message. /stop stops the session work you can control, including background services and child tasks.": "由于仍有后台命令在运行，你的消息未执行。请等待命令结束，或发送 /stop 后重新发送消息。/stop 会停止你可控制的会话工作，包括后台服务和子任务。"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "file": "extensions/ollama/src/pull-gateway.ts",
+  "description": "v2026.12.19 Ollama 下载完成但保存连接失败提示",
+  "replacements": {
+    "`Ollama download completed, but saving the connection failed: ${formatErrorMessage(error)}`": "`Ollama 下载已完成，但保存连接失败：${formatErrorMessage(error)}`"
+  }
+}

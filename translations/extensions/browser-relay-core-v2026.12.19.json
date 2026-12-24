@@ -1,0 +1,7 @@
+{
+  "file": "extensions/browser/chrome-extension/modules/relay-core.js",
+  "description": "v2026.12.19 过期 Browser Relay 配对提示",
+  "replacements": {
+    "This pairing is out of date. Run openclaw browser extension pair --auth-version 3 on the host and pair again.": "此配对已过期。请在主机上运行 openclaw browser extension pair --auth-version 3，然后重新配对。"
+  }
+}

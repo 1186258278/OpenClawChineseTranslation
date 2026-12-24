@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/update-automatic-cleanup-report.ts",
+  "description": "v2026.12.19 自动清理保留聊天记录原因",
+  "replacements": {
+    "it may be the only copy of these chats": "它可能是这些聊天记录的唯一副本"
+  }
+}

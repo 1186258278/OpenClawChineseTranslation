@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/sessions-lifecycle.ts",
+  "description": "v2026.12.19 远程 Gateway 会话未找到提示",
+  "replacements": {
+    "Session not found on the target Gateway.": "目标 Gateway 上未找到该会话。"
+  }
+}

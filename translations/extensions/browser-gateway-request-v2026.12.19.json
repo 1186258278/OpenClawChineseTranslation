@@ -1,0 +1,7 @@
+{
+  "file": "extensions/browser/src/gateway/browser-request.ts",
+  "description": "v2026.12.19 中继元数据主机限制提示",
+  "replacements": {
+    "Relay metadata requires the selected Gateway host": "中继元数据只能从所选 Gateway 主机读取"
+  }
+}

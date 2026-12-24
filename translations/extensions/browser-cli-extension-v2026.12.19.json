@@ -1,0 +1,12 @@
+{
+  "file": "extensions/browser/src/cli/browser-cli-extension.ts",
+  "description": "v2026.12.19 Browser Relay v3 CLI 选项、元数据与旧认证警告",
+  "replacements": {
+    "--auth-version must be 2 or 3": "--auth-version 必须为 2 或 3",
+    "Legacy browser relay auth is disabled; remove --legacy-bearer and use Browser Relay Authentication v3.": "旧版浏览器中继认证已禁用；请移除 --legacy-bearer，并改用 Browser Relay Authentication v3。",
+    "Request pairing authentication version (2 or 3)": "请求配对认证版本（2 或 3）",
+    "Print non-secret Browser Relay Authentication CDP metadata": "输出不含密钥的 Browser Relay Authentication CDP 元数据",
+    "Request versioned relay metadata (2 or 3)": "请求指定版本的中继元数据（2 或 3）",
+    "Warning: --legacy-bearer reveals the relay key in an authorization header. Migrate this client to Browser Relay Authentication v3.": "警告：--legacy-bearer 会在授权标头中暴露中继密钥。请将此客户端迁移到 Browser Relay Authentication v3。"
+  }
+}

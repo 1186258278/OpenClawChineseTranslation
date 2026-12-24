@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/doctor-config-preflight-legacy-config.ts",
+  "description": "v2026.12.19 无法解析且不能自动修复的配置提示",
+  "replacements": {
+    "`Config at ${snapshot.path} is not parseable and cannot be repaired automatically. The file remains unchanged. ${formatUnparseableConfigNextSteps(snapshot.path, true)}`": "`位于 ${snapshot.path} 的配置无法解析，且无法自动修复。文件保持不变。${formatUnparseableConfigNextSteps(snapshot.path, true)}`"
+  }
+}

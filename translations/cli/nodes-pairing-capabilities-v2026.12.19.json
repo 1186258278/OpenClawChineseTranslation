@@ -1,0 +1,9 @@
+{
+  "file": "src/cli/nodes-cli/pairing-render.ts",
+  "description": "v2026.12.19 节点配对请求新增能力提示",
+  "replacements": {
+    "`${command}${known && !known.has(command) ? \" (new)\" : \"\"}`": "`${command}${known && !known.has(command) ? \"（新增）\" : \"\"}`",
+    "`${cap} (new)`": "`${cap}（新增）`",
+    "`${request.requestId}: capabilities ${capabilities}`": "`${request.requestId}：新增能力 ${capabilities}`"
+  }
+}

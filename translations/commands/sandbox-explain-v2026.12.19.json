@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/sandbox-explain.ts",
+  "description": "v2026.12.19 Claude Code 主机运行与工具沙箱说明",
+  "replacements": {
+    "Tool sandbox: enabled": "工具沙箱：已启用",
+    "Claude Code runs on the host, outside the sandbox.": "Claude Code 在主机上运行，不受沙箱限制。"
+  }
+}

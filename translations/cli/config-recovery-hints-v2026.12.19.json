@@ -1,0 +1,10 @@
+{
+  "file": "src/cli/config-recovery-hints.ts",
+  "description": "v2026.12.19 配置损坏、重新包含与手工恢复提示",
+  "replacements": {
+    "Fix the include error shown above.": "请先修复上方显示的包含文件错误。",
+    "`Try ${formatCliCommand(\"openclaw doctor --fix\")} to remove the extra text before the config.`": "`尝试运行 ${formatCliCommand(\"openclaw doctor --fix\")}，移除配置前的多余文本。`",
+    "`Edit the config file or check the backups ${configPath}.last-good and ${configPath}.bak. If one has the settings you want, save the broken file separately, then copy the backup over it.`": "`请编辑配置文件，或检查备份文件 ${configPath}.last-good 和 ${configPath}.bak。如果某个备份包含你需要的设置，请先单独保存损坏的配置文件，再用该备份覆盖它。`",
+    "`${manual} Run \\`${formatCliCommand(\"openclaw config validate\")}\\` to check the result. To start over, move the config file aside and run ${formatCliCommand(\"openclaw onboard\")}.`": "`${manual} 运行 \\`${formatCliCommand(\"openclaw config validate\")}\\` 检查结果。若要重新开始，请移走配置文件并运行 ${formatCliCommand(\"openclaw onboard\")}。`"
+  }
+}
