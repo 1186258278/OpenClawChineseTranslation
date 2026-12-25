@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/program/register.transcripts.ts",
+  "description": "v2026.12.20 transcripts 输出选项互斥提示",
+  "replacements": {
+    "\"Choose at most one of --dir, --metadata, or --transcript\"": "\"请最多选择 --dir、--metadata 或 --transcript 中的一项\""
+  }
+}

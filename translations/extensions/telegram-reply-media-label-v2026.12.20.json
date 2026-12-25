@@ -1,0 +1,7 @@
+{
+  "file": "extensions/telegram/src/bot/delivery.replies.ts",
+  "description": "v2026.12.20 Telegram 回复媒体失败默认附件标签",
+  "replacements": {
+    "item.mediaPlan.fileName || \"Attachment\"": "item.mediaPlan.fileName || \"附件\""
+  }
+}

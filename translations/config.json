@@ -123,7 +123,12 @@
       "cli/config-recovery-hints-v2026.12.19.json",
       "cli/templates-cli-runtime-v2026.12.19.json",
       "cli/nodes-pairing-capabilities-v2026.12.19.json",
-      "cli/session-target-v2026.12.19.json"
+      "cli/session-target-v2026.12.19.json",
+      "cli/cron-invalid-agent-v2026.12.20.json",
+      "cli/channel-plugin-not-installed-v2026.12.20.json",
+      "cli/transcripts-output-option-v2026.12.20.json",
+      "cli/update-node-maintenance-v2026.12.20.json",
+      "cli/update-malformed-config-plan-v2026.12.20.json"
     ],
     "wizard": [
       "wizard/onboarding.json",
@@ -284,7 +289,9 @@
       "commands/sandbox-explain-v2026.12.19.json",
       "commands/sessions-lifecycle-v2026.12.19.json",
       "commands/setup-v2026.12.19.json",
-      "commands/update-automatic-cleanup-report-v2026.12.19.json"
+      "commands/update-automatic-cleanup-report-v2026.12.19.json",
+      "commands/gateway-tailscale-funnel-auth-v2026.12.20.json",
+      "commands/setup-workspace-selection-v2026.12.20.json"
     ],
     "daemon": [
       "daemon/systemd-hints.json"
@@ -508,7 +515,13 @@
       "extensions/stencil-index-v2026.12.19.json",
       "extensions/stencil-oauth-v2026.12.19.json",
       "extensions/stencil-plugin-manifest-v2026.12.19.json",
-      "extensions/telegram-setup-surface-v2026.12.19.json"
+      "extensions/telegram-setup-surface-v2026.12.19.json",
+      "extensions/migrate-claude-plan-v2026.12.20.json",
+      "extensions/reef-flow-review-v2026.12.20.json",
+      "extensions/reef-review-state-v2026.12.20.json",
+      "extensions/telegram-media-rejected-v2026.12.20.json",
+      "extensions/telegram-failed-media-labels-v2026.12.20.json",
+      "extensions/telegram-reply-media-label-v2026.12.20.json"
     ],
     "plugins": [
       "plugins/provider-auth-mode.json",

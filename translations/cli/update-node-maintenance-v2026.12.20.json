@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/update-cli/update-command-post-update-maintenance.ts",
+  "description": "v2026.12.20 节点仅在终端或服务中运行的更新后指引",
+  "replacements": {
+    "`This package update does not restart a running node. Wait for its work to finish. If it runs in a terminal, stop it and run \\`${run}\\`. That uses the saved pairing, so leave out pairing codes and join links, but repeat other options such as \\`--session-host\\`. If it runs as a service, run \\`${install}\\`, then \\`${restart}\\`.`": "`此软件包更新不会重启正在运行的节点。请等待其工作完成。如果节点在终端中运行，请先停止它，再运行 \\`${run}\\`。该命令会使用已保存的配对信息，因此无需再提供配对码和加入链接，但需重复指定 \\`--session-host\\` 等其他选项。如果节点作为服务运行，请运行 \\`${install}\\`，然后运行 \\`${restart}\\`。`"
+  }
+}

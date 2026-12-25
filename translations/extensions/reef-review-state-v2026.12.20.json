@@ -1,0 +1,7 @@
+{
+  "file": "extensions/reef/src/state-format.ts",
+  "description": "v2026.12.20 Reef 审核接收方无效错误",
+  "replacements": {
+    "\"invalid Reef review recipient\"": "\"Reef 审核接收方无效\""
+  }
+}

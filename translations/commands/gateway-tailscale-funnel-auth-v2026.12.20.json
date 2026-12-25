@@ -1,0 +1,10 @@
+{
+  "file": "src/commands/onboard-non-interactive/local/gateway-config.ts",
+  "description": "v2026.12.20 Tailscale Funnel 密码认证提示",
+  "replacements": {
+    "Tailscale Funnel requires password auth and cannot use \"--gateway-auth token\". ": "Tailscale Funnel 要求使用密码认证，不能使用 \"--gateway-auth token\"。",
+    "Re-run with --gateway-auth password and pass --gateway-password or set OPENCLAW_GATEWAY_PASSWORD, ": "请改用 --gateway-auth password，并提供 --gateway-password 或设置 OPENCLAW_GATEWAY_PASSWORD，",
+    "or keep Tailscale exposure off.": "或保持 Tailscale 暴露模式关闭。",
+    "Tailscale Funnel requires password auth. Pass --gateway-password or set OPENCLAW_GATEWAY_PASSWORD.": "Tailscale Funnel 要求使用密码认证。请提供 --gateway-password 或设置 OPENCLAW_GATEWAY_PASSWORD。"
+  }
+}

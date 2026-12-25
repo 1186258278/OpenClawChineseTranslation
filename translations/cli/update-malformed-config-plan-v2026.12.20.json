@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/update-cli/update-command-schema.ts",
+  "description": "v2026.12.20 配置损坏时的更新计划提示",
+  "replacements": {
+    "\"Determine the package update plan after repairing the configuration\"": "\"请先修复配置，再确定软件包更新方案\""
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/setup.ts",
+  "description": "v2026.12.20 工作区路径校验与写入摘要",
+  "replacements": {
+    "\"Choose a path without trailing spaces or environment placeholders.\"": "\"请选择不含尾随空格或环境变量占位符的路径。\"",
+    "`set workspace for ${selectedAgentId}`": "`设置 ${selectedAgentId} 的工作区`"
+  }
+}

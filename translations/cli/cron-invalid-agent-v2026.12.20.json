@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/cron-cli/shared.ts",
+  "description": "v2026.12.20 cron 无效 --agent 标识提示",
+  "replacements": {
+    "`Invalid --agent id. Use \"${formatCliCommand(\"openclaw agents list\")}\" to see configured agents.`": "`无效的 --agent 标识。请使用 \"${formatCliCommand(\"openclaw agents list\")}\" 查看已配置的代理。`"
+  }
+}

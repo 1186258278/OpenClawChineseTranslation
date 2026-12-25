@@ -1,0 +1,7 @@
+{
+  "file": "extensions/telegram/src/outbound-media-batches.ts",
+  "description": "v2026.12.20 Telegram 部分媒体拒收与重发提示",
+  "replacements": {
+    "`Delivered: ${accepted.join(\", \") || \"nothing\"}. Not delivered: ${rejected.map((item) => item.label).join(\", \")} (rejected by Telegram).${accepted.length > 0 ? \" Don't send the delivered files again.\" : \"\"}`": "`已送达：${accepted.join(\", \") || \"无\"}。未送达：${rejected.map((item) => item.label).join(\", \")}（被 Telegram 拒绝）。${accepted.length > 0 ? \"请勿再次发送已送达的文件。\" : \"\"}`"
+  }
+}

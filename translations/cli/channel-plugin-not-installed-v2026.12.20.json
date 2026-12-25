@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/error-format.ts",
+  "description": "v2026.12.20 渠道插件尚未安装提示",
+  "replacements": {
+    "`Channel plugin \"${params.id}\" is not installed. Run ${formatCliCommand(\n    `openclaw channels add --channel ${params.id}`,\n  )} first.`": "`渠道插件“${params.id}”尚未安装。请先运行 ${formatCliCommand(\n    `openclaw channels add --channel ${params.id}`,\n  )}。`"
+  }
+}

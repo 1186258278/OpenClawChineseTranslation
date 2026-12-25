@@ -1,0 +1,7 @@
+{
+  "file": "extensions/reef/src/flow.ts",
+  "description": "v2026.12.20 Reef 审核失效后的重发提示",
+  "replacements": {
+    "\"This approval no longer applies. Send the message again for a new review.\"": "\"此审批已失效。请重新发送消息，以便接受新一轮审核。\""
+  }
+}

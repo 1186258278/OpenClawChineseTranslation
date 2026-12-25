@@ -1,0 +1,7 @@
+{
+  "file": "extensions/migrate-claude/plan.ts",
+  "description": "v2026.12.20 Claude 用户级配置来源标签",
+  "replacements": {
+    "`user ${source.userClaudeJsonPath}`": "`用户 ${source.userClaudeJsonPath}`"
+  }
+}
