@@ -1,0 +1,8 @@
+{
+  "file": "ui/src/lib/cron/inventory-source.ts",
+  "description": "v2026.12.21 自动化清单变化提示",
+  "replacements": {
+    "Automation inventory changed. Refresh and try again.": "自动化清单已变更。请刷新后重试。",
+    "Cron connection changed": "Cron 连接已变更"
+  }
+}

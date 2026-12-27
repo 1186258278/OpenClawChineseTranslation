@@ -1,0 +1,9 @@
+{
+  "file": "src/commands/doctor-memory-search.ts",
+  "description": "v2026.12.21 记忆文件权限与插件更新提示",
+  "replacements": {
+    "Bundled memory no longer uses workspaceFileMode. New session imports are private (0600). Existing files keep their permissions.": "内置记忆不再使用 workspaceFileMode。新的会话导入文件为私有权限（0600）。现有文件保留原权限。",
+    "Memory file permissions": "记忆文件权限",
+    "Fix: Update the installed plugin. ${formatOfflinePluginUpdateHint([installedOwner.id], { env })}": "修复：更新已安装的插件。${formatOfflinePluginUpdateHint([installedOwner.id], { env })}"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "file": "extensions/browser/src/gateway/browser-request.ts",
+  "description": "v2026.12.21 浏览器登录网关请求状态提示",
+  "replacements": {
+    "This sign-in request has ended.": "此登录请求已结束。",
+    "Check the sign-in page to continue.": "请检查登录页面以继续。",
+    "Couldn’t open the sign-in tab. Try again.": "无法打开登录标签页。请重试。",
+    "Use the sign-in request in the Browser panel.": "请使用浏览器面板中的登录请求。",
+    "Release browser control before handing back the tab.": "交回标签页前请先释放浏览器控制。",
+    "Couldn’t notify the agent. Try again.": "无法通知代理。请重试。",
+    "Wait for sign-in to finish.": "请等待登录完成。"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "file": "extensions/browser/src/browser-login.ts",
+  "description": "v2026.12.21 浏览器代理登录请求状态与提示",
+  "replacements": {
+    "Ask for sign-in from a conversation with the Browser panel.": "请在带有浏览器面板的对话中请求登录。",
+    "Use action=tabs and select one website tab by targetId for sign-in.": "请使用 action=tabs，并通过 targetId 选择一个网站标签页进行登录。",
+    "The tab and URL don’t match. List the open tabs and select the one for sign-in.": "标签页与 URL 不匹配。请列出已打开的标签页，并选择用于登录的那个。",
+    "Sign-in is unavailable on dashboard tabs. Open the site in a regular browser tab.": "控制面板标签页不支持登录。请在常规浏览器标签页中打开该网站。",
+    "The browser restarted. Request sign-in again.": "浏览器已重启。请重新请求登录。",
+    "There’s already a sign-in request in this conversation. Continue other work until it finishes.": "此对话中已有登录请求。请继续处理其他工作，直到该请求完成。",
+    "Sign-in is already in progress on this tab.": "此标签页的登录已经进行中。",
+    "Could not show the sign-in request in chat.": "无法在聊天中显示登录请求。",
+    "The card asks the user to sign in. End your turn without another message and wait for the browser to notify you.": "卡片会要求用户登录。请结束本轮且不要追加消息，等待浏览器通知你。",
+    "This sign-in request has ended.": "此登录请求已结束。",
+    "Sign-in is in progress.": "登录正在进行中。",
+    "The agent is already being notified.": "已通知代理。",
+    "Browser sign-in cancelled for ${tab}. Continue only with work that doesn't need this sign-in.": "${tab} 的浏览器登录已取消。请只继续处理不需要此次登录的工作。",
+    "Browser sign-in returned tab ${tab}. Check whether sign-in succeeded before continuing the original task on that tab.": "浏览器登录返回了标签页 ${tab}。请先确认登录是否成功，再在该标签页继续原任务。",
+    "Browser sign-in notification failed after acceptance.": "接受登录后未能发送浏览器登录通知。",
+    "Could not notify the agent that the sign-in tab closed.": "无法通知代理登录标签页已关闭。"
+  }
+}

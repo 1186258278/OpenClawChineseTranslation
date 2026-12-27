@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/doctor-memory-quarantine-removed.ts",
+  "description": "v2026.12.21 工作区记忆自动隔离移除提示",
+  "replacements": {
+    "Workspace memory files are no longer automatically quarantined. Retained write history remains available to memory forget.": "工作区记忆文件不再自动隔离。保留的写入历史仍可供 memory forget 使用。",
+    "\"Memory\"": "\"记忆\""
+  }
+}

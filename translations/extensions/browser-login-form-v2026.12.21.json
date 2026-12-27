@@ -1,0 +1,10 @@
+{
+  "file": "extensions/browser/src/browser-login-form.ts",
+  "description": "v2026.12.21 浏览器登录表单状态与错误",
+  "replacements": {
+    "Tab unavailable": "标签页不可用",
+    "Could not clear sign-in inputs before handing back the tab.": "交回标签页前无法清除登录输入。",
+    "Invalid sign-in submission.": "登录提交无效。",
+    "Request ended": "请求已结束"
+  }
+}

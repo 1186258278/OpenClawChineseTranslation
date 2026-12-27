@@ -1,0 +1,8 @@
+{
+  "file": "extensions/codex/src/app-server/recording-account.ts",
+  "description": "v2026.12.21 Codex 录音目标账户提示",
+  "replacements": {
+    "The recording destination changed or could not be verified. Check your Codex account and send the recording again.": "录音目标已变更或无法验证。请检查你的 Codex 账户，然后重新发送录音。",
+    "The recording destination cannot be verified on this shared Codex server. Use a local Codex process or select a verifiable ChatGPT account.": "无法在此共享 Codex 服务器上验证录音目标。请使用本地 Codex 进程，或选择可验证的 ChatGPT 账户。"
+  }
+}

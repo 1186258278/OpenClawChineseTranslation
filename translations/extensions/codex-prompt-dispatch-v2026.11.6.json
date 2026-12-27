@@ -2,6 +2,7 @@
   "file": "extensions/codex/src/app-server/run-attempt-turn-request.ts",
   "description": "Codex 请求派发缺少输入范围提示",
   "replacements": {
-    "\"Codex prompt input range is missing before provider dispatch\"": "\"派发到提供商前缺少 Codex 提示词输入范围\""
+    "\"Codex prompt input range is missing before provider dispatch\"": "\"派发到提供商前缺少 Codex 提示词输入范围\"",
+    "The selected Codex model does not support audio input. Choose a model that accepts audio and try again.": "所选 Codex 模型不支持音频输入。请选择支持音频的模型后重试。"
   }
 }

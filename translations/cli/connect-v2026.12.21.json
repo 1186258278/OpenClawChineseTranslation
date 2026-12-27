@@ -1,0 +1,8 @@
+{
+  "file": "src/cli/connect-cli.ts",
+  "description": "v2026.12.21 connect 命令调试与连接失败提示",
+  "replacements": {
+    "Show stack traces and nested error details on startup failure": "启动失败时显示堆栈跟踪和嵌套错误详情",
+    "OpenClaw failed to connect.": "OpenClaw 连接失败。"
+  }
+}

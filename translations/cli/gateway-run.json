@@ -20,6 +20,6 @@
     ".option(\"--raw-stream-path <path>\", \"Raw stream jsonl path\")": ".option(\"--raw-stream-path <path>\", \"原始流 jsonl 路径\")",
     "'Gateway auth mode (\"none\"|\"token\"|\"password\"|\"trusted-proxy\")'": "'网关认证模式（\"none\"|\"token\"|\"password\"|\"trusted-proxy\"）'",
     "'Tailscale exposure mode (\"off\"|\"serve\"|\"funnel\")'": "'Tailscale 暴露模式（\"off\"|\"serve\"|\"funnel\"）'",
-    "Dangerous: let this agent start sessions as you, with each worker's own permissions": "危险：允许此代理以你的身份启动会话，并让每个工作进程使用各自权限"
+    "Dangerous. Let this agent start workers with their own permissions and message them as you": "危险。允许此代理启动拥有各自权限的工作进程，并以你的身份向它们发送消息"
   }
 }

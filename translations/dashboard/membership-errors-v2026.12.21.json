@@ -1,0 +1,8 @@
+{
+  "file": "ui/src/lib/openclaw-id/membership.ts",
+  "description": "v2026.12.21 OpenClaw ID 成员身份变更错误",
+  "replacements": {
+    "Membership changed": "成员身份已变更",
+    "Membership change not confirmed": "成员身份变更尚未确认"
+  }
+}

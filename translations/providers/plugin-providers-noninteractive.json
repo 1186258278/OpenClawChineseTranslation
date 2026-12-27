@@ -7,6 +7,7 @@
     "`Auth choice \"${params.authChoice}\" matched a provider plugin that is not trusted or enabled for setup.`": "`认证选项 \"${params.authChoice}\" 匹配到了一个尚未受信任或未启用 setup 的提供商插件。`",
     "`${providerChoice.provider.label} plugin is disabled (${enableResult.reason ?? \"blocked\"}).`": "`${providerChoice.provider.label} 插件已被禁用（${enableResult.reason ?? \"blocked\"}）。`",
     "`Auth choice \"${params.authChoice}\" requires interactive mode.`": "`认证选项 \"${params.authChoice}\" 需要交互模式。`",
-    "`The ${providerChoice.provider.label} provider plugin does not implement non-interactive setup.`": "`提供商插件 ${providerChoice.provider.label} 尚未实现非交互式 setup。`"
+    "`Run ${formatCliCommand(\"openclaw onboard\")} in an interactive terminal to set up ${providerChoice.provider.label}.`": "`请在交互式终端中运行 ${formatCliCommand(\"openclaw onboard\")} 来设置 ${providerChoice.provider.label}。`",
+    "`For automation, run ${formatCliCommand(\"openclaw onboard --help\")} and choose a non-interactive --auth-choice, such as an API key if supported.`": "`如需自动化，请运行 ${formatCliCommand(\"openclaw onboard --help\")}，并选择一个非交互式 --auth-choice（例如在支持时使用 API 密钥）。`"
   }
 }

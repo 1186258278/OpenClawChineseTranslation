@@ -2,7 +2,7 @@
   "file": "src/commands/doctor-maintenance-restoration.ts",
   "description": "更新修复后网关恢复策略（v2026.11.5）",
   "replacements": {
-    "Gateway service is stopped and remains stopped; update repair does not start a Gateway that a failed update or the operator stopped. Start it with ": "网关服务已停止并将保持停止；更新修复不会启动因更新失败或用户操作而停止的网关。请使用以下命令启动：",
+    "The Gateway service was already stopped when this repair ran, so repair did not start it. A failed update or a person may have stopped it. If it is still stopped, start it with ": "运行本次修复时网关服务已经停止，因此修复没有启动它。失败更新或人工操作可能停止了它。若服务仍未运行，请使用以下命令启动：",
     ", then check \\`${formatCliCommand(\"openclaw gateway status --deep\", serviceEnv)}\\`.": "，然后运行 \\`${formatCliCommand(\"openclaw gateway status --deep\", serviceEnv)}\\` 检查。",
     "The previous installation remains stopped because state compatibility is unverified.": "由于状态兼容性未经验证，旧版安装将保持停止。"
   }

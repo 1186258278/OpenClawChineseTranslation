@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/uninstall.ts",
+  "description": "v2026.12.21 卸载命令交互终端提示",
+  "replacements": {
+    "Uninstall needs an interactive terminal to choose components. Preview all components with ${formatCliCommand(\"openclaw uninstall --dry-run --all\")}, or specify the scopes to preview.": "卸载需要交互式终端来选择组件。请运行 ${formatCliCommand(\"openclaw uninstall --dry-run --all\")} 预览全部组件，或指定要预览的范围。",
+    "Uninstall needs an interactive terminal to confirm removal. Add --dry-run to preview the selected components, or add --non-interactive --yes to remove them.": "卸载需要交互式终端来确认移除。请添加 --dry-run 预览所选组件，或添加 --non-interactive --yes 将其移除。"
+  }
+}

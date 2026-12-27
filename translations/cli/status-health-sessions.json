@@ -49,7 +49,7 @@
     "Export completed SQLite trajectory runs or acknowledge verified uploads": "导出已完成的 SQLite 轨迹运行，或确认已验证的上传",
     "Agent whose local trajectory store to use (required)": "要使用其本地轨迹存储的代理（必填）",
     "Private destination directory for the archive": "归档的私有目标目录",
-    "Export unredacted runtime events as stored": "按原样导出未脱敏的运行时事件",
+    ".option(\"--raw\", \"Allow unredacted runtime events or private run identifiers\", false)": ".option(\"--raw\", \"允许未脱敏的运行时事件或私有运行标识符\", false)",
     "Resume after a cursor returned by the exporter": "从导出器返回的游标之后继续",
     "Maximum whole runs to export (default: 128)": "最多导出的完整运行数（默认：128）",
     "Maximum uncompressed bytes to export (default: 128mb)": "最多导出的未压缩字节数（默认：128mb）",

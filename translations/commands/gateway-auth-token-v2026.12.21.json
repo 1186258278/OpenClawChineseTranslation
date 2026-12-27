@@ -1,0 +1,12 @@
+{
+  "file": "src/commands/gateway-auth-token.ts",
+  "description": "v2026.12.21 Gateway 认证令牌安全输出提示",
+  "replacements": {
+    "Refusing to print the Gateway token outside an interactive terminal. Run ": "拒绝在非交互式终端中打印 Gateway 令牌。请运行 ",
+    " directly in a terminal on the Gateway host.": "，请在 Gateway 主机的终端中直接运行。",
+    "Gateway config is invalid. Run ": "Gateway 配置无效。请运行 ",
+    "No configured Gateway token is available. Run ": "没有已配置的 Gateway 令牌。请运行 ",
+    ", restart the Gateway, then try again.": "，重启 Gateway 后重试。",
+    ", then try again.": "，然后重试。"
+  }
+}

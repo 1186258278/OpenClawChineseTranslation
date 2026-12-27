@@ -1,0 +1,15 @@
+{
+  "file": "src/commands/dashboard.ts",
+  "description": "v2026.12.21 Dashboard 配置、启动与配对提示",
+  "replacements": {
+    "OpenClaw config is invalid: ${snapshot.path}. Run ${cli(\"openclaw doctor --fix\")} or ${cli(\"openclaw config validate\")}.": "OpenClaw 配置无效：${snapshot.path}。请运行 ${cli(\"openclaw doctor --fix\")} 或 ${cli(\"openclaw config validate\")}。",
+    "Run ${cli(\"openclaw gateway status --deep\")} for details.": "运行 ${cli(\"openclaw gateway status --deep\")} 查看详情。",
+    "Run ${cli(\"openclaw gateway start\")} to start a managed gateway.": "运行 ${cli(\"openclaw gateway start\")} 启动受管网关。",
+    "Run ${cli(\"openclaw gateway run\")} for a foreground gateway.": "运行 ${cli(\"openclaw gateway run\")} 在前台启动网关。",
+    "Restart the Gateway, then run ${cli(\"openclaw gateway status --deep\")} for details.": "请重启 Gateway，然后运行 ${cli(\"openclaw gateway status --deep\")} 查看详情。",
+    "Run ${cli(\"openclaw doctor\")}, then retry ${cli(\"openclaw dashboard\")}.": "请运行 ${cli(\"openclaw doctor\")}，然后重试 ${cli(\"openclaw dashboard\")}。",
+    "Automatic browser opening skipped. Run ${cli(\"openclaw dashboard --json --browser-only\")} for a fresh one-time pairing URL, or use ${cli(\"openclaw tui\")}.": "已跳过自动打开浏览器。运行 ${cli(\"openclaw dashboard --json --browser-only\")} 获取新的一次性配对 URL，或使用 ${cli(\"openclaw tui\")}。",
+    "One-time pairing URL not delivered. Run ${cli(\"openclaw dashboard --json --browser-only\")} and open its ": "一次性配对 URL 未送达。请运行 ${cli(\"openclaw dashboard --json --browser-only\")} 并打开其 ",
+    " within ten minutes.": "，请在十分钟内完成。"
+  }
+}

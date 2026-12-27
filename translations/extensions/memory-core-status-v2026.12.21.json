@@ -1,0 +1,8 @@
+{
+  "file": "extensions/memory-core/src/cli-status.runtime.ts",
+  "description": "v2026.12.21 Memory Core 旁路索引与外部记忆提供程序提示",
+  "replacements": {
+    "memory status --deep and --index inspect Memory Core's own index, but plugins.slots.memory selects \"${owner}\". Run \"openclaw memory index\" to maintain the Memory Core sidecar index.": "memory status --deep 和 --index 检查的是 Memory Core 自己的索引，但 plugins.slots.memory 选择了 \"${owner}\"。请运行 \"openclaw memory index\" 维护 Memory Core 旁路索引。",
+    "sidecar only; its index is not this agent's memory": "仅限旁路索引；其索引不是此代理的记忆"
+  }
+}

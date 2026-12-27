@@ -1,0 +1,8 @@
+{
+  "file": "extensions/codex/src/app-server/side-question-fork.ts",
+  "description": "v2026.12.21 Codex 原生侧问工具策略提示",
+  "replacements": {
+    "Codex can't answer side questions here because your administrator's settings conflict with turning tools off. Ask in the chat instead.": "Codex 无法在此回答侧问，因为管理员设置与关闭工具相冲突。请直接在聊天中提问。",
+    "Codex-native /btw side-question mode is unavailable because the effective tool policy restricts Codex native tools for this session.": "由于当前生效的工具策略限制了此会话的 Codex 原生工具，Codex 原生 /btw 侧问模式不可用。"
+  }
+}

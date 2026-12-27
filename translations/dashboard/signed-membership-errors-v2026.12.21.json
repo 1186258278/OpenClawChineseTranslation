@@ -1,0 +1,9 @@
+{
+  "file": "ui/src/lib/openclaw-id/signed-membership.ts",
+  "description": "v2026.12.21 OpenClaw ID 成员身份审批错误",
+  "replacements": {
+    "Membership approval unavailable": "成员身份审批不可用",
+    "Membership approval changed": "成员身份审批已变更",
+    "Membership approval expired": "成员身份审批已过期"
+  }
+}

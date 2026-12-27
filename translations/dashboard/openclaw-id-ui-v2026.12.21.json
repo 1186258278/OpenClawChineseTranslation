@@ -1,0 +1,10 @@
+{
+  "file": "ui/src/components/openclaw-id/remote-setup-dialog.tsx",
+  "description": "v2026.12.21 OpenClaw ID 远程设置对话框直出状态",
+  "replacements": {
+    "\"Disconnected\"": "\"已断开\"",
+    "\"Missing setup\"": "\"缺少设置\"",
+    "\"Missing address\"": "\"缺少地址\"",
+    "\"Setup account changed\"": "\"设置账户已变更\""
+  }
+}

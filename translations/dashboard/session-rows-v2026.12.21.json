@@ -1,0 +1,7 @@
+{
+  "file": "ui/src/lib/sessions/paged-session-rows.ts",
+  "description": "v2026.12.21 子会话列表变化提示",
+  "replacements": {
+    "The child session list kept changing. Try again.": "子会话列表持续变化。请重试。"
+  }
+}

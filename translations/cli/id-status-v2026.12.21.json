@@ -1,0 +1,18 @@
+{
+  "file": "src/cli/id-cli.ts",
+  "description": "v2026.12.21 OpenClaw ID 远程访问状态与重置选项",
+  "replacements": {
+    "Remote access is off: this copy of the claw is out of date. Another copy has made changes this one doesn't have, usually because this one was restored from an older backup. Stop this Gateway and keep using the current copy; running both makes chats, schedules and settings drift apart.": "远程访问已关闭：此 claw 副本已过期。另一个副本已有此副本没有的更改，通常是因为这个副本从旧备份恢复。请停止此 Gateway 并继续使用当前副本；同时运行两者会导致聊天、计划和设置不一致。",
+    "Remote access is paused: this Gateway can't reach OpenClaw ID to confirm it is the only running copy of this claw. It retries automatically. Check this computer's internet connection.": "远程访问已暂停：此 Gateway 无法连接 OpenClaw ID 来确认它是该 claw 的唯一运行副本。系统会自动重试，请检查本机的互联网连接。",
+    "Remote access: starting (confirming this is the running copy of this claw)": "远程访问：正在启动（确认这是该 claw 的运行副本）",
+    "Remote access is off: another copy of this claw is running on another computer and is serving it. Two copies drift apart and can run scheduled work twice. Stop the copy you don't want. If you moved this claw here, stop the Gateway on the old computer. This copy takes over automatically. If the old Gateway stopped without releasing its registration, you may need to wait up to 5 minutes.": "远程访问已关闭：该 claw 的另一个副本正在另一台计算机上运行并提供服务。两个副本会逐渐不一致，且可能重复运行计划任务。请停止不需要的副本。若你把该 claw 迁移到这里，请停止旧计算机上的 Gateway。此副本会自动接管；若旧 Gateway 停止时未释放注册，你可能需要等待最多 5 分钟。",
+    "Protocol: ${sanitizeTerminalText(status.protocol.active ?? \"none\")} active, ${sanitizeTerminalText(status.protocol.offered)} offered": "协议：活动 ${sanitizeTerminalText(status.protocol.active ?? \"none\")}，提供 ${sanitizeTerminalText(status.protocol.offered)}",
+    "Remote access upgrade: ${sanitizeTerminalText(state)} (${sanitizeTerminalText(hostname)})": "远程访问升级：${sanitizeTerminalText(state)}（${sanitizeTerminalText(hostname)}）",
+    "Open the local Control UI to upgrade remote access at the same address.": "请打开本地控制界面，在相同地址上升级远程访问。",
+    "Reset all OpenClaw ID remote access on this Gateway with separate owner approval": "在另行取得所有者批准后，重置此 Gateway 上的全部 OpenClaw ID 远程访问",
+    "Skip typing the hostname, not owner approval": "跳过输入主机名，但不会跳过所有者批准",
+    "Show the reset status once": "仅显示一次重置状态",
+    "Cancel a reset before it is applied": "在应用前取消重置",
+    "Skip the local v1 prompt, not v2 account confirmation": "跳过本地 v1 提示，但不会跳过 v2 账户确认"
+  }
+}

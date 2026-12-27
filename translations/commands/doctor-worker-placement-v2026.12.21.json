@@ -1,0 +1,11 @@
+{
+  "file": "src/commands/doctor-worker-placement-execution-mode.ts",
+  "description": "v2026.12.21 工作进程执行模式迁移提示",
+  "replacements": {
+    "Left chat(s) ${held.join(\", \")} unchanged: a reply or machine setup from before the update is not finished. Leave the Gateway running so it can settle or cancel that work; if the chat's machine is offline, connect it. Then restart the Gateway.": "已保持聊天 ${held.join(\", \")} 不变：更新前的回复或机器设置尚未完成。请让 Gateway 继续运行，以便完成或取消该工作；若聊天所用机器离线，请先连接，然后重启 Gateway。",
+    "Left ${malformed} worker environment(s) with an unreadable profile snapshot unchanged; reclaim or destroy them from the session placement.": "已保留 ${malformed} 个工作进程环境不变，因为无法读取其配置文件快照；请在会话部署位置中回收或销毁它们。",
+    "Moved ${rewritten.workerTurn} unclaimed worker session placement(s) from execution_mode worker-turn to remote-exec.": "已将 ${rewritten.workerTurn} 个未被认领的工作进程会话部署从 execution_mode worker-turn 迁移为 remote-exec。",
+    "Moved ${rewritten.unset} unclaimed worker session placement(s) without an execution_mode to remote-exec.": "已将 ${rewritten.unset} 个未设置 execution_mode 且未被认领的工作进程会话部署迁移为 remote-exec。",
+    "Moved ${rewritten.environments} worker environment profile snapshot(s) to execution mode remote-exec.": "已将 ${rewritten.environments} 个工作进程环境配置文件快照迁移为 remote-exec 执行模式。"
+  }
+}

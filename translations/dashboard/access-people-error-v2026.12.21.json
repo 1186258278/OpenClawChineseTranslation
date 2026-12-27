@@ -1,0 +1,7 @@
+{
+  "file": "ui/src/pages/access/people-error.ts",
+  "description": "v2026.12.21 访问权限变更冲突提示",
+  "replacements": {
+    "Access changed or could not be updated. Refresh this page and review the current access before trying again.": "访问权限已变更或无法更新。请刷新此页面，核对当前访问权限后再重试。"
+  }
+}

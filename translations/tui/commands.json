@@ -1,6 +1,6 @@
 {
-  "file": "src/tui/commands.ts",
-  "description": "TUI 斜杠命令帮助",
+  "file": "src/tui/tui-command-rows.ts",
+  "description": "TUI 内置斜杠命令描述",
   "replacements": {
     "\"Show slash command help\"": "\"显示斜杠命令帮助\"",
     "\"Show gateway status summary\"": "\"显示网关状态摘要\"",
@@ -19,6 +19,16 @@
     "\"Open settings\"": "\"打开设置\"",
     "\"Exit the TUI\"": "\"退出 TUI\"",
     "\"Run provider auth/login flow\"": "\"运行提供商认证/登录流程\"",
-    "\"Slash commands:\"": "\"斜杠命令列表：\""
+    "\"Attach a local image file to the next message\"": "\"将本地图片文件附加到下一则消息\"",
+    "\"Set up Chrome on the TUI process host (not the Gateway)\"": "\"在 TUI 进程所在主机上设置 Chrome（并非 Gateway）\"",
+    "\"Alias for /gateway-status\"": "\"/gateway-status 的别名\"",
+    "\"Return to OpenClaw\"": "\"返回 OpenClaw\"",
+    "\"Set fast mode auto/on/off\"": "\"设置快速模式 auto/on/off\"",
+    "`Set verbose ${VERBOSE_LEVELS.join(\"/\")}`": "`设置详细输出 ${VERBOSE_LEVELS.join(\"/\")}`",
+    "\"Set trace on/off\"": "\"设置跟踪 on/off\"",
+    "`Set reasoning ${REASONING_LEVELS.join(\"/\")}`": "`设置推理 ${REASONING_LEVELS.join(\"/\")}`",
+    "\"Toggle per-response usage line or show cost summary\"": "\"切换每条回复的用量行或显示费用摘要\"",
+    "\"Spawn a new isolated session\"": "\"创建新的隔离会话\"",
+    "\"Reopen the pending agent question\"": "\"重新打开待处理的代理问题\""
   }
 }

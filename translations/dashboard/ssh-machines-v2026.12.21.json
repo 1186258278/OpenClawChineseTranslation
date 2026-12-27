@@ -1,0 +1,7 @@
+{
+  "file": "ui/src/pages/devices/ssh-machines.tsx",
+  "description": "v2026.12.21 SSH 机器更新说明",
+  "replacements": {
+    "Update SSH machines": "更新 SSH 机器"
+  }
+}

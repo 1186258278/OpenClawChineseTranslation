@@ -1,0 +1,23 @@
+{
+  "file": "ui/src/pages/chat/talk/google-duplex.ts",
+  "description": "v2026.12.21 Gemini Live Duplex 用户可见错误",
+  "replacements": {
+    "Check your Google credentials.": "请检查你的 Google 凭据。",
+    "Try again later.": "请稍后重试。",
+    "Try again or select gateway-relay for audio.": "请重试，或为音频选择 gateway-relay。",
+    "Gemini Live Duplex camera connection closed": "Gemini Live Duplex 摄像头连接已关闭",
+    "Gemini Live Duplex could not deliver the tool result": "Gemini Live Duplex 无法传递工具结果",
+    "Gemini Live Duplex disconnected. Start Talk again.": "Gemini Live Duplex 已断开。请重新启动 Talk。",
+    "Gemini Live Duplex could not open the browser media connection": "Gemini Live Duplex 无法打开浏览器媒体连接",
+    "Gemini Live Duplex did not return a browser interaction ID": "Gemini Live Duplex 未返回浏览器交互 ID",
+    "Gemini Live Duplex did not acknowledge the browser connection": "Gemini Live Duplex 未确认浏览器连接",
+    "Gemini Live Duplex disconnected before acknowledging completion": "Gemini Live Duplex 在确认完成前已断开",
+    "Gemini Live Duplex ended with status ${code}": "Gemini Live Duplex 已结束，状态为 ${code}",
+    "Gemini Live Duplex could not run the requested tool": "Gemini Live Duplex 无法运行请求的工具",
+    "Too many open Gemini Live Duplex transcripts": "Gemini Live Duplex 打开的转录过多",
+    "Gemini Live Duplex transcript exceeded the session limit": "Gemini Live Duplex 转录超过会话上限",
+    "Gemini Live Duplex stopped during reconnection before acknowledging completion": "Gemini Live Duplex 在确认完成前于重新连接期间停止",
+    "Gemini Live Duplex did not acknowledge completion": "Gemini Live Duplex 未确认完成",
+    "Gemini Live Duplex could not confirm shutdown": "Gemini Live Duplex 无法确认关闭"
+  }
+}

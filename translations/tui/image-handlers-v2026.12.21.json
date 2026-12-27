@@ -1,0 +1,8 @@
+{
+  "file": "src/tui/tui-command-handlers.ts",
+  "description": "TUI 图片附件命令提示",
+  "replacements": {
+    "usage: /attach <image-path>": "用法：/attach <image-path>",
+    "image attachments are not available in this session": "当前会话不支持图片附件"
+  }
+}

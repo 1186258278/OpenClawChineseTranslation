@@ -1,0 +1,16 @@
+{
+  "file": "src/tui/tui-image-attachments.ts",
+  "description": "TUI 图片附件读取、校验与展示提示",
+  "replacements": {
+    "image is empty": "图片为空",
+    "image exceeds ${formatByteSize(maxBytes)} limit (${formatByteSize(params.bytes.byteLength)})": "图片超过 ${formatByteSize(maxBytes)} 上限（${formatByteSize(params.bytes.byteLength)}）",
+    "unsupported image format (use PNG, JPEG, WebP, or GIF)": "不支持的图片格式（请使用 PNG、JPEG、WebP 或 GIF）",
+    "could not read image dimensions": "无法读取图片尺寸",
+    "image dimensions exceed pixel limit (${metadata.width}x${metadata.height})": "图片尺寸超过像素上限（${metadata.width}x${metadata.height}）",
+    "file not found: ${filePath}": "找不到文件：${filePath}",
+    "not a regular file: ${filePath}": "不是常规文件：${filePath}",
+    "${path.basename(filePath)} exceeds ${formatByteSize(maxBytes)} limit (${formatByteSize(observedSize)})": "${path.basename(filePath)} 超过 ${formatByteSize(maxBytes)} 上限（${formatByteSize(observedSize)}）",
+    "could not read ${path.basename(filePath)}: ${read.error ?? \"read failed\"}": "无法读取 ${path.basename(filePath)}：${read.error ?? \"读取失败\"}",
+    "Attached: ${chips.join(\" \")}  (Backspace on empty prompt removes last)": "已附加：${chips.join(\" \")}（在空提示符上按 Backspace 可移除最后一项）"
+  }
+}

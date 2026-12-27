@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/id-cli-unlink.ts",
+  "description": "v2026.12.21 OpenClaw ID 解绑确认提示",
+  "replacements": {
+    "Sign in to OpenClaw ID and confirm Unlink: ${sanitizeTerminalText(preview.accountUnlinkUrl)}": "请登录 OpenClaw ID 并确认解除绑定：${sanitizeTerminalText(preview.accountUnlinkUrl)}"
+  }
+}

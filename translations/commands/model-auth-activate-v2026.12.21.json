@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/models/auth-activate.ts",
+  "description": "v2026.12.21 模型登录已保存但连接尚未确认提示",
+  "replacements": {
+    "Sign-in verified and saved. The running connection could not be confirmed. Run ": "登录已验证并保存，但无法确认正在运行的连接。请运行 ",
+    " to apply the saved settings.": " 以应用已保存的设置。"
+  }
+}

@@ -16,9 +16,6 @@
     "addField(\"Vector error\",": "addField(\"向量错误\",",
     "addField(\"FTS error\",": "addField(\"全文检索错误\",",
     "addField(\"Batch error\",": "addField(\"批处理错误\",",
-    "addField(\"Recall updated\",": "addField(\"召回更新时间\",",
-    "addPath(\"Dream diary\",": "addPath(\"梦境日记\",",
-    "addPath(\"Dream archive\",": "addPath(\"梦境归档\",",
     "addField(\"Index error\",": "addField(\"索引错误\","
   }
 }

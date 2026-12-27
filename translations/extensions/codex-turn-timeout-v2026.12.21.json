@@ -1,0 +1,7 @@
+{
+  "file": "extensions/codex/src/app-server/attempt-timeouts.ts",
+  "description": "v2026.12.21 Codex 上一轮关闭确认提示",
+  "replacements": {
+    "Codex couldn't confirm that the previous turn had closed. Wait a moment, then continue in this chat.": "Codex 无法确认上一轮是否已关闭。请稍候，然后在此聊天中继续。"
+  }
+}

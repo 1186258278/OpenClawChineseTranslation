@@ -1,0 +1,7 @@
+{
+  "file": "extensions/voice-call/src/realtime-call-control.ts",
+  "description": "v2026.12.21 Voice Call 实时顾问提示",
+  "replacements": {
+    "Select a model with prompted speech for consultPolicy always, or choose auto.": "当 consultPolicy 为 always 时，请选择支持提示语音的模型，或选择 auto。"
+  }
+}

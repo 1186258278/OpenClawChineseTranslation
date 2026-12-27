@@ -1,0 +1,7 @@
+{
+  "file": "ui/src/pages/chat/talk/capture.ts",
+  "description": "v2026.12.21 实时 Talk 输入取消提示",
+  "replacements": {
+    "Realtime Talk input cancelled": "实时 Talk 输入已取消"
+  }
+}

@@ -1,7 +1,15 @@
 {
   "file": "src/commands/doctor-post-upgrade.ts",
-  "description": "v2026.12.15 更新后 Gateway 重启指引",
+  "description": "v2026.12.21 更新后插件索引、版本漂移与修复提示",
   "replacements": {
-    "`Stop the Gateway, run \\`${updateCommand}\\`, then start the Gateway.`": "`请停止 Gateway，运行 \\`${updateCommand}\\`，然后启动 Gateway。`"
+    "\"Installed plugin index is missing, unreadable, or malformed. Run `openclaw plugins registry --refresh` to rebuild it before post-upgrade validation.\"": "\"已安装插件索引缺失、不可读取或格式错误。请在更新后验证前运行 `openclaw plugins registry --refresh` 重建索引。\"",
+    "`The registry already serves ${registryLag.registryVersion}; no release reaches ${registryLag.expectedVersion} yet, so no update applies.`": "`注册表当前提供 ${registryLag.registryVersion}；尚无版本达到 ${registryLag.expectedVersion}，因此暂无可应用的更新。`",
+    "\"No confirmed repair target is available; check registry availability and rerun this command.\"": "\"没有已确认的修复目标；请检查注册表可用性，然后重新运行此命令。\"",
+    "`Plugin ${entry.pluginId} is ${entry.installedVersion}, but OpenClaw is ${VERSION}. ${repair}`": "`插件 ${entry.pluginId} 的版本为 ${entry.installedVersion}，但 OpenClaw 为 ${VERSION}。${repair}`",
+    "\"package.json must contain a JSON object\"": "\"package.json 必须包含一个 JSON 对象\"",
+    "`could not read package.json (${pkgRelPath}): ${reason}. Reinstall the plugin or run \\`openclaw plugins registry --refresh\\`.`": "`无法读取 package.json（${pkgRelPath}）：${reason}。请重新安装插件或运行 \\`openclaw plugins registry --refresh\\`。`",
+    "`${resolvedEntries.error}. Reinstall the plugin or run \\`openclaw plugins registry --refresh\\`.`": "`${resolvedEntries.error}。请重新安装插件或运行 \\`openclaw plugins registry --refresh\\`。`",
+    "`could not read indexed manifest (${record.manifestPath}): ${reason}. Reinstall the plugin or run \\`openclaw plugins registry --refresh\\`.`": "`无法读取已索引的清单（${record.manifestPath}）：${reason}。请重新安装插件或运行 \\`openclaw plugins registry --refresh\\`。`",
+    "`Plugin ${record.pluginId} manifest hash drifted from the installed plugin index. Run \\`openclaw plugins registry --refresh\\` to re-sync.`": "`插件 ${record.pluginId} 的清单哈希与已安装插件索引不一致。请运行 \\`openclaw plugins registry --refresh\\` 重新同步。`"
   }
 }

@@ -1,0 +1,9 @@
+{
+  "file": "src/config/schema.labels.ts",
+  "description": "v2026.12.21 新增控制界面追踪、SSH 机器与允许 SSH 机器配置标签",
+  "replacements": {
+    "OpenTelemetry Control UI Tracing": "OpenTelemetry 控制界面追踪",
+    "Allowed SSH machines": "允许的 SSH 机器",
+    "SSH machines": "SSH 机器"
+  }
+}

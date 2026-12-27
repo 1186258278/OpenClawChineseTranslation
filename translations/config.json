@@ -128,7 +128,13 @@
       "cli/channel-plugin-not-installed-v2026.12.20.json",
       "cli/transcripts-output-option-v2026.12.20.json",
       "cli/update-node-maintenance-v2026.12.20.json",
-      "cli/update-malformed-config-plan-v2026.12.20.json"
+      "cli/update-malformed-config-plan-v2026.12.20.json",
+      "cli/id-reset-v2026.12.21.json",
+      "cli/id-status-v2026.12.21.json",
+      "cli/id-unlink-v2026.12.21.json",
+      "cli/connect-v2026.12.21.json",
+      "cli/exec-approvals-warning-v2026.12.21.json",
+      "cli/worktrees-cleanup-v2026.12.21.json"
     ],
     "wizard": [
       "wizard/onboarding.json",
@@ -148,7 +154,11 @@
     "tui": [
       "tui/waiting.json",
       "tui/commands.json",
-      "tui/tui-pairing.json"
+      "tui/commands-help-v2026.12.21.json",
+      "tui/tui-pairing.json",
+      "tui/image-handlers-v2026.12.21.json",
+      "tui/image-attachments-v2026.12.21.json",
+      "tui/tui-interface-v2026.12.21.json"
     ],
     "commands": [
       "commands/auth-choice.json",
@@ -291,7 +301,22 @@
       "commands/setup-v2026.12.19.json",
       "commands/update-automatic-cleanup-report-v2026.12.19.json",
       "commands/gateway-tailscale-funnel-auth-v2026.12.20.json",
-      "commands/setup-workspace-selection-v2026.12.20.json"
+      "commands/setup-workspace-selection-v2026.12.20.json",
+      "commands/dashboard-v2026.12.21.json",
+      "commands/model-auth-account-name-v2026.12.21.json",
+      "commands/uninstall-v2026.12.21.json",
+      "commands/gateway-auth-token-v2026.12.21.json",
+      "commands/doctor-memory-quarantine-v2026.12.21.json",
+      "commands/doctor-memory-search-v2026.12.21.json",
+      "commands/doctor-worker-placement-v2026.12.21.json",
+      "commands/legacy-config-migrations-v2026.12.21.json",
+      "commands/doctor-lint-output-v2026.12.21.json",
+      "commands/doctor-memory-recall-v2026.12.21.json",
+      "commands/doctor-retired-memory-v2026.12.21.json",
+      "commands/model-auth-activate-v2026.12.21.json",
+      "commands/model-auth-api-key-v2026.12.21.json",
+      "commands/model-auth-login-gateway-v2026.12.21.json",
+      "commands/model-auth-logout-v2026.12.21.json"
     ],
     "daemon": [
       "daemon/systemd-hints.json"
@@ -325,7 +350,6 @@
       "dashboard/agents-utils.json",
       "dashboard/slash-commands.json",
       "dashboard/slash-command-executor.json",
-      "dashboard/dreaming-structured.json",
       "dashboard/chat-build-items.json",
       "dashboard/session-display.json",
       "dashboard/chat-session-controls.json",
@@ -339,7 +363,23 @@
       "dashboard/schema-database-v2026.11.2.json",
       "dashboard/schema-help-runtime-v2026.12.16.json",
       "dashboard/schema-labels-v2026.12.18.json",
-      "dashboard/schema-help-agents-v2026.12.18.json"
+      "dashboard/schema-help-agents-v2026.12.18.json",
+      "dashboard/schema-labels-v2026.12.21.json",
+      "dashboard/openclaw-id-ui-v2026.12.21.json",
+      "dashboard/access-people-error-v2026.12.21.json",
+      "dashboard/access-people-format-v2026.12.21.json",
+      "dashboard/google-duplex-errors-v2026.12.21.json",
+      "dashboard/chat-command-errors-v2026.12.21.json",
+      "dashboard/image-clipboard-v2026.12.21.json",
+      "dashboard/outbox-recovery-v2026.12.21.json",
+      "dashboard/cron-inventory-v2026.12.21.json",
+      "dashboard/talk-capture-v2026.12.21.json",
+      "dashboard/membership-errors-v2026.12.21.json",
+      "dashboard/remote-setup-errors-v2026.12.21.json",
+      "dashboard/signed-membership-errors-v2026.12.21.json",
+      "dashboard/session-rows-v2026.12.21.json",
+      "dashboard/video-preview-errors-v2026.12.21.json",
+      "dashboard/ssh-machines-v2026.12.21.json"
     ],
     "extensions": [
       "extensions/feishu.json",
@@ -496,7 +536,6 @@
       "extensions/llama-cpp-external-setup-v2026.12.18.json",
       "extensions/requesty-oauth-v2026.12.18.json",
       "extensions/acpx-sessions-v2026.12.18.json",
-      "extensions/openshell-errors-v2026.12.18.json",
       "extensions/whatsapp-dm-access-v2026.12.18.json",
       "extensions/voice-call-tts-v2026.12.18.json",
       "extensions/agentsapi-harness-v2026.12.19.json",
@@ -521,7 +560,24 @@
       "extensions/reef-review-state-v2026.12.20.json",
       "extensions/telegram-media-rejected-v2026.12.20.json",
       "extensions/telegram-failed-media-labels-v2026.12.20.json",
-      "extensions/telegram-reply-media-label-v2026.12.20.json"
+      "extensions/telegram-reply-media-label-v2026.12.20.json",
+      "extensions/memory-core-session-backfill-v2026.12.21.json",
+      "extensions/memory-core-status-v2026.12.21.json",
+      "extensions/crabbox-catalog-v2026.12.21.json",
+      "extensions/browser-login-v2026.12.21.json",
+      "extensions/browser-request-v2026.12.21.json",
+      "extensions/google-duplex-provider-v2026.12.21.json",
+      "extensions/codex-side-questions-v2026.12.21.json",
+      "extensions/codex-side-question-fork-v2026.12.21.json",
+      "extensions/codex-recording-account-v2026.12.21.json",
+      "extensions/codex-turn-timeout-v2026.12.21.json",
+      "extensions/memory-core-migration-v2026.12.21.json",
+      "extensions/browser-login-form-v2026.12.21.json",
+      "extensions/codex-auth-bridge-v2026.12.21.json",
+      "extensions/codex-client-fork-settings-v2026.12.21.json",
+      "extensions/google-media-errors-v2026.12.21.json",
+      "extensions/ollama-pull-search-v2026.12.21.json",
+      "extensions/voice-call-realtime-v2026.12.21.json"
     ],
     "plugins": [
       "plugins/provider-auth-mode.json",

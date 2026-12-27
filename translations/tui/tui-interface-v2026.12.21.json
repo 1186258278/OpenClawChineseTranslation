@@ -1,0 +1,27 @@
+{
+  "file": "src/tui/tui.ts",
+  "description": "v2026.12.21 TUI 图片附件、剪贴板与离线草稿反馈",
+  "replacements": {
+    "Delivery unconfirmed. Press ↑ in an empty draft to restore text and images.": "发送结果尚未确认。请在空草稿中按 ↑ 恢复文本和图片。",
+    "session changed — queued message restored to editor": "会话已切换——排队消息已恢复到编辑器",
+    "image limit reached (${TUI_MAX_PENDING_IMAGES} max per message)": "已达到图片数量上限（每条消息最多 ${TUI_MAX_PENDING_IMAGES} 张）",
+    "image not attached: ${created.error}": "图片未附加：${created.error}",
+    "attached ${added[0].fileName} (${added[0].width}x${added[0].height}, ${formatByteSize(added[0].sizeBytes)})": "已附加 ${added[0].fileName}（${added[0].width}x${added[0].height}，${formatByteSize(added[0].sizeBytes)}）",
+    "attached ${added.length} images": "已附加 ${added.length} 张图片",
+    "image not attached: ${error}": "图片未附加：${error}",
+    "usage: /attach <path-to-png|jpg|webp|gif>": "用法：/attach <path-to-png|jpg|webp|gif>",
+    "clipboard image exceeds size limit": "剪贴板图片超过大小上限",
+    "clipboard read denied by terminal": "终端拒绝读取剪贴板",
+    "no image found in clipboard": "剪贴板中未找到图片",
+    "no clipboard image available (paste an image file path or use /attach <path>)": "剪贴板中没有可用图片（请粘贴图片文件路径或使用 /attach <path>）",
+    "no clipboard image tool available (paste an image file path or use /attach <path>)": "没有可用的剪贴板图片工具（请粘贴图片文件路径或使用 /attach <path>）",
+    "canceled queued message": "已取消排队消息",
+    "message already queued — wait or press Esc to cancel": "消息已在队列中——请等待或按 Esc 取消",
+    "queued — will send once connected (Esc to cancel)": "已排队——连接后将发送（按 Esc 取消）",
+    "canceled pending image attachment": "已取消待附加的图片",
+    "session changed during startup — queued message restored to editor": "启动期间会话已切换——排队消息已恢复到编辑器",
+    "session history not ready — queued message restored to editor": "会话历史尚未就绪——排队消息已恢复到编辑器",
+    "connection interrupted — queued message restored to editor": "连接已中断——排队消息已恢复到编辑器",
+    "restoring previous session — queued message restored to editor": "正在恢复上一个会话——排队消息已恢复到编辑器"
+  }
+}

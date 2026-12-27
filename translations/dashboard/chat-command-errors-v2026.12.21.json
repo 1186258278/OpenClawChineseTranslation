@@ -1,0 +1,9 @@
+{
+  "file": "ui/src/pages/chat/chat-command-dispatch.runtime.ts",
+  "description": "v2026.12.21 聊天命令失败与连接变化提示",
+  "replacements": {
+    "A preceding /clear may have completed. Review the current conversation before retrying.": "前一个 /clear 可能已完成。请先查看当前对话，再重试。",
+    "The Gateway connection changed. Retry the command.": "Gateway 连接已变更。请重试该命令。",
+    "`Command /${commandName} failed.`": "`命令 /${commandName} 执行失败。`"
+  }
+}

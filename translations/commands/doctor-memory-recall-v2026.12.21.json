@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/doctor-memory-recall.ts",
+  "description": "v2026.12.21 记忆修复失败提示",
+  "replacements": {
+    "Memory repair for ${agentId} could not be completed: ${formatErrorMessage(error)}": "无法完成 ${agentId} 的记忆修复：${formatErrorMessage(error)}"
+  }
+}

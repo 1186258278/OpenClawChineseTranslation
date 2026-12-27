@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/models/auth-api-key.ts",
+  "description": "v2026.12.21 API 密钥已保存但 Gateway 尚未确认提示",
+  "replacements": {
+    "API key saved, but the Gateway has not confirmed applying the provider settings. Run ": "API 密钥已保存，但 Gateway 尚未确认应用提供商设置。请运行 ",
+    " to apply them.": " 以应用这些设置。"
+  }
+}

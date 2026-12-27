@@ -1,0 +1,7 @@
+{
+  "file": "extensions/codex/src/app-server/client-fork-settings.ts",
+  "description": "v2026.12.21 Codex 会话尚未加载提示",
+  "replacements": {
+    "Codex hasn't loaded this chat yet. Send a normal message first, then ask again.": "Codex 尚未加载此聊天。请先发送一条普通消息，然后再次提问。"
+  }
+}

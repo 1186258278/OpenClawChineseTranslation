@@ -1,0 +1,8 @@
+{
+  "file": "ui/src/pages/access/people-format.ts",
+  "description": "v2026.12.21 访问权限审批人标签",
+  "replacements": {
+    "Approved by the owner": "由所有者批准",
+    "Approved by ${parent.label}": "由 ${parent.label} 批准"
+  }
+}

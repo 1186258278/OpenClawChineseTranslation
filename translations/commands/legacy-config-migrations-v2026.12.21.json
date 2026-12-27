@@ -1,0 +1,9 @@
+{
+  "file": "src/commands/doctor/shared/legacy-config-migrations.ts",
+  "description": "v2026.12.21 Dreaming 退役与会话导入时区迁移提示",
+  "replacements": {
+    "Dreaming was retired. Run \"openclaw doctor --fix\" to remove the obsolete ${id} settings.": "Dreaming 已退役。请运行 \"openclaw doctor --fix\" 移除过时的 ${id} 设置。",
+    "Session import dates now use agents.defaults.userTimezone or the local timezone instead of dreaming.timezone. Preview with \"openclaw memory session-backfill\" and include adjacent days in --from and --to if messages near midnight are missing.": "会话导入日期现在使用 agents.defaults.userTimezone 或本地时区，不再使用 dreaming.timezone。请用 \"openclaw memory session-backfill\" 预览；若午夜附近的消息缺失，请在 --from 和 --to 中包含相邻日期。",
+    "Removed obsolete plugins.entries.${id}.config.dreaming.${dateHint}": "已移除过时的 plugins.entries.${id}.config.dreaming.${dateHint}"
+  }
+}

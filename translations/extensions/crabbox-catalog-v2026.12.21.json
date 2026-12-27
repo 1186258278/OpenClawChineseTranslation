@@ -1,0 +1,32 @@
+{
+  "file": "extensions/crabbox/src/console/catalog.ts",
+  "description": "v2026.12.21 Crabbox 控制台顶层功能分类与说明",
+  "replacements": {
+    "\"Fleet\"": "\"机群\"",
+    "Inventory, readiness, cost and provider capabilities.": "查看库存、就绪状态、成本和提供商能力。",
+    "\"Leases\"": "\"租约\"",
+    "Provision, extend, pause, resume, share and release leases. Cleanup defaults to preview.": "预配、延长、暂停、恢复、共享和释放租约。清理默认先预览。",
+    "\"Run & jobs\"": "\"运行与任务\"",
+    "Run literal argv, execute on a claimed lease, watch, shard and manage repository jobs. Sync is opt-in for run.": "运行原样 argv、在所认领的租约上执行、监视、分片并管理仓库任务。run 的同步需要主动启用。",
+    "\"Run history\"": "\"运行历史\"",
+    "Search recorded runs, read logs and evidence, stream events and verify receipts.": "搜索已记录的运行、读取日志和证据、流式查看事件并验证回执。",
+    "\"Connections\"": "\"连接\"",
+    "Copy files, get SSH/editor handoffs, publish ports, and manage tunnels and egress.": "复制文件、获取 SSH/编辑器交接信息、发布端口，并管理隧道和出口。",
+    "\"Desktop\"": "\"桌面\"",
+    "Launch, drive and capture a desktop or open Code, VNC and WebVNC bridges.": "启动、操作和捕获桌面，或打开 Code、VNC 和 WebVNC 桥接。",
+    "\"Artifacts\"": "\"产物\"",
+    "Collect, transform, preview, publish and retrieve QA evidence.": "收集、转换、预览、发布和取回质量验证证据。",
+    "\"Storage\"": "\"存储\"",
+    "Manage caches, checkpoints, images and failure capsules.": "管理缓存、检查点、镜像和故障胶囊。",
+    "\"Automation\"": "\"自动化\"",
+    "Hydrate, register or dispatch GitHub Actions and run or compare benchmarks.": "填充、注册或分派 GitHub Actions，并运行或比较基准测试。",
+    "\"Pools\"": "\"资源池\"",
+    "Manage warm capacity, ready leases and pond peers.": "管理热容量、就绪租约和池内对等节点。",
+    "\"Administration\"": "\"管理\"",
+    "Coordinator leases, reconciliation, policies and dedicated hosts.": "管理协调器租约、对账、策略和专用主机。",
+    "\"Hosts & adapters\"": "\"主机与适配器\"",
+    "Managed SSH hosts, capacity donation, runtime adapters and workspaces.": "管理 SSH 主机、容量贡献、运行时适配器和工作区。",
+    "\"Setup\"": "\"设置\"",
+    "Project setup, broker configuration and sign-in handoffs. Never put credentials in inputs.": "项目设置、代理配置和登录交接。切勿在输入中放入凭据。"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "file": "extensions/google/realtime-voice-duplex.ts",
+  "description": "v2026.12.21 Gemini Live Duplex 提供商连接与流错误",
+  "replacements": {
+    "Gemini Live Duplex connection failed": "Gemini Live Duplex 连接失败",
+    "Gemini Live Duplex 1 supports low, medium, or high thinking.": "Gemini Live Duplex 1 支持 low、medium 或 high 思考等级。",
+    "Gemini Live Duplex did not return an interaction ID": "Gemini Live Duplex 未返回交互 ID",
+    "Gemini Live Duplex did not return a scoped browser token": "Gemini Live Duplex 未返回限定作用域的浏览器令牌",
+    "Gemini Live Duplex 1 requires automatic audio responses and turn detection.": "Gemini Live Duplex 1 需要自动音频响应和轮次检测。",
+    "Gemini Live Duplex interaction is closed": "Gemini Live Duplex 交互已关闭",
+    "Gemini Live Duplex did not acknowledge the connection": "Gemini Live Duplex 未确认连接",
+    "Gemini Live Duplex ended with status ${event.status.code}": "Gemini Live Duplex 已结束，状态为 ${event.status.code}",
+    "Gemini Live Duplex disconnected before acknowledging completion": "Gemini Live Duplex 在确认完成前已断开",
+    "Gemini Live Duplex did not finish draining its transport": "Gemini Live Duplex 未完成传输排空",
+    "Gemini Live Duplex disconnected before completion": "Gemini Live Duplex 在完成前已断开",
+    "Gemini Live Duplex could not confirm cancellation": "Gemini Live Duplex 无法确认取消",
+    "Gemini Live Duplex closed during setup": "Gemini Live Duplex 在设置期间关闭",
+    "Gemini Live Duplex input audio exceeded the realtime queue": "Gemini Live Duplex 输入音频超出实时队列",
+    "Gemini Live Duplex returned invalid PCM audio": "Gemini Live Duplex 返回了无效的 PCM 音频",
+    "Gemini Live Duplex returned an invalid transcript stream": "Gemini Live Duplex 返回了无效的转录流",
+    "Gemini Live Duplex transcript exceeded 256 KiB": "Gemini Live Duplex 转录超过 256 KiB",
+    "Gemini Live Duplex returned an invalid tool call": "Gemini Live Duplex 返回了无效的工具调用",
+    "Gemini Live Duplex requires one final result per tool call.": "Gemini Live Duplex 要求每个工具调用只有一个最终结果。",
+    "Gemini Live Duplex has no pending tool call with this ID": "Gemini Live Duplex 没有此 ID 对应的待处理工具调用",
+    "Gemini Live Duplex closed before submitting the tool result": "Gemini Live Duplex 在提交工具结果前关闭",
+    "Gemini Live Duplex did not acknowledge completion": "Gemini Live Duplex 未确认完成"
+  }
+}

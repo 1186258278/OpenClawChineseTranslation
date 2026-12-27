@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/models/auth-account-name.ts",
+  "description": "v2026.12.21 模型账户命名提示",
+  "replacements": {
+    "Name this ${provider.label} account (optional)": "为此 ${provider.label} 账户命名（可选）",
+    "The account is connected, but OpenClaw could not save its name. You can keep its current label or choose Rename for this account in Settings → Models → Provider access.": "账户已连接，但 OpenClaw 无法保存其名称。你可以保留当前标签，或在“设置 → 模型 → 提供商访问”中选择重命名此账户。"
+  }
+}

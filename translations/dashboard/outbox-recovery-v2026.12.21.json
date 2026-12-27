@@ -1,0 +1,7 @@
+{
+  "file": "ui/src/lib/chat/outbox-recovery-mutations.runtime.ts",
+  "description": "v2026.12.21 已恢复消息提示",
+  "replacements": {
+    "Recovered message. Review this destination and retry when ready.": "消息已恢复。请核对目标，并在准备好后重试。"
+  }
+}

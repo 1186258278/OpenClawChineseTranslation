@@ -1,0 +1,13 @@
+{
+  "file": "extensions/ollama/src/pull-search.ts",
+  "description": "v2026.12.21 llmman 模型搜索错误与提示",
+  "replacements": {
+    "llmman sent a search reply OpenClaw could not read.": "llmman 发送了 OpenClaw 无法读取的搜索响应。",
+    "llmman requires an API key, which the pull card does not send. Find models with llmman search in a terminal.": "llmman 需要 API 密钥，但拉取卡片不会发送密钥。请在终端中使用 llmman search 查找模型。",
+    "Search isn't available on this llmman server. You can still type a model reference below and press Pull.": "此 llmman 服务器不支持搜索。你仍可在下方输入模型引用并点击拉取。",
+    "llmman could not reach the model registries. Try again shortly.": "llmman 无法连接模型注册表。请稍后重试。",
+    "llmman could not search models (HTTP ${status}).": "llmman 无法搜索模型（HTTP ${status}）。",
+    "llmman did not answer the search in time. Try again.": "llmman 未能及时响应搜索。请重试。",
+    "Could not reach the llmman server. Check that it is running and that the llmman base URL is right.": "无法连接 llmman 服务器。请检查服务是否正在运行，以及 llmman 基础 URL 是否正确。"
+  }
+}

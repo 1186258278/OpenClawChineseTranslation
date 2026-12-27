@@ -1,0 +1,11 @@
+{
+  "file": "extensions/memory-core/src/cli-session-backfill.runtime.ts",
+  "description": "v2026.12.21 Memory Core 会话回填 CLI 输出",
+  "replacements": {
+    "Session Backfill": "会话回填",
+    "(rollback)": "（回滚）",
+    "Some earlier messages couldn’t be matched to a past import, so they were left out to avoid duplicates.": "部分较早消息无法与过往导入匹配，因此为避免重复已将其排除。",
+    "No new hash-untracked trusted session candidates.": "没有新的按哈希判定未跟踪的受信任会话候选。",
+    "Dry run; use --apply to import excerpts.": "这是试运行；请使用 --apply 导入摘录。"
+  }
+}

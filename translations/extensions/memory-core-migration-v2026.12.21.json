@@ -1,0 +1,12 @@
+{
+  "file": "extensions/memory-core/src/migration/doctor-dreaming-state.ts",
+  "description": "v2026.12.21 Memory Core Dreaming 状态退役提示",
+  "replacements": {
+    "Memory state changed during retirement. Retry Doctor.": "退役过程中记忆状态发生变化。请重试 Doctor。",
+    "${rowCount} retired Dreaming state rows and ${files.length} machine files": "已退役 ${rowCount} 行 Dreaming 状态和 ${files.length} 个机器文件",
+    "- Retry unreadable retired Memory Core files": "- 重试处理无法读取的已退役 Memory Core 文件",
+    "- Remove ${summary}": "- 移除 ${summary}",
+    "Removed ${summary}.": "已移除 ${summary}。",
+    "Memory Core retired Dreaming state": "Memory Core 已退役 Dreaming 状态"
+  }
+}

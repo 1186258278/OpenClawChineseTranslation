@@ -1,0 +1,8 @@
+{
+  "file": "extensions/codex/src/app-server/side-question.ts",
+  "description": "v2026.12.21 Codex 侧问不可用原因",
+  "replacements": {
+    "Codex can't answer side questions in this chat because its commands run in a sandbox or on another machine. Ask in the chat instead.": "Codex 无法在此聊天中回答侧问，因为其命令在沙箱或另一台机器上运行。请直接在聊天中提问。",
+    "Codex can't answer side questions with this chat's tool settings. Ask in the chat instead.": "Codex 无法使用此聊天的工具设置回答侧问。请直接在聊天中提问。"
+  }
+}

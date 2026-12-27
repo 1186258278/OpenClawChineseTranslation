@@ -1,9 +1,0 @@
-{
-  "file": "ui/src/pages/agents/memory/view.tsx",
-  "description": "梦境系统 — 追踪元数据标签 (v2026.4.10)",
-  "replacements": {
-    "recallCount} recall": "recallCount} 次召回",
-    "dailyCount} daily": "dailyCount} 次每日",
-    "phaseHitCount} phase hit": "phaseHitCount} 次阶段命中"
-  }
-}

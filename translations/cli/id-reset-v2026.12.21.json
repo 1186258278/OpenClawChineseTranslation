@@ -1,0 +1,32 @@
+{
+  "file": "src/cli/id-cli-reset.ts",
+  "description": "v2026.12.21 OpenClaw ID 远程访问重置确认、进度与错误提示",
+  "replacements": {
+    "Reset remote access for ${sanitizeTerminalText(impact.hostname ?? \"unknown\")}?": "要重置 ${sanitizeTerminalText(impact.hostname ?? \"unknown\")} 的远程访问吗？",
+    "All OpenClaw ID devices, including yours, lose access. Memberships, recovery kits, invites, pending approvals, nodes and ID sessions become invalid.": "所有 OpenClaw ID 设备（包括你的设备）都将失去访问权。成员身份、恢复工具包、邀请、待处理审批、节点和 ID 会话都将失效。",
+    "Scheduled work that relies on these permissions stops. The claw keeps its address, data and local access.": "依赖这些权限的计划任务将停止。claw 会保留其地址、数据和本地访问。",
+    "Members: ${impact.members ?? \"unknown\"} · Owner devices: ${impact.ownerDevices ?? \"unknown\"} · Member devices: ${impact.memberDevices ?? \"unknown\"}": "成员：${impact.members ?? \"unknown\"} · 所有者设备：${impact.ownerDevices ?? \"unknown\"} · 成员设备：${impact.memberDevices ?? \"unknown\"}",
+    "Nodes: ${impact.nodes ?? \"unknown\"} · Open invites: ${impact.openInvites ?? \"unknown\"} · Pending approvals: ${impact.pendingApprovals ?? \"unknown\"}": "节点：${impact.nodes ?? \"unknown\"} · 开放邀请：${impact.openInvites ?? \"unknown\"} · 待处理审批：${impact.pendingApprovals ?? \"unknown\"}",
+    "Scheduled work: ${impact.scheduledWork?.suspended ?? \"unknown\"} suspended, ${impact.scheduledWork?.retained ?? \"unknown\"} retained": "计划任务：已暂停 ${impact.scheduledWork?.suspended ?? \"unknown\"}，已保留 ${impact.scheduledWork?.retained ?? \"unknown\"}",
+    "No reset in progress.": "当前没有正在进行的重置。",
+    "Waiting for the owner to save the new recovery kit.": "正在等待所有者保存新的恢复工具包。",
+    "Preparing the reset for approval.": "正在准备重置以供审批。",
+    "Waiting for the owner to approve the reset.": "正在等待所有者批准重置。",
+    "Reset approved.": "重置已批准。",
+    "Applying the reset…": "正在应用重置…",
+    "Reset complete locally, publication pending. Remote access stays closed until publication is confirmed.": "本地重置已完成，发布仍待确认。在确认发布前，远程访问保持关闭。",
+    "Reset complete. Set up a device again with your new recovery kit.": "重置完成。请使用新的恢复工具包重新设置设备。",
+    "Reset expired.": "重置已过期。",
+    "Reset cancelled.": "重置已取消。",
+    "Reset failed.": "重置失败。",
+    "On another device, sign in with the owner’s OpenClaw ID. Open this address, enter the code, save the new recovery kit and approve the reset:": "请在另一台设备上使用所有者的 OpenClaw ID 登录。打开此地址、输入代码、保存新的恢复工具包并批准重置：",
+    "Code: ${sanitizeTerminalText(status.code)}": "代码：${sanitizeTerminalText(status.code)}",
+    "Use either --status or --cancel, not both.": "请只使用 --status 或 --cancel，不能同时使用。",
+    "Nothing cancelled. Check openclaw id reset --status.": "没有取消任何操作。请检查 openclaw id reset --status。",
+    "Starting a reset with --json requires --yes.": "使用 --json 启动重置时必须同时指定 --yes。",
+    "The hostname is unknown. Check this claw before using --yes.": "主机名未知。使用 --yes 前请先核对此 claw。",
+    "Type ${sanitizeTerminalText(host)} to continue:": "输入 ${sanitizeTerminalText(host)} 以继续：",
+    "Hostname did not match. No reset started.": "主机名不匹配，未启动重置。",
+    "The reset outcome is unknown. Check openclaw id reset --status before retrying.": "重置结果未知。重试前请检查 openclaw id reset --status。"
+  }
+}

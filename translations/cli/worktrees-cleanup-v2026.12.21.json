@@ -1,0 +1,8 @@
+{
+  "file": "src/cli/worktrees-cli.ts",
+  "description": "v2026.12.21 托管 worktree 清理失败提示",
+  "replacements": {
+    "A file or folder name prevents removal. Your pending changes are kept.": "文件名或文件夹名阻止了移除操作。你的待处理更改已保留。",
+    "Rename the unsupported entry in the workspace, then retry removal.": "请重命名工作区中不受支持的条目，然后重试移除。"
+  }
+}

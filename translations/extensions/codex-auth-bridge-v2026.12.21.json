@@ -1,0 +1,9 @@
+{
+  "file": "extensions/codex/src/app-server/auth-bridge.ts",
+  "description": "v2026.12.21 Codex 登录账户变更错误",
+  "replacements": {
+    "ChatGPT user changed. Token refresh stopped. Select the original profile and retry.": "ChatGPT 用户已变更。令牌刷新已停止。请选择原始配置档案并重试。",
+    "Codex app-server auth profile \"${profileId}\" changed while refreshing. Retry with the newly selected OpenAI profile.": "刷新期间 Codex app-server 认证配置档案 \"${profileId}\" 已变更。请使用新选择的 OpenAI 配置档案重试。",
+    "ChatGPT user changed during token refresh. Select the original profile and retry.": "刷新令牌期间 ChatGPT 用户已变更。请选择原始配置档案并重试。"
+  }
+}

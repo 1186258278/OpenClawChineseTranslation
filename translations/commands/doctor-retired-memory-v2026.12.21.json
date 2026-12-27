@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/doctor-retired-memory.ts",
+  "description": "v2026.12.21 退役记忆源备份提示",
+  "replacements": {
+    "Cannot back up PostgreSQL memory state without its original database anchor. Restore the anchor before retirement.": "缺少原始数据库锚点时无法备份 PostgreSQL 记忆状态。请在退役前恢复该锚点。",
+    "Retired memory sources changed after backup planning. Retry startup.": "备份计划生成后退役记忆源发生变化。请重试启动。"
+  }
+}

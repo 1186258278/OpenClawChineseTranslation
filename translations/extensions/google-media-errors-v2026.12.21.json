@@ -1,0 +1,10 @@
+{
+  "file": "extensions/google/media-understanding-provider.ts",
+  "description": "v2026.12.21 Vertex 媒体理解配置与转录错误",
+  "replacements": {
+    "Vertex AI media understanding requires a project ID. Set GOOGLE_CLOUD_PROJECT or GCLOUD_PROJECT.": "Vertex AI 媒体理解需要项目 ID。请设置 GOOGLE_CLOUD_PROJECT 或 GCLOUD_PROJECT。",
+    "Vertex AI media understanding requires a location. Set a Vertex baseUrl or GOOGLE_CLOUD_LOCATION.": "Vertex AI 媒体理解需要指定位置。请设置 Vertex baseUrl 或 GOOGLE_CLOUD_LOCATION。",
+    "Vertex audio transcription failed": "Vertex 音频转录失败",
+    "Vertex audio transcription response missing text": "Vertex 音频转录响应缺少文本"
+  }
+}

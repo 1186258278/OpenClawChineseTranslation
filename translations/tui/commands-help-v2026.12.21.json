@@ -1,0 +1,11 @@
+{
+  "file": "src/tui/commands.ts",
+  "description": "TUI 斜杠命令帮助标题与键盘快捷键",
+  "replacements": {
+    "\"Slash commands:\"": "\"斜杠命令列表：\"",
+    "\"Keyboard shortcuts:\"": "\"键盘快捷键：\"",
+    "\"Enter: send message\"": "\"Enter：发送消息\"",
+    "\"Shift+Enter or Ctrl+J: insert a newline\"": "\"Shift+Enter 或 Ctrl+J：插入换行\"",
+    "\"Ctrl+V or Alt+V: paste image from clipboard (or paste/drop image file paths)\"": "\"Ctrl+V 或 Alt+V：从剪贴板粘贴图片（也可粘贴或拖入图片文件路径）\""
+  }
+}

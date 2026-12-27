@@ -1,0 +1,9 @@
+{
+  "file": "ui/src/lib/image-clipboard.ts",
+  "description": "v2026.12.21 图片剪贴板错误提示",
+  "replacements": {
+    "image conversion context is unavailable": "图片转换上下文不可用",
+    "image conversion failed": "图片转换失败",
+    "image clipboard is unavailable": "图片剪贴板不可用"
+  }
+}

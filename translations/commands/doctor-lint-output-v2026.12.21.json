@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/doctor-lint-output.ts",
+  "description": "v2026.12.21 Doctor lint 检查失败后重试提示",
+  "replacements": {
+    "Resolve this inspection error, then rerun ": "请先解决此检查错误，然后重新运行 "
+  }
+}

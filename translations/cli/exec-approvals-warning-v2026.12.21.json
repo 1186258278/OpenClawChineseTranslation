@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/exec-approvals-cli.ts",
+  "description": "v2026.12.21 宽泛 exec 审批规则警告",
+  "replacements": {
+    "Warning: Path-only BusyBox or Toybox rules can allow shell applets. To restrict arguments, replace the broad rule with an argPattern using openclaw approvals set.": "警告：仅匹配路径的 BusyBox 或 Toybox 规则可能允许执行 shell applet。如需限制参数，请使用 openclaw approvals set 将宽泛规则替换为 argPattern。"
+  }
+}
