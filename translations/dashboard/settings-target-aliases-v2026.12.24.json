@@ -1,0 +1,8 @@
+{
+  "file": "ui/src/pages/config/settings-targets.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "automatically archive old chats session.maintenance.coldStorage.enabled": "自动归档旧聊天 session.maintenance.coldStorage.enabled",
+    "archive after inactive days session.maintenance.coldStorage.afterDays": "不活跃天数后归档 session.maintenance.coldStorage.afterDays"
+  }
+}

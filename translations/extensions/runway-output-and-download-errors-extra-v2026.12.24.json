@@ -1,0 +1,10 @@
+{
+  "file": "extensions/runway/index.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Runway ${model} supports only 16:9 or 9:16 output ratios.": "Runway ${model} 仅支持 16:9 或 9:16 的输出比例。",
+    "Runway text-to-video currently supports only 16:9 or 9:16 output ratios.": "Runway 文本转视频目前仅支持 16:9 或 9:16 的输出比例。",
+    "Runway generated video download for task ${taskId} failed": "任务 ${taskId} 的 Runway 生成视频下载失败",
+    "Runway generated video download for task ${taskId}": "任务 ${taskId} 的 Runway 生成视频下载"
+  }
+}

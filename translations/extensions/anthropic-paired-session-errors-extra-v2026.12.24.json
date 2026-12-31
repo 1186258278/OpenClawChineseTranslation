@@ -1,0 +1,8 @@
+{
+  "file": "extensions/anthropic/session-catalog-listing.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Paired node Claude sessions are unavailable": "已配对节点上的 Claude 会话不可用",
+    "${NODE_INVOKE_UNAVAILABLE_MESSAGE}: missing scope: ${missingScope}": "${NODE_INVOKE_UNAVAILABLE_MESSAGE}：缺少权限范围：${missingScope}"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "file": "extensions/reef/src/flow.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Reef is waiting for confirmation of this message.": "Reef 正在等待确认此消息。",
+    "Not sent. Reef rejected the message. Check your friendship before sending again.": "未发送。Reef 拒绝了该消息。再次发送前请检查好友关系。",
+    "Not sent. The safety check blocked this message.": "未发送。安全检查阻止了此消息。",
+    "Not sent. This review no longer applies. Submit the message for a new review.": "未发送。此审核已不再适用。请重新提交消息以进行新的审核。",
+    "Reef is already sending this message.": "Reef 已在发送此消息。",
+    "Expired Reef proposal": "Reef 提议已过期",
+    "Missing Reef proposal": "缺少 Reef 提议"
+  }
+}

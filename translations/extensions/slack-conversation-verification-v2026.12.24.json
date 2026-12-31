@@ -1,0 +1,7 @@
+{
+  "file": "extensions/slack/src/monitor/events/interactions.block-actions.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Couldn't verify this conversation right now. Try again.": "当前无法验证此对话，请重试。"
+  }
+}

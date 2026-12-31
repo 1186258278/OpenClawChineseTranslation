@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/failure-output.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Start it with \\`${formatCliCommand(\"openclaw gateway run\", env)}\\`, or \\`${formatCliCommand(\"openclaw gateway start\", env)}\\` for an installed background service.": "使用 \\`${formatCliCommand(\"openclaw gateway run\", env)}\\` 启动；如果使用已安装的后台服务，则运行 \\`${formatCliCommand(\"openclaw gateway start\", env)}\\`。"
+  }
+}

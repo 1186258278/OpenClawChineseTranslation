@@ -1,0 +1,7 @@
+{
+  "file": "extensions/google/realtime-voice-tool-response.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Google Live function response is missing required JSON output": "Google Live 函数响应缺少必需的 JSON 输出"
+  }
+}

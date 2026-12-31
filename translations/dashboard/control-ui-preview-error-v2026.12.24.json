@@ -1,0 +1,7 @@
+{
+  "file": "ui/src/plugins/control-ui-components.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Choose a file in the preview list.": "请从预览列表中选择一个文件。"
+  }
+}

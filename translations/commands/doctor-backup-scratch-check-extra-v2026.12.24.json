@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/doctor-backup-scratch.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Backup scratch awaiting lifecycle check: ${directory}. Run \\`${formatRecoveryCommand(\"openclaw doctor --fix\", env)}\\` to remove it if abandoned.": "备份临时目录正在等待生命周期检查：${directory}。如果已废弃，请运行 \\`${formatRecoveryCommand(\"openclaw doctor --fix\", env)}\\` 将其移除。"
+  }
+}

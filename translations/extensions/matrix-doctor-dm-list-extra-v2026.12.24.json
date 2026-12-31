@@ -1,0 +1,8 @@
+{
+  "file": "extensions/matrix/src/doctor-contract.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Changed ${String(prefix)}.dm.allowFrom from text to a list with one entry.": "已将 ${String(prefix)}.dm.allowFrom 从文本改为仅含一个条目的列表。",
+    "- ${String(prefix)}.dm.allowFrom is not a list. Write it as a list of user IDs.": "- ${String(prefix)}.dm.allowFrom 不是列表。请将其写为用户 ID 列表。"
+  }
+}

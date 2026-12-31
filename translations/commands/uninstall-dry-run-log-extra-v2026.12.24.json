@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/uninstall.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "[dry-run] service log is not removed: ${stdoutPath}": "[试运行] 不会移除服务日志：${stdoutPath}"
+  }
+}

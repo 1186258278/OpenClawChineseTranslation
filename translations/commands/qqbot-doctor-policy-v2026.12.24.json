@@ -1,0 +1,10 @@
+{
+  "file": "src/commands/doctor/shared/legacy-config-migrations.qqbot.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Tencent QQBot 2.0 can't block single tools or senders": "腾讯 QQBot 2.0 无法屏蔽单个工具或发送者",
+    "Tools are now off for messages in ${groupPath}, because ${reason}. toolPolicy \"full\" allows all tools.": "由于${reason}，${groupPath} 中的消息现已禁用工具。toolPolicy \"full\" 允许使用全部工具。",
+    "${lowercasePath} already exists and decides which tools ${params.path}.groups.${groupId} can use. To turn them ${state}, change that entry to include toolPolicy \"${String(policy)}\".": "${lowercasePath} 已存在，并决定 ${params.path}.groups.${groupId} 可使用哪些工具。要将其调整为 ${state}，请更新该条目，使其包含 toolPolicy \"${String(policy)}\"。",
+    "Automations created in a group that uses ${params.path}.groups.${groupId} fail while its tools are off, even ones that only send text. To keep them, recreate them in another chat, or allow all tools for that group only: set toolPolicy \"full\" under its own ID, and under the lowercase ID too if it has uppercase letters.": "在使用 ${params.path}.groups.${groupId} 的群组中创建的自动化，会在该群组禁用工具时失败，即使它们只发送文本。若要保留这些自动化，请在另一个聊天中重新创建，或仅为该群组允许全部工具：在其原始 ID 下设置 toolPolicy \"full\"；如果 ID 含大写字母，也要在小写 ID 下设置。"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "file": "src/commands/channels/remove.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "This profile has several explicit agents and no system agent, so replace <id> with one from ${formatRecoveryCommand(\"openclaw agents list\")}.": "此配置档案包含多个显式智能体且没有系统智能体，请将 <id> 替换为 ${formatRecoveryCommand(\"openclaw agents list\")} 返回的列表中的智能体。",
+    "\"${sanitizeTerminalText(requestedAgent ?? \"\")}\" is not a configured agent, so replace <id> with one from ${formatRecoveryCommand(\"openclaw agents list\")}.": "\"${sanitizeTerminalText(requestedAgent ?? \"\")}\" 不是已配置的智能体，请将 <id> 替换为 ${formatRecoveryCommand(\"openclaw agents list\")} 返回的列表中的智能体。",
+    " (it can omit channels that are installed only in another agent's workspace)": "（此列表不会包含仅安装在另一个智能体工作区中的渠道）"
+  }
+}

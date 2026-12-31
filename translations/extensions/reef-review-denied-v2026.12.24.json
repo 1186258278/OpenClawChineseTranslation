@@ -1,0 +1,7 @@
+{
+  "file": "extensions/reef/src/commands.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Review denied. Reef didn’t send the message.": "审核已拒绝。Reef 未发送该消息。"
+  }
+}

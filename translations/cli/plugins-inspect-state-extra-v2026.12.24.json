@@ -1,0 +1,9 @@
+{
+  "file": "src/cli/plugins-inspect-command.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Restart the Gateway to load the bundled update.": "重启网关以加载内置更新。",
+    "Retry the reload after active work finishes.": "请等待当前任务完成后重试重新加载。",
+    "theme.warn(`Update not active. ${nextStep}`)": "theme.warn(`更新尚未生效。${nextStep}`)"
+  }
+}

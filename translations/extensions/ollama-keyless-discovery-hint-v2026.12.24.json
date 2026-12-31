@@ -1,0 +1,7 @@
+{
+  "file": "extensions/ollama/index.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "If discovery is not configured, set the OLLAMA_API_KEY environment variable to ollama-local for a keyless server, both for this command and for the Gateway.": "如果未配置发现功能，请为无密钥服务器将 OLLAMA_API_KEY 环境变量设为 ollama-local；此命令和网关都需要这样设置。"
+  }
+}

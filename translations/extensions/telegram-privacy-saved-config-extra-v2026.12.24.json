@@ -1,0 +1,7 @@
+{
+  "file": "extensions/telegram/src/setup-surface.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Telegram privacy mode was not changed: ${botName} is not the active bot in the saved config.": "Telegram 隐私模式未更改：${botName} 不是已保存配置中的活动机器人。"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/doctor-session-incognito-key-repair.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "- ${damaged.length} saved chat ${damaged.length === 1 ? \"reference is damaged and was\" : \"references are damaged and were\"} left unchanged: ${damaged.map(sanitizeForLog).join(\", \")}.": "- ${damaged.length} 个已保存聊天因引用损坏而未作更改：${damaged.map(sanitizeForLog).join(\", \")}。"
+  }
+}

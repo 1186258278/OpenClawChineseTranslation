@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/models/list.probe.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "The provider returned no embedding. Check that the Memory Search model is an embedding model, then retry.": "提供商未返回嵌入向量。请确认 Memory Search 模型是嵌入模型，然后重试。"
+  }
+}

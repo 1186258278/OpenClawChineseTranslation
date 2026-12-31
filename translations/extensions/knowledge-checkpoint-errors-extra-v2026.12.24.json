@@ -1,0 +1,7 @@
+{
+  "file": "extensions/knowledge/src/storage-conversations.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Ambiguous conversation checkpoint part.": "对话检查点分段存在歧义。"
+  }
+}

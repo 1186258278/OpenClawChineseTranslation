@@ -1,0 +1,8 @@
+{
+  "file": "extensions/fal/video-generation-provider.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "fal video generation request ${submitted.request_id}": "fal 视频生成请求 ${submitted.request_id}",
+    "fal video generation": "fal 视频生成"
+  }
+}

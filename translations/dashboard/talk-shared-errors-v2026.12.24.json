@@ -1,0 +1,8 @@
+{
+  "file": "ui/src/pages/chat/talk/shared.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "OpenClaw tool call timed out": "OpenClaw 工具调用超时",
+    "OpenClaw finished with no text.": "OpenClaw 已完成，但没有返回文本。"
+  }
+}

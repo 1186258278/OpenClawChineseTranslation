@@ -1,0 +1,7 @@
+{
+  "file": "extensions/feishu/src/docx.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Missing cell ID at row ${r + 1}, column ${c + 1}. Use get_block on ${tableBlockId}.": "第 ${r + 1} 行、第 ${c + 1} 列缺少单元格 ID。请对 ${tableBlockId} 使用 get_block。"
+  }
+}

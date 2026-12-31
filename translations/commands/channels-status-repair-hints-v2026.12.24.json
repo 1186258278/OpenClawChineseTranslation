@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/channels/status.runtime.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Configured, but the Gateway reported no account.": "已配置，但网关未报告任何账户。",
+    "Configured, but blocked by ${setting}.": "已配置，但被 ${setting} 阻止。"
+  }
+}

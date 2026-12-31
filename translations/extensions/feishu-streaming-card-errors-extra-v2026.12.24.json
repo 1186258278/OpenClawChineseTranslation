@@ -1,0 +1,9 @@
+{
+  "file": "extensions/feishu/src/streaming-card.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "${action}${method === \"POST\" ? \" request\" : \"\"} failed with HTTP ${response.status}": "${action}${method === \"POST\" ? \" 请求\" : \"\"}失败，HTTP 状态码 ${response.status}",
+    "Update card note": "更新卡片备注",
+    "Note update failed: ${String(e)}": "备注更新失败：${String(e)}"
+  }
+}

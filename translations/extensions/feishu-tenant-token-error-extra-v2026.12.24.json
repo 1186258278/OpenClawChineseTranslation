@@ -1,0 +1,7 @@
+{
+  "file": "extensions/feishu/src/tenant-token.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Feishu tenant token unavailable": "飞书租户令牌不可用"
+  }
+}

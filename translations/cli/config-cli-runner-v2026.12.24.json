@@ -1,0 +1,8 @@
+{
+  "file": "src/cli/config-cli-runner.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    " For an OpenClaw-installed service, preserve its credentials and run \\`${command}\\` instead with the service's environment.": " 如果服务由 OpenClaw 安装，请保留其凭据，并改用该服务的环境运行 \\`${command}\\`。",
+    "OPENCLAW_GATEWAY_PORT currently selects port ${activePort}; set it to ${port} for the CLI and Gateway, inside any target container.": "OPENCLAW_GATEWAY_PORT 当前选择端口 ${activePort}；请将它设为 ${port}，以便 CLI 和网关（包括任何目标容器内）使用该端口。"
+  }
+}

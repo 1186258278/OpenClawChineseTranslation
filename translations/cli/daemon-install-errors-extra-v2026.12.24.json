@@ -1,0 +1,8 @@
+{
+  "file": "src/cli/daemon-cli/install.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "the config is invalid": "配置无效",
+    "Could not restore gateway.port after the failed install: ${String(restoreError)}. Check it with ${formatCliCommand(\"openclaw config get gateway.port\")}.": "安装失败后无法恢复 gateway.port：${String(restoreError)}。请使用 ${formatCliCommand(\"openclaw config get gateway.port\")} 检查该值。"
+  }
+}

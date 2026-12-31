@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/mcp-cli.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    ".option(\"--json\", \"Print JSON\", false)": ".option(\"--json\", \"输出 JSON\", false)"
+  }
+}

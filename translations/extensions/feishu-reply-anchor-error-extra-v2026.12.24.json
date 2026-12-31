@@ -1,0 +1,7 @@
+{
+  "file": "extensions/feishu/src/action-target.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Feishu replies require a native om_ message ID or topic root.": "飞书回复需要原生 om_ 消息 ID 或话题根节点。"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "file": "extensions/memory-core/index.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Refresh memory settings before switching.": "切换前请刷新记忆设置。"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "file": "extensions/discord/src/monitor/retired-state-migration.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Discord: moved files from before July 2026 that OpenClaw no longer reads to ${keptDirectory}: ${moved.join(\", \")}. Recent models and thread bindings saved by that version aren't carried over.": "Discord：已将 OpenClaw 不再读取的 2026 年 7 月之前的文件移至 ${keptDirectory}：${moved.join(\", \")}。该版本保存的近期模型和线程绑定不会被迁移。",
+    "Discord: couldn't move files from before July 2026 that OpenClaw no longer reads: ${left.join(\", \")}. They were left unchanged. Move them out of the state folder to stop this message.": "Discord：无法移动 OpenClaw 不再读取的 2026 年 7 月之前的文件：${left.join(\", \")}。这些文件保持不变。请将它们移出状态文件夹，以停止显示此消息。"
+  }
+}

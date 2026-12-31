@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/models/auth.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "--agent \"${sanitizeTerminalText(rawAgent)}\" is not a usable agent id. Run ${formatCliCommand(\"openclaw agents list\")} to pick a configured agent, then retry.": "--agent \"${sanitizeTerminalText(rawAgent)}\" 不是可用的智能体 ID。请运行 ${formatCliCommand(\"openclaw agents list\")} 选择已配置的智能体，然后重试。"
+  }
+}

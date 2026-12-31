@@ -1,0 +1,9 @@
+{
+  "file": "src/cli/daemon-cli/status.print.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Service config looks out of date or non-standard.": "服务配置看起来已过时或非标准。",
+    "Service config issue:": "服务配置问题：",
+    "Host recommendation:": "主机建议："
+  }
+}

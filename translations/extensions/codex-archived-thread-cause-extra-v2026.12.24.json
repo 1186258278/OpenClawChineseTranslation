@@ -1,0 +1,7 @@
+{
+  "file": "extensions/codex/src/app-server/thread-lifecycle-errors.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Codex thread is archived: ${threadId}": "Codex 线程已归档：${threadId}"
+  }
+}

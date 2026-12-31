@@ -1,0 +1,7 @@
+{
+  "file": "extensions/codex/src/app-server/event-projector-tool-transcript.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Code Mode interrupted after ${releasedBy} ${releasedBy === \"sessions_yield\" ? \"paused\" : \"ended\"} the turn. The script's final outcome is unknown.": "Code Mode 在 ${releasedBy} ${releasedBy === \"sessions_yield\" ? \"暂停\" : \"结束\"}本轮后被中断，脚本的最终结果未知。"
+  }
+}

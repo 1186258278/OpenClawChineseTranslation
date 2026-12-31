@@ -1,0 +1,7 @@
+{
+  "file": "extensions/memory-core/src/session-backfill-gateway.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Agent not found. Use a configured agent ID": "未找到智能体。请使用已配置的智能体 ID"
+  }
+}

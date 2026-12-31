@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/doctor-database-port-memory.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Memory rebuild could not acquire or finish offline ownership.": "内存重建无法取得或完成离线所有权。"
+  }
+}

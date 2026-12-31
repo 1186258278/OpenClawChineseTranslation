@@ -1,0 +1,9 @@
+{
+  "file": "src/commands/channels/remove.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Run ${formatRecoveryCommand(\"openclaw channels list\")} to check this profile.": "运行 ${formatRecoveryCommand(\"openclaw channels list\")} 检查此配置档案。",
+    "No channels available to remove. ${inspect}": "没有可移除的渠道。${inspect}",
+    "No accounts available to remove for this channel. ${inspect}": "此渠道没有可移除的账户。${inspect}"
+  }
+}

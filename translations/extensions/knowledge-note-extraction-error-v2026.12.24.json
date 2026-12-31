@@ -1,0 +1,7 @@
+{
+  "file": "extensions/knowledge/src/memory-import-sources.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Couldn’t extract facts from this note.": "无法从这条笔记中提取事实。"
+  }
+}

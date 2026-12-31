@@ -1,0 +1,11 @@
+{
+  "file": "extensions/voice-call/index.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Voice call service is no longer running": "语音通话服务已不再运行",
+    "action must be a string": "action 必须是字符串",
+    "mode must be notify or conversation": "mode 必须为 notify 或 conversation",
+    "Unknown action: ${JSON.stringify(rawParams.action)}. Valid actions: ${VOICE_CALL_TOOL_ACTIONS}": "未知 action：${JSON.stringify(rawParams.action)}。有效的 action：${VOICE_CALL_TOOL_ACTIONS}",
+    "action required. Valid actions: ${VOICE_CALL_TOOL_ACTIONS}": "需要提供 action。有效的 action：${VOICE_CALL_TOOL_ACTIONS}"
+  }
+}

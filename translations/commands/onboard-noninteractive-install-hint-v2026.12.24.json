@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/onboard-non-interactive/local.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Fix: run \\`${formatCliCommand(\"openclaw gateway run\")}\\` or retry your command with \\`--install-daemon\\` or \\`--skip-health\\`. Omit \\`--reset\\`, \\`--reset-scope\\`, \\`--team\\`, \\`--skip-daemon\\`, and \\`--no-install-daemon\\`.": "修复方法：运行 \\`${formatCliCommand(\"openclaw gateway run\")}\\`，或使用 \\`--install-daemon\\` 或 \\`--skip-health\\` 重试命令。请省略 \\`--reset\\`、\\`--reset-scope\\`、\\`--team\\`、\\`--skip-daemon\\` 和 \\`--no-install-daemon\\`。"
+  }
+}

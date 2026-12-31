@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/program/register.database.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Memory rebuild WARNING (${memoryLabel(rebuild)}): ${rebuild.warning}": "内存重建警告（${memoryLabel(rebuild)}）：${rebuild.warning}"
+  }
+}

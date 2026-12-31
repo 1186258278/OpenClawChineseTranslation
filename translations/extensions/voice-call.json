@@ -4,7 +4,7 @@
   "replacements": {
     "name: \"Voice Call\"": "name: \"语音通话\"",
     "description: \"Voice-call plugin with Telnyx/Twilio/Plivo providers\"": "description: \"支持 Telnyx/Twilio/Plivo 的语音通话插件\"",
-    "description: \"Make phone calls and have voice conversations via the voice-call plugin.\"": "description: \"通过语音通话插件拨打电话并进行语音对话。\"",
+    "description: \"Voice-call plugin with Telnyx/Twilio/Plivo providers\"": "description: \"支持 Telnyx/Twilio/Plivo 的语音通话插件\"",
     "throw new Error(\"Voice call disabled in plugin config\");": "throw new Error(\"语音通话在插件配置中已禁用\");",
     "\"message required\"": "\"消息必填\"",
     "\"to required\"": "\"目标(to)必填\"",

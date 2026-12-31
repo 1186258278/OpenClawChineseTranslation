@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/onboard-non-interactive/local/daemon-install.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Gateway install blocked: ${tokenResolution.unavailableReason}": "网关安装受阻：${tokenResolution.unavailableReason}",
+    "Fix gateway auth config/token input and rerun setup.": "请修正网关认证配置或令牌输入，然后重新运行设置。"
+  }
+}

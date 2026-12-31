@@ -1,0 +1,8 @@
+{
+  "file": "extensions/fal/video-generation-provider.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "${deadline.label} did not finish in time (last status: ${lastStatus})": "${deadline.label} 未能及时完成（最后状态：${lastStatus}）",
+    "${operationDeadline.label}: ${error.message} (last status: ${lastStatus})": "${operationDeadline.label}：${error.message}（最后状态：${lastStatus}）"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "file": "src/cli/hooks-cli.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    ".option(\"--json\", \"Output as JSON\", false)": ".option(\"--json\", \"以 JSON 输出\", false)",
+    "`${theme.success(\"✓\")} Enabled hook:`": "`${theme.success(\"✓\")} 已启用钩子：`"
+  }
+}

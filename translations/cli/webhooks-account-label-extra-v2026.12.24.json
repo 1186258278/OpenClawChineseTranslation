@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/webhooks-cli.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    ".option(\"--account <email>\", \"Gmail account to watch\", parseAccountSelector)": ".option(\"--account <email>\", \"要监视的 Gmail 账户\", parseAccountSelector)"
+  }
+}

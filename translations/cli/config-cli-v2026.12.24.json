@@ -1,0 +1,8 @@
+{
+  "file": "src/cli/config-cli.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "`Run ${formatRecoveryCommand(\"openclaw config schema\")} to inspect supported settings and values, then rerun ${formatRecoveryCommand(\"openclaw config validate\")}.`": "`运行 ${formatRecoveryCommand(\"openclaw config schema\")} 查看支持的设置和值，然后重新运行 ${formatRecoveryCommand(\"openclaw config validate\")}。`",
+    "to repair, or fix the keys above manually.": "以修复配置，或手动修正上方列出的键。"
+  }
+}

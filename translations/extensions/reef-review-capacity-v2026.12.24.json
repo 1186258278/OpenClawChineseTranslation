@@ -1,0 +1,7 @@
+{
+  "file": "extensions/reef/src/state-policy.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Reef’s review list is full.": "你朋友的 Reef 审核列表已满。"
+  }
+}

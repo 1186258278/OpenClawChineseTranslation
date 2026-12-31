@@ -1,0 +1,9 @@
+{
+  "file": "src/cli/node-cli/daemon.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Cloudflare Access credentials require --tls for the node Gateway connection": "Cloudflare Access 凭据要求节点网关连接使用 --tls",
+    "`Service command: ${programArguments.map(quoteCliArg).join(\" \")}`": "`服务命令：${programArguments.map(quoteCliArg).join(\" \")}`",
+    "`Update this node: ${updateLine}`": "`更新此节点：${updateLine}`"
+  }
+}

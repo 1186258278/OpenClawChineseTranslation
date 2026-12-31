@@ -1,0 +1,8 @@
+{
+  "file": "src/cli/config-recovery-hints.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Resolve the read error shown above, then retry.": "请先解决上方显示的读取错误，然后重试。",
+    "`Run \\`${formatRecoveryCommand(\"openclaw doctor --fix\")}\\` ${doctorMessage}`": "`运行 \\`${formatRecoveryCommand(\"openclaw doctor --fix\")}\\` ${doctorMessage}`"
+  }
+}

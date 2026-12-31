@@ -1,0 +1,7 @@
+{
+  "file": "extensions/crabbox/src/crabbox-worker-warm-image-records.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "The capture may still be preparing its source or waiting for provider readiness. Inspect openclaw crabbox warm-images --json and allow the owning capture to settle.": "捕获可能仍在准备源或等待提供商就绪。请检查 openclaw crabbox warm-images --json，并等待所属捕获稳定下来。"
+  }
+}

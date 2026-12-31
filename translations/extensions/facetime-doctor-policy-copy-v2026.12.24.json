@@ -1,0 +1,7 @@
+{
+  "file": "extensions/facetime/doctor-contract-api.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Copied ${path}.toolsBySender policies for ${repairs.length} FaceTime caller(s).": "已为 ${repairs.length} 个 FaceTime 调用方复制 ${path}.toolsBySender 策略。"
+  }
+}

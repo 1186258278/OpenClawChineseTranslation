@@ -1,0 +1,7 @@
+{
+  "file": "extensions/crabbox/src/crabbox-worker-warm-image-records.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "The capture may still be running, but this profile has no allocation for its source lease. Run openclaw crabbox warm-images --json. Check the owning Gateway and compare the lease ID and start time with the Crabbox catalog.": "捕获可能仍在运行，但此配置档案没有为其源租约分配资源。请运行 openclaw crabbox warm-images --json，检查所属网关，并将租约 ID 和开始时间与 Crabbox 目录进行比对。"
+  }
+}

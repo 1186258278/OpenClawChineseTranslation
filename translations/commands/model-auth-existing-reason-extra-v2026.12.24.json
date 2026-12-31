@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/models/auth-api-key.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "${agent.agentId} can still use ${others.join(\", \")} instead of this key.": "${agent.agentId} 仍可使用 ${others.join(\", \")}，而不使用此密钥。"
+  }
+}

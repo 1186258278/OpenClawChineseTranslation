@@ -1,0 +1,8 @@
+{
+  "file": "extensions/telegram/src/bot-settings.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "setMySettings failed (${response.status})": "setMySettings 失败（${response.status}）",
+    "Could not confirm the Telegram privacy mode change: ${detail}. Set it in @BotFather with /setprivacy → ${readAll ? \"Disable\" : \"Enable\"}, then run openclaw channels status --probe.": "无法确认 Telegram 隐私模式已更改：${detail}。请在 @BotFather 中通过 /setprivacy → ${readAll ? \"停用\" : \"启用\"} 进行设置，然后运行 openclaw channels status --probe。"
+  }
+}

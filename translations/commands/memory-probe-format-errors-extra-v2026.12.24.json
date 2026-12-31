@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/models/list.probe.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "No embedding provider available.": "没有可用的嵌入提供商。",
+    "The provider returned no visible text.": "提供商未返回可见文本。"
+  }
+}

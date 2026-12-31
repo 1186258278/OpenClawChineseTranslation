@@ -1,0 +1,7 @@
+{
+  "file": "extensions/telegram/src/security.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Add numeric Telegram user IDs to the account's allowFrom (channels.telegram.accounts.<id>.allowFrom if that account sets one, otherwise channels.telegram.allowFrom).": "请将数字 Telegram 用户 ID 添加到账户的 allowFrom（如果该账户设置了自己的值，则为 channels.telegram.accounts.<id>.allowFrom；否则为 channels.telegram.allowFrom）。"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "file": "src/cli/gateway-cli/startup-maintenance.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "\\nIf another program is using the port, stop it or use a different port: ${formatRecoveryCommand(\"openclaw gateway run --port <port>\")}": "\\n如果其他程序正在使用该端口，请停止该程序或改用其他端口：${formatRecoveryCommand(\"openclaw gateway run --port <port>\")}",
+    "Gateway failed to start: ${errMessage}\\nIf the gateway is supervised, stop it with: ${formatRecoveryCommand(\"openclaw gateway stop\")}${portHint}": "网关启动失败：${errMessage}\\n如果网关由进程管理器托管，请先停止：${formatRecoveryCommand(\"openclaw gateway stop\")}${portHint}"
+  }
+}

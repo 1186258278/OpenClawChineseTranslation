@@ -1,0 +1,7 @@
+{
+  "file": "extensions/codex/src/app-server/thread-lifecycle-errors.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "This chat's Codex thread is archived, so your message did not run. To restore it, run codex unarchive ${threadId} in the Codex home this chat uses, then resend your message. Steps: https://docs.openclaw.ai/plugins/codex-harness#restore-an-archived-thread": "此聊天的 Codex 线程已归档，因此消息未运行。若要恢复，请在此聊天使用的 Codex 主目录中运行 codex unarchive ${threadId}，然后重新发送消息。步骤：https://docs.openclaw.ai/plugins/codex-harness#restore-an-archived-thread"
+  }
+}

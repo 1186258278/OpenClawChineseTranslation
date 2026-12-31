@@ -1,0 +1,8 @@
+{
+  "file": "extensions/voice-call/src/runtime.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "The configured inbound consult session is not eligible.": "配置的入站咨询会话不符合条件。",
+    "The configured inbound consult session no longer exists.": "配置的入站咨询会话已不存在。"
+  }
+}

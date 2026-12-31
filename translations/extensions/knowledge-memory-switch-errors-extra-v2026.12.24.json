@@ -1,0 +1,9 @@
+{
+  "file": "extensions/knowledge/src/memory-switch.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Memory import failed for ${agent.id}: ${error instanceof Error ? error.name : \"Error\"}": "${agent.id} 的记忆导入失败：${error instanceof Error ? error.name : \"Error\"}",
+    "The memory settings changed.": "记忆设置已更改。",
+    "Enable Memory Core before switching back.": "切换回来之前，请先启用 Memory Core。"
+  }
+}

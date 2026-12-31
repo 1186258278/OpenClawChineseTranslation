@@ -1,0 +1,7 @@
+{
+  "file": "extensions/mxc/src/windows-command.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "MXC requires a valid executable name and arguments without NUL.": "MXC 需要有效的可执行文件名，且参数不能包含 NUL。"
+  }
+}

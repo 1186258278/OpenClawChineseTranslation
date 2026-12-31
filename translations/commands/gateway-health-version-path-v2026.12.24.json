@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/doctor-gateway-health.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Check \\`openclaw --version\\`, \\`${formatOpenClawPathLookupCommand()}\\`, and \\`openclaw gateway status --deep\\`.": "请检查 \\`openclaw --version\\`、\\`${formatOpenClawPathLookupCommand()}\\` 和 \\`openclaw gateway status --deep\\`。"
+  }
+}

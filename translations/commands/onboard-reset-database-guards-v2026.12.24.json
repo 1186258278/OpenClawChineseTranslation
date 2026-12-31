@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/onboard.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Cannot determine the source database from an unreadable config. Repair the config before using onboard --reset. For a file-only reset without onboarding, use ${formatRecoveryCommand(\"openclaw reset --scope config\")}.": "无法从不可读的配置中确定源数据库。使用 onboard --reset 前请先修复配置。如果只想重置文件而不执行引导，请使用 ${formatRecoveryCommand(\"openclaw reset --scope config\")}。",
+    "Onboarding reset retains database state and cannot discard its PostgreSQL routing. Rerun without --reset, or use ${formatRecoveryCommand(\"openclaw database port --to sqlite\")} before resetting.": "引导重置会保留数据库状态，且无法丢弃其 PostgreSQL 路由。请在不带 --reset 的情况下重新运行，或在重置前使用 ${formatRecoveryCommand(\"openclaw database port --to sqlite\")}。"
+  }
+}

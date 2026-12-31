@@ -1,0 +1,9 @@
+{
+  "file": "src/commands/models/auth-api-key.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "${agent.agentId}'s auth order leaves out this key.": "${agent.agentId} 的认证顺序未包含此密钥。",
+    "${reason} To use this key first, stop the Gateway, run \\`${command}\\` and start the Gateway again.": "${reason} 若要优先使用此密钥，请停止网关，运行 \\`${command}\\`，然后重新启动网关。",
+    "Nothing was saved. The ${provider} key is set in config for all agents. Change it in Settings → Models": "未保存任何内容。${provider} 密钥已在配置中为所有智能体设置。请在“设置 → 模型”中更改它"
+  }
+}

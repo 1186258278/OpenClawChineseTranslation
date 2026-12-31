@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/config-set-input.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "${sourceLabel} not found: ${filePath}. Check the path and try again.": "未找到${sourceLabel}：${filePath}。请检查路径后重试。"
+  }
+}

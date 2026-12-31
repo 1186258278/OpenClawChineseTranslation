@@ -1,0 +1,7 @@
+{
+  "file": "extensions/codex/src/app-server/transport-stdio.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "OpenClaw couldn’t find a supported Node.js runtime for ${resolved.command}. Install Node.js or a native Codex binary.": "OpenClaw 找不到可供 ${resolved.command} 使用的受支持 Node.js 运行时。请安装 Node.js 或原生 Codex 二进制文件。"
+  }
+}

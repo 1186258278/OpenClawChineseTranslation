@@ -1,0 +1,14 @@
+{
+  "file": "extensions/telegram/src/bot-settings-adapter.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Telegram has no bot setting named \"${setting}\". Available: read_all_group_messages.": "Telegram 没有名为 \"${setting}\" 的机器人设置。可用设置：read_all_group_messages。",
+    "There is no Telegram account \"${requestedAccountId ?? account.accountId}\". Choose one of: ${accountIds.join(\", \")}.": "不存在 Telegram 账户 \"${requestedAccountId ?? account.accountId}\"。请选择以下账户之一：${accountIds.join(\", \")}。",
+    "Telegram account \"${account.accountId}\" is not enabled with a bot token. Run openclaw channels add to connect it, then ask again.": "Telegram 账户 \"${account.accountId}\" 未启用机器人令牌。请运行 openclaw channels add 连接该账户，然后再次询问。",
+    "Could not check the Telegram bot: ${probe.error ?? \"no bot details\"}. Run openclaw channels status --probe, then ask again.": "无法检查 Telegram 机器人：${probe.error ?? \"没有机器人详细信息\"}。请运行 openclaw channels status --probe，然后再次询问。",
+    "Let ${botName} (Telegram account ${accountId}) read every message in all its groups, by turning Telegram privacy mode off.": "允许 ${botName}（Telegram 账户 ${accountId}）读取其所有群组中的每条消息，方法是关闭 Telegram 隐私模式。",
+    "Stop ${botName} (Telegram account ${accountId}) reading every message in its groups, by turning Telegram privacy mode on. Groups where it is an admin still send it every message.": "停止 ${botName}（Telegram 账户 ${accountId}）读取其群组中的每条消息，方法是开启 Telegram 隐私模式。它担任管理员的群组仍会向它发送每条消息。",
+    "Telegram account \"${accountId}\" now uses ${botName}, not the bot that was approved. Request the change again.": "Telegram 账户 \"${accountId}\" 现在使用 ${botName}，而不是之前批准的机器人。请重新请求此更改。",
+    "Telegram privacy mode is now ${change.enabled ? \"off\" : \"on\"} for ${botName}. If group messages do not follow the change, remove and re-add the bot.": "${botName} 的 Telegram 隐私模式现已${change.enabled ? \"关闭\" : \"开启\"}。如果群组消息未遵循此更改，请移除并重新添加机器人。"
+  }
+}

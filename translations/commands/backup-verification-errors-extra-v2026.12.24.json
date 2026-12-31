@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/backup-verify.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "SQLite snapshot changed after creation: ${entry.normalized}": "SQLite 快照在创建后发生了变化：${entry.normalized}",
+    "Backup archive verification failed: ${archivePath}. ${detail}": "备份归档验证失败：${archivePath}。${detail}"
+  }
+}

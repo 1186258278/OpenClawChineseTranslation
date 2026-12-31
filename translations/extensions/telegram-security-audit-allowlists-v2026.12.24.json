@@ -1,0 +1,19 @@
+{
+  "file": "extensions/telegram/src/security-audit.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    " (+${invalidTelegramAllowFromEntries.size - examples.length} more)": "（另有 ${invalidTelegramAllowFromEntries.size - examples.length} 项）",
+    "Telegram allowlist contains non-numeric entries": "Telegram 允许列表包含非数字条目",
+    "Telegram sender authorization requires numeric Telegram user IDs. ": "Telegram 发送者授权要求使用数字 Telegram 用户 ID。",
+    "Found non-numeric allowFrom entries: ${examples.join(\", \")}${more}.": "发现非数字 allowFrom 条目：${examples.join(\", \")}${more}。",
+    "Replace each listed entry with a numeric Telegram user ID (setup can resolve @username), or fix the access group reference, then re-run the audit.": "请将列出的每个条目替换为数字 Telegram 用户 ID（设置流程可解析 @username），或修正访问组引用，然后重新运行审计。",
+    "the account's groupAllowFrom (channels.telegram.accounts.<id>.groupAllowFrom if that account sets one, otherwise channels.telegram.groupAllowFrom)": "账户的 groupAllowFrom（如果该账户设置了自己的值，则为 channels.telegram.accounts.<id>.groupAllowFrom；否则为 channels.telegram.groupAllowFrom）",
+    "When the effective groupPolicy is \"open\", account-level lists do not limit messages: give the group or topic its own allowFrom, or use groupPolicy \"allowlist\" together with a numeric sender list.": "当实际生效的 groupPolicy 为 \"open\" 时，账户级列表不会限制消息：请为群组或话题单独设置 allowFrom，或将 groupPolicy 设为 \"allowlist\" 并同时设置数字发送者列表。",
+    "Telegram group allowlist contains wildcard": "Telegram 群组允许列表包含通配符",
+    "At least one group or topic of Telegram account \"${accountId}\" uses a sender allowlist with \"*\" or an access group that matches every sender; any member there can send messages to the agent.": "Telegram 账户 \"${accountId}\" 的至少一个群组或话题使用了包含 \"*\" 的发送者允许列表，或使用了匹配所有发送者的访问组；其中的任何成员都能向智能体发送消息。",
+    "Replace \"*\" and access groups that match every sender with numeric Telegram user IDs in ${accountList} and per-group or per-topic allowFrom. ${openGroupRemediation}": "请将 \"*\" 和匹配所有发送者的访问组替换为数字 Telegram 用户 ID，并在 ${accountList} 以及群组级或话题级 allowFrom 中设置。${openGroupRemediation}",
+    "Telegram group has no effective sender allowlist": "Telegram 群组没有有效的发送者允许列表",
+    "At least one group or topic of Telegram account \"${accountId}\" has no sender allowlist in effect; any member there can send messages to the agent.": "Telegram 账户 \"${accountId}\" 的至少一个群组或话题没有生效的发送者允许列表；其中的任何成员都能向智能体发送消息。",
+    "Set ${accountList} or per-group groups.<id>.allowFrom to explicit numeric Telegram user IDs. ${openGroupRemediation} Pairing authorizes DM senders only.": "请将 ${accountList} 或群组级 groups.<id>.allowFrom 设置为明确的数字 Telegram 用户 ID。${openGroupRemediation} 配对只授权私信发送者。"
+  }
+}

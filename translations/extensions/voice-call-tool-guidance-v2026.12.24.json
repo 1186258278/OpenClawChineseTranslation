@@ -1,0 +1,8 @@
+{
+  "file": "extensions/voice-call/index.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Use initiate_call with a message to dial, or get_status with a callId to check a call. Without an action, dialing requires mode 'call' or an explicit to. Legacy status requires mode 'status' and sid.": "使用 initiate_call 并提供 message 发起呼叫，或使用 get_status 并提供 callId 查询通话。未指定 action 时，拨号需要 mode 为 'call' 或显式提供 to；旧版状态查询需要 mode 为 'status' 并提供 sid。",
+    "Without an action, mode must be call or status": "未指定 action 时，mode 必须为 call 或 status"
+  }
+}

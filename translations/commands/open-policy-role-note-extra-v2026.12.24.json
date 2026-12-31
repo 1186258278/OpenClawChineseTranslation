@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/doctor/shared/open-policy-allowfrom.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    " Linked users with a role in ${prefix}.dmAllowRoles can then DM too.": " 在 ${prefix}.dmAllowRoles 中拥有角色的已关联用户随后也可以私信。"
+  }
+}

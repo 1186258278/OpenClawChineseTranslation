@@ -1,0 +1,7 @@
+{
+  "file": "extensions/codex/src/app-server/native-skill-isolation.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Codex native skill discovery returned errors": "Codex 原生技能发现返回了错误"
+  }
+}

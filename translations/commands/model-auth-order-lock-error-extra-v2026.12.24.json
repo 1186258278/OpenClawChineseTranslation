@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/models/auth-order.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Failed to update auth state; the auth state lock may be busy. Wait a moment and rerun ${formatCliCommand(command)}.": "无法更新认证状态；认证状态锁可能正忙。请稍候片刻，然后重新运行 ${formatCliCommand(command)}。"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "file": "src/cli/id-cli.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Remote access isn't configured. Set ${keys.join(\", \")}, then restart the Gateway.": "远程访问尚未配置。请设置 ${keys.join(\", \")}，然后重启网关。",
+    "Remote access setup isn't finished. Open the Control UI and sign in with the OpenClaw ID that started it.": "远程访问设置尚未完成。请打开 Control UI，并使用启动该设置时所用的 OpenClaw ID 登录。",
+    "Remote access isn't set up. To set it up, open the Control UI and choose Set up remote access.": "远程访问尚未设置。请打开 Control UI，然后选择“设置远程访问”。",
+    "Remote access can't be set up yet: ${sanitizeTerminalText(status.setupProblem)}": "暂时无法设置远程访问：${sanitizeTerminalText(status.setupProblem)}",
+    "id rebind reads the recovery kit from a terminal prompt. To feed the kit from a file and skip the confirmation, run \\`${formatRecoveryCommand(\"openclaw id rebind --code <link-code> --kit-stdin --yes < kit.txt\")}\\`": "id rebind 会通过终端提示读取恢复工具包。如需从文件提供工具包并跳过确认，请运行 \\`${formatRecoveryCommand(\"openclaw id rebind --code <link-code> --kit-stdin --yes < kit.txt\")}\\`"
+  }
+}

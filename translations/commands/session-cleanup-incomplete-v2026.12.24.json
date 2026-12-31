@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/sessions-cleanup.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Maintenance incomplete. Entries: ${incomplete.beforeCount} -> ${incomplete.afterCount}": "维护未完成。条目数：${incomplete.beforeCount} -> ${incomplete.afterCount}"
+  }
+}

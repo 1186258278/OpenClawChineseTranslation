@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/channels/status.runtime.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Configured channels without reported accounts:": "已配置但未报告账户的渠道："
+  }
+}

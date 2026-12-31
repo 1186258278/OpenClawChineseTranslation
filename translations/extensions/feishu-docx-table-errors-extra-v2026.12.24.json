@@ -1,0 +1,9 @@
+{
+  "file": "extensions/feishu/src/docx.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "values must be a non-empty 2D array": "values 必须是非空二维数组",
+    "values exceed ${rows}x${cols} for table ${id}. Supply fewer values.": "提供的值超出了表格 ${id} 的 ${rows}x${cols} 大小，请减少值的数量。",
+    "Table dimensions unavailable. Use get_block on ${tableBlockId}.": "无法获取表格尺寸。请对 ${tableBlockId} 使用 get_block。"
+  }
+}

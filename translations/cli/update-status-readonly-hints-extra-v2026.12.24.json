@@ -1,0 +1,9 @@
+{
+  "file": "src/cli/update-cli/status.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Automatic core updates cannot apply: the package is not writable by this account. ": "无法自动应用核心更新：此账户对该软件包没有写入权限。 ",
+    "When an update is available, ": "有可用更新时，",
+    " shows the steps for this installation.": " 会显示此安装的更新步骤。"
+  }
+}

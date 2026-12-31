@@ -1,0 +1,13 @@
+{
+  "file": "src/cli/skills-cli.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    ".option(\"--json\", \"Output as JSON\", false)": ".option(\"--json\", \"以 JSON 输出\", false)",
+    "--version must not be blank": "--version 不能为空",
+    "Invalid skills.sh skill reference: ${slug}": "无效的 skills.sh 技能引用：${slug}",
+    "--version is not supported for skills-sh references.": "skills-sh 引用不支持 --version。",
+    "Provide a skill slug or use --all.": "请提供技能 slug，或使用 --all。",
+    "Use either a skill slug or --all.": "请只使用技能 slug 或 --all 其中一种。",
+    "No tracked ClawHub skills to update.": "没有可更新的已跟踪 ClawHub 技能。"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/doctor/shared/legacy-config-migrations.qqbot.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Copied group tool rules from channels.qqbot.groups to ${params.path}.groups.": "已将群组工具规则从 channels.qqbot.groups 复制到 ${params.path}.groups。"
+  }
+}

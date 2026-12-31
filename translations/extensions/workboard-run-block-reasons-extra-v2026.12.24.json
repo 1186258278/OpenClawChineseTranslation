@@ -1,0 +1,8 @@
+{
+  "file": "extensions/workboard/src/store.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Run exceeded the card max runtime.": "运行已超过卡片的最长运行时间。",
+    "Claim expired without a recent heartbeat.": "认领已过期，且没有最近的心跳。"
+  }
+}

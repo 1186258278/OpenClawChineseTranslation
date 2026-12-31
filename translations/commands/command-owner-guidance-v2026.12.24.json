@@ -1,0 +1,10 @@
+{
+  "file": "src/commands/doctor-command-owner.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "If this browser needs administrator access, open Settings > Profile > Your access > Request admin, then run its displayed ${formatRecoveryCommand(\"openclaw devices approve <requestId>\")} command on the Gateway host.": "如果此浏览器需要管理员权限，请打开“设置 > 个人资料 > 你的访问权限 > 请求管理员权限”，然后在网关主机上运行其中显示的 ${formatRecoveryCommand(\"openclaw devices approve <requestId>\")} 命令。",
+    "For external channels, run ${formatRecoveryCommand(\"openclaw channels add\")} and complete a channel's setup to choose your operator account, including servers and groups without DM pairing.": "对于外部渠道，请运行 ${formatRecoveryCommand(\"openclaw channels add\")} 并完成渠道设置，以选择操作员账户；没有私信配对的服务器和群组也包括在内。",
+    "For CLI channel pairing, run ${formatRecoveryCommand(\"openclaw pairing approve <channel> <code> --owner\")} to set the first owner, only when no command owner is configured.": "对于 CLI 渠道配对，仅在尚未配置命令所有者时，运行 ${formatRecoveryCommand(\"openclaw pairing approve <channel> <code> --owner\")} 设置第一位所有者。",
+    "For an existing channel sender, set commands.ownerAllowFrom to your channel user id, for example ${formatCommandOwnerExample()}": "对于现有渠道发送者，请将 commands.ownerAllowFrom 设为你的渠道用户 ID，例如 ${formatCommandOwnerExample()}"
+  }
+}

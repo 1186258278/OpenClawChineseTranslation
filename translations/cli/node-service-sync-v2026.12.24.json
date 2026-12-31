@@ -1,0 +1,22 @@
+{
+  "file": "src/cli/node-cli/daemon.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "set CF_ACCESS_CLIENT_ID and CF_ACCESS_CLIENT_SECRET in this shell, then ": "请先在当前 shell 中设置 CF_ACCESS_CLIENT_ID 和 CF_ACCESS_CLIENT_SECRET，然后",
+    "The node service reads its config from ${serviceConfig}, but this shell uses ${shellConfig}. The service was not changed.": "节点服务从 ${serviceConfig} 读取配置，但当前 shell 使用 ${shellConfig}。服务未作更改。",
+    "To keep the service's config, ": "要保留服务的配置，请",
+    "run $env:OPENCLAW_CONFIG_PATH = ": "在 PowerShell 中运行 $env:OPENCLAW_CONFIG_PATH = ",
+    " in PowerShell, or set \"OPENCLAW_CONFIG_PATH=": "，或在命令提示符中设置 \"OPENCLAW_CONFIG_PATH=",
+    "in Command Prompt,": "”，",
+    " and run the command again. Set it the same way when you change the node's settings, such as with ": "，然后再次运行该命令。更改节点设置时也请使用相同方式，例如执行 ",
+    "To use ${shellConfig} instead, ${cloudflare}run ${formatCliCommand(\"openclaw node uninstall\")}. Once that succeeds, run ${formatCliCommand(\"openclaw node install\")}": "若要改用 ${shellConfig}，${cloudflare}请运行 ${formatCliCommand(\"openclaw node uninstall\")}。成功后再运行 ${formatCliCommand(\"openclaw node install\")}",
+    ". If OPENCLAW_CONFIG_PATH is set in a file the service reads, such as node.systemd.env or .env in the state directory, change it there first.": "。如果服务读取的某个文件（例如状态目录中的 node.systemd.env 或 .env）设置了 OPENCLAW_CONFIG_PATH，请先在该文件中修改。",
+    "Set OPENCLAW_WRAPPER to the wrapper to keep using one, or to an empty value to start OpenClaw directly (on Windows a single space, such as set \"OPENCLAW_WRAPPER= \" in Command Prompt), then run ${formatCliCommand(\"openclaw node install --force\")} again.": "请将 OPENCLAW_WRAPPER 设为要继续使用的包装器，或设为空值以直接启动 OpenClaw（Windows 上可设为单个空格，例如在命令提示符中执行 set \"OPENCLAW_WRAPPER= \"），然后再次运行 ${formatCliCommand(\"openclaw node install --force\")}。",
+    "Node service starts through ${launcher}, which could not be identified as a wrapper or an OpenClaw build. ${choose}": "节点服务通过 ${launcher} 启动，但无法将其识别为包装器或 OpenClaw 构建。${choose}",
+    "Node service starts through ${launcher}, which is no longer an executable file. ${choose}": "节点服务通过 ${launcher} 启动，但该文件已不再是可执行文件。${choose}",
+    "Could not read gateway.tls.enabled to choose the node's TLS mode: ${formatErrorMessage(error)}. Fix the config, or pass --tls or --no-tls.": "无法读取 gateway.tls.enabled 来确定节点的 TLS 模式：${formatErrorMessage(error)}。请修正配置，或传入 --tls / --no-tls。",
+    "The node service uses the pairing in ${serviceState}, but this shell uses ${shellState}. The service was not changed.": "节点服务使用 ${serviceState} 中的配对，但当前 shell 使用 ${shellState}。服务未作更改。",
+    "To keep the current pairing, reinstall the node with ${keep.join(\" and \")}.": "要保留当前配对，请使用 ${keep.join(\" 和 \")} 重新安装节点。",
+    "To use ${shellState} instead, pair a node from this shell if it has none. If the Gateway uses Cloudflare Access, set its variables in this shell. Then run ${formatCliCommand(\"openclaw node uninstall\")}. Once that succeeds, run ${formatCliCommand(\"openclaw node install\")}.": "若要改用 ${shellState}，请在此 shell 中配对节点（如果尚未配对）。如果网关使用 Cloudflare Access，请在该 shell 中设置其变量。然后运行 ${formatCliCommand(\"openclaw node uninstall\")}，成功后再运行 ${formatCliCommand(\"openclaw node install\")}。"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "file": "src/cli/plugins-cli.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    ".option(\"--directory <path>\", \"Output directory\", (value) => {": ".option(\"--directory <path>\", \"输出目录\", (value) => {",
+    "throw new InvalidArgumentError(\"Output directory must not be empty.\")": "throw new InvalidArgumentError(\"输出目录不能为空。\")"
+  }
+}

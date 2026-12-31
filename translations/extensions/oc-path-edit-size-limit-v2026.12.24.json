@@ -1,0 +1,7 @@
+{
+  "file": "extensions/oc-path/src/cli.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Edit would produce ${byteLength} bytes, exceeding the ${MAX_OC_PATH_INPUT_BYTES}-byte file limit. Use a smaller value or split the file and try again.": "此次编辑会产生 ${byteLength} 字节，超过 ${MAX_OC_PATH_INPUT_BYTES} 字节的文件上限。请使用更小的值，或将文件拆分后重试。"
+  }
+}

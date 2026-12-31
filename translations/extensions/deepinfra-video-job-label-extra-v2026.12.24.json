@@ -1,0 +1,7 @@
+{
+  "file": "extensions/deepinfra/video-generation-provider.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "DeepInfra video generation job ${jobId}": "DeepInfra 视频生成任务 ${jobId}"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/doctor-web-fetch-proxy.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "- Inspect the proxy configuration: ${formatRecoveryCommand(\"openclaw config get proxy\", env)}": "- 检查代理配置：${formatRecoveryCommand(\"openclaw config get proxy\", env)}",
+    "- Apply the change: ${formatRecoveryCommand(\"openclaw gateway restart\", env)}": "- 应用更改：${formatRecoveryCommand(\"openclaw gateway restart\", env)}"
+  }
+}

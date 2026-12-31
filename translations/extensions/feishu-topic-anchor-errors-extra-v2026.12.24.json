@@ -1,0 +1,8 @@
+{
+  "file": "extensions/feishu/src/topic-anchors.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Feishu topic lookup failed": "飞书话题查询失败",
+    "Feishu could not verify a reply message in the requested chat and topic. Open the topic and reply to an available message there.": "飞书无法在所请求的聊天和话题中验证回复消息。请打开该话题，并回复其中一条可用消息。"
+  }
+}

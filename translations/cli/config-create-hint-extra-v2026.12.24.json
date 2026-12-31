@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/config-cli.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "`Create one with ${formatRecoveryCommand(\"openclaw onboard\")} or run ${formatRecoveryCommand(\"openclaw doctor --fix\")}.`": "`请先使用 ${formatRecoveryCommand(\"openclaw onboard\")} 创建配置，或运行 ${formatRecoveryCommand(\"openclaw doctor --fix\")}。`"
+  }
+}

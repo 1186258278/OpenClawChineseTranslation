@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/doctor/shared/allowlist-policy-repair.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    " Restored senders can now also use native commands in groups, unless your command or group settings block them. To remove someone, delete their ID here, and have the owner send /allowlist remove dm <ID> --store --channel telegram --account ${normalizedAccountId} (needs commands.config: true and configWrites not turned off). Without that command, their saved pairing stays: Doctor can add them again, and private chats with their own dmPolicy \"pairing\" still let them in.": " 恢复后的发送者现在也可以在群组中使用原生命令，除非你的命令或群组设置禁止这样做。若要移除某人，请在此处删除其 ID，并让所有者运行 /allowlist remove dm <ID> --store --channel telegram --account ${normalizedAccountId}（需要 commands.config: true 且未关闭 configWrites）。如果不运行该命令，其已保存的配对仍会保留：Doctor 可以再次添加他们，而采用各自 dmPolicy \"pairing\" 的私聊仍会允许他们进入。",
+    " Before you empty this list, restrict accounts with dmPolicy \"open\" or \"*\" in their own allowFrom, or they can let everyone in.": " 清空此列表前，请在各自允许账户的 allowFrom 中限制使用 dmPolicy \"open\" 或 \"*\" 的账户，否则他们可能会允许所有人进入。"
+  }
+}

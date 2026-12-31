@@ -1,0 +1,11 @@
+{
+  "file": "extensions/reef/src/flow.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Your friend’s Reef rejected this message.": "你朋友的 Reef 拒绝了此消息。",
+    "Not sent. Reef’s review list is full. Contact your friend another way.": "未发送。你朋友的 Reef 审核列表已满，请通过其他方式联系对方。",
+    "Reef couldn’t confirm the send. Check with your friend before sending again.": "Reef 无法确认消息已发送。再次发送前请先向朋友确认。",
+    "Not sent. Reef couldn’t finish the safety check. Approve again to retry.": "未发送。Reef 未能完成安全检查，请再次批准以重试。",
+    "Reef couldn’t confirm the send. Check the pending reviews before trying again.": "Reef 无法确认消息已发送。重试前请检查待审核项目。"
+  }
+}

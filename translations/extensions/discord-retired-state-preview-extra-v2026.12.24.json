@@ -1,0 +1,8 @@
+{
+  "file": "extensions/discord/src/monitor/retired-state-migration.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Discord retired model preferences and thread bindings": "Discord 已弃用的模型偏好和线程绑定",
+    "Discord: move files from before July 2026 that OpenClaw no longer reads to ${resolveKeptDirectory(input)}: ${files.join(\", \")}.": "Discord：将 OpenClaw 不再读取的 2026 年 7 月之前的文件移至 ${resolveKeptDirectory(input)}：${files.join(\", \")}。"
+  }
+}

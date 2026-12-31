@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/backup-git.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "--ref must not be blank": "--ref 不能为空"
+  }
+}

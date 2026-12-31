@@ -1,0 +1,8 @@
+{
+  "file": "extensions/knowledge/src/memory-switch.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Couldn’t save memory import progress: ${error instanceof Error ? error.name : \"Error\"}": "无法保存记忆导入进度：${error instanceof Error ? error.name : \"Error\"}",
+    "Couldn’t load memory import progress: ${error instanceof Error ? error.name : \"Error\"}": "无法加载记忆导入进度：${error instanceof Error ? error.name : \"Error\"}"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "file": "extensions/reef/src/commands.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "This Reef review is no longer pending.": "此 Reef 审核已不再处于待处理状态。",
+    "Reef sent the message.": "Reef 已发送该消息。"
+  }
+}

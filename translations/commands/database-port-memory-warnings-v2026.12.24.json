@@ -1,0 +1,9 @@
+{
+  "file": "src/commands/doctor-database-port-memory.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Store ${target.path} belongs to agent ${target.agentId}, but openclaw memory index cannot reach it, so it was not indexed.": "存储 ${target.path} 属于智能体 ${target.agentId}，但 openclaw memory index 无法访问它，因此未建立索引。",
+    "Agent ${target.agentId} is not configured, so its store was not indexed. To index it, configure ${target.agentId} again, then run openclaw memory index --agent ${target.agentId}.": "智能体 ${target.agentId} 尚未配置，因此其存储未建立索引。若要建立索引，请重新配置 ${target.agentId}，然后运行 openclaw memory index --agent ${target.agentId}。",
+    "${reason} Store ${target.path} was not confirmed as a configured agent's current store, so it was not indexed. Release offline ownership by stopping the Gateway or other OpenClaw command using this state directory, then check the active index with openclaw memory status before retrying.": "${reason} 无法确认存储 ${target.path} 是某个已配置智能体当前的存储，因此未建立索引。请停止网关或使用此状态目录的其他 OpenClaw 命令，以释放离线所有权；然后用 openclaw memory status 检查活动索引，再重试。"
+  }
+}

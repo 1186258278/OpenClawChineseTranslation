@@ -1,0 +1,7 @@
+{
+  "file": "extensions/codex/src/app-server/native-subagent-assignment-store.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "OpenClaw couldn’t deliver a background task’s result and has stopped retrying. Check the helper’s chat in Codex. Not sure which one? Ask an admin to check the Gateway logs at the time of this notice.": "OpenClaw 无法投递一项后台任务的结果，已停止重试。请查看 Codex 中该助手任务的聊天。如果无法确定是哪一个，请让管理员检查出现此通知时的网关日志。"
+  }
+}

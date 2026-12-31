@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/onboard-non-interactive/local.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Gateway service install did not complete successfully.": "网关服务安装未成功完成。",
+    "Run \\`${formatCliCommand(\"openclaw gateway status --deep\")}\\` for more detail.": "运行 \\`${formatCliCommand(\"openclaw gateway status --deep\")}\\` 查看更多详情。"
+  }
+}

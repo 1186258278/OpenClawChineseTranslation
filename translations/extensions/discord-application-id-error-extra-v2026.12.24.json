@@ -1,0 +1,7 @@
+{
+  "file": "extensions/discord/src/monitor/provider.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Failed to resolve Discord application id: ${probeError}": "无法解析 Discord 应用 ID：${probeError}"
+  }
+}

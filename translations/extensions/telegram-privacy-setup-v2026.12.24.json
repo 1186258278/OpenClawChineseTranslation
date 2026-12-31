@@ -1,0 +1,8 @@
+{
+  "file": "extensions/telegram/src/setup-surface.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Let ${botName} receive every message in all its groups? (Telegram privacy mode is ${current ? \"off\" : \"on\"})": "是否允许 ${botName} 接收其在所有群组中的每条消息？（Telegram 隐私模式当前为${current ? \"关闭\" : \"开启\"}）",
+    "Telegram privacy mode is now ${readAll ? \"off\" : \"on\"} for ${botName}. If group messages do not follow the change, remove and re-add the bot.": "${botName} 的 Telegram 隐私模式现已${readAll ? \"关闭\" : \"开启\"}。如果群组消息未遵循此更改，请移除并重新添加机器人。"
+  }
+}

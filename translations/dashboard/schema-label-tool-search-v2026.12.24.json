@@ -1,0 +1,7 @@
+{
+  "file": "src/config/schema.labels.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "  \"agents.entries.*.tools.toolSearch\": \"Agent Tool Search\"": "  \"agents.entries.*.tools.toolSearch\": \"智能体工具搜索\""
+  }
+}

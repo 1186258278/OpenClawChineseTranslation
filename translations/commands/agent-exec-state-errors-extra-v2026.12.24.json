@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/agent-exec.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "The temporary agent state path no longer identifies the allocated directory. Inspect the new directory before retrying the command.": "临时智能体状态路径已无法标识原先分配的目录。请先检查新目录，再重试命令。",
+    "Agent exec cleanup failed: ${formatErrorMessage(cleanupError)}": "智能体 exec 清理失败：${formatErrorMessage(cleanupError)}"
+  }
+}

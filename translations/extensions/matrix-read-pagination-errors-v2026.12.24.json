@@ -1,0 +1,8 @@
+{
+  "file": "extensions/matrix/src/tool-actions.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Matrix read accepts pageToken or before/after, not both.": "Matrix 读取只接受 pageToken 或 before/after，不能同时传入两者。",
+    "Matrix read pageToken must be the nextPageToken from a previous read. To page with a raw nextBatch, pass it as before for older messages or after for newer messages.": "Matrix 读取的 pageToken 必须是上一次读取返回的 nextPageToken。若要通过原始 nextBatch 分页，请按消息新旧将其作为 before（更早的消息）或 after（更新的消息）传入。"
+  }
+}

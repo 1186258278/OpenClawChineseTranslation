@@ -1,0 +1,8 @@
+{
+  "file": "src/commands/doctor-completion.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Run ${doctorFix} to upgrade to cached completion.": "运行 ${doctorFix} 升级到缓存补全。",
+    "Run ${formatCompletionHint(\"openclaw completion --write-state\")} or ${doctorFix} to regenerate ${status.cachePath}.": "运行 ${formatCompletionHint(\"openclaw completion --write-state\")} 或 ${doctorFix} 重新生成 ${status.cachePath}。"
+  }
+}

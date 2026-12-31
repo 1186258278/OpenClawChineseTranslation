@@ -1,0 +1,10 @@
+{
+  "file": "src/commands/node-runtime-diagnostics.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "If you set the Gateway port with `--port` at install time, include `--port <existing-port>` in either command below to keep that port. Reinstalling can start a stopped or unloaded service and restore automatic startup at login or boot, even if you disabled it. Use either command only if you want the managed Gateway running now and starting automatically.": "如果安装时使用 `--port` 设置了网关端口，请在下面任一命令中包含 `--port <existing-port>` 以保留该端口。重新安装可能会启动已停止或未加载的服务，并恢复登录或启动时的自动运行，即使你之前已禁用。仅当你希望受管网关立即运行并自动启动时，才使用其中任一命令。",
+    "If you pinned the managed Gateway runtime, update the pin to the upgraded Node with \\`${formatRecoveryCommand('openclaw gateway install --runtime-path \"<absolute-path-to-node>\"', env)}\\`.": "如果已固定受管网关运行时，请使用 \\`${formatRecoveryCommand('openclaw gateway install --runtime-path \"<absolute-path-to-node>\"', env)}\\` 将固定项更新为升级后的 Node。",
+    "If the runtime is unpinned, run \\`${formatRecoveryCommand(\"openclaw gateway install --runtime node\", env)}\\` to select Node again and restart the service. If Doctor still reports the old version, use the pin command above.": "如果运行时未固定，请运行 \\`${formatRecoveryCommand(\"openclaw gateway install --runtime node\", env)}\\` 重新选择 Node 并重启服务。如果 Doctor 仍报告旧版本，请使用上面的固定命令。",
+    "For an externally managed service, have its deployment owner update the launcher. Compatible older Node remains usable.": "对于外部管理的服务，请让部署负责人更新启动器。兼容的旧版 Node 仍可使用。"
+  }
+}

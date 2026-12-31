@@ -1,0 +1,9 @@
+{
+  "file": "extensions/knowledge/src/service.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Invalid conversation inventory.": "无效的对话清单。",
+    "The conversation plan changed. Start a new run before refilling.": "对话计划已更改。请开始新运行，然后再补充。",
+    "A selected memory file disappeared while checking it. Restore the source before continuing.": "一个已选定的记忆文件在检查时消失。请恢复源文件后再继续。"
+  }
+}

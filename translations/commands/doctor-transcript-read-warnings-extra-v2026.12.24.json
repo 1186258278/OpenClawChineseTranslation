@@ -1,0 +1,9 @@
+{
+  "file": "src/commands/doctor-state-integrity.ts",
+  "description": "v2026.12.24 新增与变更的用户可见文案",
+  "replacements": {
+    "Read at least ${countLabel(lineCount, \"line\")}.": "至少读取了 ${countLabel(lineCount, \"line\")}。",
+    "Line count unknown.": "行数未知。",
+    "- Could not read the main session transcript in full. ${detail}": "- 无法完整读取主会话转录。${detail}"
+  }
+}
