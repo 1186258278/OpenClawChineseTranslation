@@ -1,0 +1,10 @@
+{
+  "file": "src/commands/sandbox.ts",
+  "description": "v2026.12.26 Sandbox 重建确认与参数错误",
+  "replacements": {
+    "This will stop and remove these containers. Continue?": "这将停止并移除这些容器。是否继续？",
+    "${flag} must not be blank.": "${flag} 不能为空。",
+    "Sandbox recreate needs a confirmation answer. Run ${formatCliCommand(`openclaw sandbox list${selected.browser ? \" --browser\" : \"\"}`)} to inspect active runtimes, then confirm in a terminal or add --force to remove them non-interactively.": "Sandbox 重建需要确认答案。请运行 ${formatCliCommand(`openclaw sandbox list${selected.browser ? \" --browser\" : \"\"}`)} 查看活动运行时，然后在终端中确认，或添加 --force 以非交互方式移除它们。",
+    "Cancelled.": "已取消。"
+  }
+}

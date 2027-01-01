@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/mcp-cli.ts",
+  "description": "v2026.12.26 MCP 工具筛选空参数错误",
+  "replacements": {
+    "${label} must not be blank. Use --clear to remove the tool filter, or pass tool names/globs.": "${label} 不能为空。请使用 --clear 移除工具筛选，或传入工具名称或 glob 模式。"
+  }
+}

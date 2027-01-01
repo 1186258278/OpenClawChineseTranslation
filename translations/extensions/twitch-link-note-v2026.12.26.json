@@ -1,0 +1,7 @@
+{
+  "file": "extensions/twitch/src/utils/twitch.ts",
+  "description": "v2026.12.26 Twitch 仅支持链接时的文件提示",
+  "replacements": {
+    "(file not sent because this chat only supports links)": "（此聊天仅支持链接，文件未发送）"
+  }
+}

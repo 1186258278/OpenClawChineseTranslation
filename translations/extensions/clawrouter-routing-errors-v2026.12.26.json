@@ -1,0 +1,7 @@
+{
+  "file": "extensions/clawrouter/index.ts",
+  "description": "v2026.12.26 ClawRouter 路由校验错误",
+  "replacements": {
+    "ClawRouter cannot verify a route for ${ctx.modelId}. Refresh ClawRouter models or select an available model before retrying.": "ClawRouter 无法验证模型 ${ctx.modelId} 的路由。请刷新 ClawRouter 模型，或选择可用模型后重试。"
+  }
+}

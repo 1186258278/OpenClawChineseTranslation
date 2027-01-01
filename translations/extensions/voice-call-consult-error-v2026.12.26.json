@@ -1,0 +1,7 @@
+{
+  "file": "extensions/voice-call/src/webhook/realtime-handler.ts",
+  "description": "v2026.12.26 Voice Call 代理咨询错误",
+  "replacements": {
+    "Agent consultation failed": "代理咨询失败"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "file": "extensions/google/cli-backend-acp-input.ts",
+  "description": "v2026.12.26 Gemini CLI ACP 交互错误",
+  "replacements": {
+    "Gemini CLI rejected the ACP request.": "Gemini CLI 拒绝了 ACP 请求。",
+    "Tool call failed.": "工具调用失败。",
+    "Gemini CLI did not return an ACP session.": "Gemini CLI 未返回 ACP 会话。",
+    "Gemini CLI ended the turn: ${typeof stopReason === \"string\" ? stopReason : \"unknown\"}.": "Gemini CLI 结束了本轮对话：${typeof stopReason === \"string\" ? stopReason : \"unknown\"}。"
+  }
+}

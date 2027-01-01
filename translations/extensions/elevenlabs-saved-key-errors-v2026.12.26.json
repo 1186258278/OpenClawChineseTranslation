@@ -1,0 +1,8 @@
+{
+  "file": "extensions/elevenlabs/speech-provider-factory.ts",
+  "description": "v2026.12.26 ElevenLabs 已保存密钥错误",
+  "replacements": {
+    "ElevenLabs refused your saved API key. Check the key and its remaining quota.": "ElevenLabs 拒绝了已保存的 API 密钥。请检查密钥及其剩余配额。",
+    "ElevenLabs API error with your saved API key": "ElevenLabs API 错误（使用已保存的 API 密钥）"
+  }
+}

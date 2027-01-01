@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/daemon-cli/lifecycle.ts",
+  "description": "v2026.12.26 非托管 Gateway 停止提示",
+  "replacements": {
+    "Gateway stop signal sent to unmanaged process${stopped.length === 1 ? \"\" : \"es\"} on port ${port}: ${formatGatewayPidList(stopped)}.": "已向端口 ${port} 上的非托管进程发送 Gateway 停止信号：${formatGatewayPidList(stopped)}。"
+  }
+}

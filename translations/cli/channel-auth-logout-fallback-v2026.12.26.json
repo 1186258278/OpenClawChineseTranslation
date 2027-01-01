@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/channel-auth.ts",
+  "description": "v2026.12.26 渠道注销回退到本地提示",
+  "replacements": {
+    "The running gateway could not log out ${channelId}/${accountId}, so trying local logout instead: ${formatErrorMessage(error)}": "正在运行的 Gateway 无法注销 ${channelId}/${accountId}，因此改用本地注销：${formatErrorMessage(error)}"
+  }
+}

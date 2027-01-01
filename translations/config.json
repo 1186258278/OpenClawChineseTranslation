@@ -167,7 +167,13 @@
       "cli/update-status-readonly-hints-extra-v2026.12.24.json",
       "cli/update-service-account-more-extra-v2026.12.24.json",
       "cli/webhooks-account-label-extra-v2026.12.24.json",
-      "cli/worktree-filename-error-extra-v2026.12.24.json"
+      "cli/worktree-filename-error-extra-v2026.12.24.json",
+      "cli/channel-auth-logout-fallback-v2026.12.26.json",
+      "cli/connect-first-connection-v2026.12.26.json",
+      "cli/daemon-stop-unmanaged-v2026.12.26.json",
+      "cli/mcp-tool-filter-blank-v2026.12.26.json",
+      "cli/pairing-channel-blank-v2026.12.26.json",
+      "cli/plugins-checksum-blank-v2026.12.26.json"
     ],
     "wizard": [
       "wizard/onboarding.json",
@@ -387,7 +393,10 @@
       "commands/onboard-daemon-failure-hints-extra-v2026.12.24.json",
       "commands/onboard-daemon-auth-block-extra-v2026.12.24.json",
       "commands/session-cleanup-store-label-extra-v2026.12.24.json",
-      "commands/uninstall-dry-run-log-extra-v2026.12.24.json"
+      "commands/uninstall-dry-run-log-extra-v2026.12.24.json",
+      "commands/doctor-startup-service-database-v2026.12.26.json",
+      "commands/configured-plugin-install-hints-v2026.12.26.json",
+      "commands/sandbox-recreate-prompts-v2026.12.26.json"
     ],
     "daemon": [
       "daemon/systemd-hints.json"
@@ -710,7 +719,19 @@
       "extensions/telegram-privacy-saved-config-extra-v2026.12.24.json",
       "extensions/voice-call-runtime-input-extra-v2026.12.24.json",
       "extensions/voice-call-consult-session-extra-v2026.12.24.json",
-      "extensions/workboard-run-block-reasons-extra-v2026.12.24.json"
+      "extensions/workboard-run-block-reasons-extra-v2026.12.24.json",
+      "extensions/acpx-harness-attempt-v2026.12.26.json",
+      "extensions/clawrouter-converse-errors-v2026.12.26.json",
+      "extensions/clawrouter-routing-errors-v2026.12.26.json",
+      "extensions/deepinfra-video-errors-v2026.12.26.json",
+      "extensions/elevenlabs-saved-key-errors-v2026.12.26.json",
+      "extensions/google-cli-backend-acp-errors-v2026.12.26.json",
+      "extensions/irc-link-note-v2026.12.26.json",
+      "extensions/twitch-link-note-v2026.12.26.json",
+      "extensions/memory-core-linked-folder-v2026.12.26.json",
+      "extensions/memory-wiki-agent-selector-v2026.12.26.json",
+      "extensions/voice-call-consult-error-v2026.12.26.json",
+      "extensions/whatsapp-logout-account-v2026.12.26.json"
     ],
     "plugins": [
       "plugins/provider-auth-mode.json",

@@ -1,0 +1,7 @@
+{
+  "file": "extensions/memory-wiki/src/cli.ts",
+  "description": "v2026.12.26 Memory Wiki 无效代理标识",
+  "replacements": {
+    "Invalid --agent id \"${sanitizeTerminalText(requestedAgentId)}\". Use \\`openclaw agents list\\` to see configured agents.": "无效的 --agent 标识 \"${sanitizeTerminalText(requestedAgentId)}\"。请使用 \\`openclaw agents list\\` 查看已配置的代理。"
+  }
+}

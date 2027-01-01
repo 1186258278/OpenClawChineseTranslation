@@ -1,0 +1,7 @@
+{
+  "file": "extensions/deepinfra/video-generation-provider.ts",
+  "description": "v2026.12.26 DeepInfra 视频链接错误",
+  "replacements": {
+    "DeepInfra returned an unusable video link. Try another video model.": "DeepInfra 返回了不可用的视频链接。请尝试其他视频模型。"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/connect-cli.ts",
+  "description": "v2026.12.26 节点首次连接失败提示",
+  "replacements": {
+    "Node did not complete its first connection; service was not installed.": "节点未完成首次连接，因此未安装服务。"
+  }
+}

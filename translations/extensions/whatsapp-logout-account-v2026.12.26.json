@@ -1,0 +1,7 @@
+{
+  "file": "extensions/whatsapp/src/channel.ts",
+  "description": "v2026.12.26 WhatsApp 未配置账户注销提示",
+  "replacements": {
+    "No WhatsApp account ${JSON.stringify(accountId)} is configured, so no saved auth was cleared. Run \\`${formatCliCommand(\"openclaw channels list\")}\\` to see configured account IDs.": "未配置 WhatsApp 账户 ${JSON.stringify(accountId)}，因此未清除已保存的认证信息。请运行 \\`${formatCliCommand(\"openclaw channels list\")}\\` 查看已配置的账户 ID。"
+  }
+}

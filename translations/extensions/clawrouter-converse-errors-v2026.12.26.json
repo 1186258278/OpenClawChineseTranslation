@@ -1,0 +1,8 @@
+{
+  "file": "extensions/clawrouter/converse-stream.ts",
+  "description": "v2026.12.26 ClawRouter Converse 响应错误",
+  "replacements": {
+    "ClawRouter Converse API error": "ClawRouter Converse API 错误",
+    "ClawRouter Converse did not return a complete EventStream response": "ClawRouter Converse 未返回完整的 EventStream 响应"
+  }
+}

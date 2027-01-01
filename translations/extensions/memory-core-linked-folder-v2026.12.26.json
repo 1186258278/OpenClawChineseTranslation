@@ -1,0 +1,7 @@
+{
+  "file": "extensions/memory-core/src/migration/doctor-host-event-sources.ts",
+  "description": "v2026.12.26 Memory Core 链接文件夹迁移错误",
+  "replacements": {
+    "The folder is a link": "该文件夹是链接"
+  }
+}

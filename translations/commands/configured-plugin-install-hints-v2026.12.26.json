@@ -1,0 +1,12 @@
+{
+  "file": "src/commands/doctor/shared/missing-configured-plugin-install.health.ts",
+  "description": "v2026.12.26 Doctor 已配置插件安装修复提示",
+  "replacements": {
+    "Run \\`${doctorFixCommand}\\` to install ${issue.installSpec}.": "运行 \\`${doctorFixCommand}\\` 安装 ${issue.installSpec}。",
+    "fixHintVerb: \"Run\",\n    fixHintSuffix: \"to refresh the configured runtime plugin.\",": "fixHintVerb: \"运行\",\n    fixHintSuffix: \"以刷新已配置的运行时插件。\",",
+    "fixHintVerb: \"Run\",\n    fixHintSuffix: \"to repair the configured plugin install metadata.\",": "fixHintVerb: \"运行\",\n    fixHintSuffix: \"修复已配置的插件安装元数据。\",",
+    "fixHintVerb: \"Rerun\",\n    fixHintSuffix: \"after the package update completes.\",": "fixHintVerb: \"软件包更新完成后，请重新运行\",\n    fixHintSuffix: \"\",",
+    "Run \\`${formatRecoveryCommand(`openclaw plugins install ${installTarget} --force`)}\\` to reinstall the configured plugin package.": "运行 \\`${formatRecoveryCommand(`openclaw plugins install ${installTarget} --force`)}\\` 重新安装已配置的插件包。",
+    "Run \\`${doctorFixCommand}\\` to repair the configured plugin install. An exact reinstall command is unavailable because the install record has no package spec.": "运行 \\`${doctorFixCommand}\\` 修复已配置的插件安装。由于安装记录缺少软件包规格，无法提供精确的重装命令。"
+  }
+}

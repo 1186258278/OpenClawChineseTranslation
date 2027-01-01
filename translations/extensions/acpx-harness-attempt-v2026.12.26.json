@@ -1,0 +1,10 @@
+{
+  "file": "extensions/acpx/src/harness-attempt.ts",
+  "description": "v2026.12.26 ACPX 思考级别与生成失败提示",
+  "replacements": {
+    "Choose one of: ${levels.join(\", \")}.": "请选择以下之一：${levels.join(\", \")}。",
+    "Choose a supported effort.": "请选择受支持的思考级别。",
+    "${params.label} does not offer thinking level ${requestedEffort} for this model. ${hint} Then retry your message.": "${params.label} 暂不支持此模型的思考级别 ${requestedEffort}。${hint} 然后重试消息。",
+    "${params.label} could not finish generating a response after ${generationAttempts} attempts.": "${params.label} 在尝试 ${generationAttempts} 次后仍未能生成回复。"
+  }
+}

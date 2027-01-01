@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/pairing-cli.ts",
+  "description": "v2026.12.26 配对渠道空参数错误",
+  "replacements": {
+    "--channel must not be blank": "--channel 不能为空"
+  }
+}

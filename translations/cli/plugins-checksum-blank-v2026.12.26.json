@@ -1,0 +1,7 @@
+{
+  "file": "src/cli/plugins-cli.ts",
+  "description": "v2026.12.26 插件市场校验和空参数错误",
+  "replacements": {
+    "--expected-sha256 must not be blank.": "--expected-sha256 不能为空。"
+  }
+}

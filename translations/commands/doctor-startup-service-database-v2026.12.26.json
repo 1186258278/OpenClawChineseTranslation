@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/doctor-startup-migration-refusal.ts",
+  "description": "v2026.12.26 服务数据库损坏导致启动拒绝提示",
+  "replacements": {
+    "OpenClaw cannot start: ${formatDamagedServiceDatabase(serviceDatabaseCorruption, serviceDatabaseCorruption.databasePath)}": "OpenClaw 无法启动：${formatDamagedServiceDatabase(serviceDatabaseCorruption, serviceDatabaseCorruption.databasePath)}"
+  }
+}

@@ -2,7 +2,9 @@
   "file": "extensions/telegram/src/bot-message-dispatch-progress.ts",
   "description": "Telegram 最终消息投递失败提示（v2026.10.2）",
   "replacements": {
-    "\"I couldn't deliver my reply because of a network problem. Please ask again.\"": "\"由于网络问题，无法投递回复。请重试。\"",
-    "\"I couldn't deliver my reply. Please ask again.\"": "\"无法投递回复。请重试。\""
+    "I couldn't deliver ${lost} because of a network problem. Please ask again.": "由于网络问题，无法投递${lost}。请重试。",
+    "I couldn't deliver ${lost}. Please ask again.": "无法投递${lost}。请重试。",
+    "\"one of my replies\"": "\"其中一条回复\"",
+    "\"my reply\"": "\"我的回复\""
   }
 }
