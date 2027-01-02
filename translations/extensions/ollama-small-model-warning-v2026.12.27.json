@@ -1,0 +1,9 @@
+{
+  "file": "extensions/ollama/src/setup.runtime.ts",
+  "description": "v2026.12.27 Ollama 小模型设置提示",
+  "replacements": {
+    "\"Installed Ollama chat models are too small for this chat.\"": "\"已安装的 Ollama 聊天模型对于此聊天来说规模太小。\"",
+    "\"Setup will use the first installed chat model. Pull a larger chat model before chatting.\"": "\"设置将使用第一个已安装的聊天模型。请先拉取规模更大的聊天模型再开始聊天。\"",
+    "\"Learn more: https://docs.openclaw.ai/providers/ollama/setup\"": "\"了解更多：https://docs.openclaw.ai/providers/ollama/setup\""
+  }
+}

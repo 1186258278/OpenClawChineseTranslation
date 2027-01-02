@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/onboard-guided.ts",
+  "description": "v2026.12.27 引导式设置认证选项不可用提示",
+  "replacements": {
+    "`Auth choice \"${freeStart}\" is not available with this configuration. Run ${formatCliCommand(\"openclaw onboard\")} to choose interactively.`": "`认证选项“${freeStart}”在此配置中不可用。请运行 ${formatCliCommand(\"openclaw onboard\")} 进行交互式选择。`"
+  }
+}

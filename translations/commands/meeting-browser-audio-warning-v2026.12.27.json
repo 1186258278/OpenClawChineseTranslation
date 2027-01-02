@@ -1,0 +1,7 @@
+{
+  "file": "src/meeting-bot/realtime-browser-audio-transport.ts",
+  "description": "v2026.12.27 会议浏览器音频输入失败提示",
+  "replacements": {
+    "`Meeting browser audio input failed (${consecutiveInputErrors}/2): ${formatErrorMessage(error)}`": "`会议浏览器音频输入失败（${consecutiveInputErrors}/2）：${formatErrorMessage(error)}`"
+  }
+}

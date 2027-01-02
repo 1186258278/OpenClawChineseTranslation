@@ -1,0 +1,10 @@
+{
+  "file": "src/system-agent/setup-inference-credentials.ts",
+  "description": "v2026.12.27 免费登录模型校验提示",
+  "replacements": {
+    "`${params.choice.choiceLabel} must return an API key to start free.`": "`${params.choice.choiceLabel} 必须返回 API 密钥才能免费开始。`",
+    "`${choiceLabel} must declare ${resolvedModel} as its starter model.`": "`${choiceLabel} 必须将 ${resolvedModel} 声明为初始模型。`",
+    "`This free sign-in only checks ${modelRef}. To use another model, finish setup, then run openclaw models set.`": "`此免费登录仅检查 ${modelRef}。要使用其他模型，请完成设置，然后运行 openclaw models set。`",
+    "\"This free sign-in must select its free model. Open Models in the Control UI, or run openclaw onboard, and start free there.\"": "\"此免费登录必须选择其免费模型。请在 Control UI 中打开“模型”，或运行 openclaw onboard 并在其中选择免费开始。\""
+  }
+}

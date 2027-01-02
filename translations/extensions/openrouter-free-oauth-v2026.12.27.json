@@ -1,0 +1,10 @@
+{
+  "file": "extensions/openrouter/oauth.ts",
+  "description": "v2026.12.27 OpenRouter 免费模型登录文案",
+  "replacements": {
+    "\"Approve access in your browser and setup continues by itself. If it doesn't, paste the address of the page your browser opened\"": "\"在浏览器中批准访问后，设置会自动继续。如果没有自动继续，请粘贴浏览器打开的页面地址\"",
+    "\"OpenRouter free models\"": "\"OpenRouter 免费模型\"",
+    "\"Browser sign-in, daily limit, messages may be used for training\"": "\"浏览器登录；有每日限额，消息可能用于训练\"",
+    "groupHint: \"OAuth or API key\"": "groupHint: \"OAuth 或 API 密钥\""
+  }
+}

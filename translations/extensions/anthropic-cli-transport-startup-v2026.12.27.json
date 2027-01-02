@@ -1,0 +1,7 @@
+{
+  "file": "extensions/anthropic/cli-transport.ts",
+  "description": "v2026.12.27 Claude CLI 启动中断提示",
+  "replacements": {
+    "\"Claude CLI closed before initialization completed.\"": "\"Claude CLI 在初始化完成前已关闭。\""
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/onboard-remote-gateway.ts",
+  "description": "v2026.12.27 远程设置设备代码提示",
+  "replacements": {
+    "step.title ?? \"Device code\"": "step.title ?? \"设备代码\""
+  }
+}

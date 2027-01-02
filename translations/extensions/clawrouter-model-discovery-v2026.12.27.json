@@ -1,0 +1,10 @@
+{
+  "file": "extensions/clawrouter/index.ts",
+  "description": "v2026.12.27 ClawRouter 模型发现提示",
+  "replacements": {
+    "\"Loading models available to your ClawRouter key…\"": "\"正在加载此 ClawRouter 密钥可用的模型…\"",
+    "\"Could not load ClawRouter models. Check the connection and key, then retry or choose another provider.\"": "\"无法加载 ClawRouter 模型。请检查连接和密钥，然后重试或选择其他提供商。\"",
+    "\"This ClawRouter key has no available chat models. Use a key with chat access or choose another provider.\"": "\"此 ClawRouter 密钥没有可用的聊天模型。请使用具有聊天访问权限的密钥，或选择其他提供商。\"",
+    "message: \"ClawRouter model\"": "message: \"ClawRouter 模型\""
+  }
+}

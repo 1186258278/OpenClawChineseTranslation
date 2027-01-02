@@ -1,0 +1,7 @@
+{
+  "file": "src/agents/agent-command.ts",
+  "description": "v2026.12.27 完成轮次用量上报失败提示",
+  "replacements": {
+    "\"Could not report usage for the completed turn.\"": "\"无法报告已完成轮次的用量。\""
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "file": "src/plugins/provider-login-options.ts",
+  "description": "v2026.12.27 免费模型仅可从设置流程启动提示",
+  "replacements": {
+    "`${choice.choiceLabel} can only be started from setup, which also selects the free model. Run ${formatCliCommand(`openclaw onboard --auth-choice ${choice.choiceId}`)}.`": "`${choice.choiceLabel} 只能从设置流程启动，因为该流程还会选择免费模型。请运行 ${formatCliCommand(`openclaw onboard --auth-choice ${choice.choiceId}`)}。`"
+  }
+}

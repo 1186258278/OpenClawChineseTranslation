@@ -1,0 +1,9 @@
+{
+  "file": "extensions/openai/realtime-quicksilver-delegation-controller.ts",
+  "description": "v2026.12.27 OpenAI 实时后续消息送达提示",
+  "replacements": {
+    "\"OpenAI GPT-Live could not confirm follow-up delivery\"": "\"OpenAI GPT-Live 无法确认后续消息是否送达\"",
+    "\"Tell the user you could not confirm delivery of the follow-up. Check the conversation before retrying. Do not resend it automatically.\"": "\"请告诉用户你无法确认后续消息是否已送达。重试前请检查对话。不要自动重新发送。\"",
+    "\"OpenAI GPT-Live follow-up response failed\"": "\"OpenAI GPT-Live 后续响应失败\""
+  }
+}

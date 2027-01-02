@@ -1,0 +1,7 @@
+{
+  "file": "src/system-agent/setup-inference-turn.ts",
+  "description": "v2026.12.27 设置推理用量限额提示",
+  "replacements": {
+    "\"The model check failed because your usage limit with this provider is used up. Try again after it resets, add credits with the provider, or connect another one.\"": "\"模型检查失败，因为您在此提供商处的用量限额已用完。请在限额重置后重试、向提供商充值，或连接其他提供商。\""
+  }
+}

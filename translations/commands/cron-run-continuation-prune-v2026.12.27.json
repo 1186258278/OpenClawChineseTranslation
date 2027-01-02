@@ -1,0 +1,7 @@
+{
+  "file": "src/cron/session-reaper.ts",
+  "description": "v2026.12.27 定时任务续接清理保护提示",
+  "replacements": {
+    "`Cannot prune cron run continuation while a child or pending work needs ${removal.sessionKey}`": "`当子任务或待处理工作仍需要 ${removal.sessionKey} 时，无法清除定时任务运行续接。`"
+  }
+}

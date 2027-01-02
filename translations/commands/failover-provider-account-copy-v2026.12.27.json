@@ -1,0 +1,10 @@
+{
+  "file": "src/agents/failover/assistant-request-failure-copy.ts",
+  "description": "v2026.12.27 提供商隐私设置与免费额度提示",
+  "replacements": {
+    "return address ? ` at ${address}` : \"\";": "return address ? `（${address}）` : \"\";",
+    "`Your privacy settings with this provider block this model. Change them${addressSuffix(raw) || \" in your provider account\"} and try again, or choose another model.`": "`您的提供商隐私设置阻止了此模型。请更改这些设置${addressSuffix(raw) || \"（提供商账户）\"}后重试，或选择其他模型。`",
+    "`, add credits${addressSuffix(raw)}`": "`，或充值${addressSuffix(raw)}`",
+    "`You have used today's free requests. Try again after the daily limit resets${credits}, or connect another provider.`": "`您今天的免费请求额度已用完。请在每日限额重置后重试${credits}，或连接其他提供商。`"
+  }
+}

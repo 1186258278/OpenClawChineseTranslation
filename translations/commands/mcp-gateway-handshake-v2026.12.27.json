@@ -1,0 +1,10 @@
+{
+  "file": "src/mcp/channel-bridge.ts",
+  "description": "v2026.12.27 MCP Gateway 握手超时提示",
+  "replacements": {
+    "private gatewayEndpoint = \"the configured Gateway\";": "private gatewayEndpoint = \"已配置的 Gateway\";",
+    "`Gateway did not complete its handshake with ${this.gatewayEndpoint} within ${Math.round(this.gatewayReadyTimeoutMs / 1000)}s. `": "`Gateway 未能在 ${Math.round(this.gatewayReadyTimeoutMs / 1000)} 秒内与 ${this.gatewayEndpoint} 完成握手。`",
+    "\"The endpoint accepted the connection but never answered, so tool calls cannot proceed. \"": "\"端点已接受连接，但始终没有响应，因此工具调用无法继续。\"",
+    "\"Run `openclaw gateway status --deep --require-rpc` to inspect Gateway health.\"": "\"请运行 `openclaw gateway status --deep --require-rpc` 检查 Gateway 健康状态。\""
+  }
+}

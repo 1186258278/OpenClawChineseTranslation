@@ -396,7 +396,19 @@
       "commands/uninstall-dry-run-log-extra-v2026.12.24.json",
       "commands/doctor-startup-service-database-v2026.12.26.json",
       "commands/configured-plugin-install-hints-v2026.12.26.json",
-      "commands/sandbox-recreate-prompts-v2026.12.26.json"
+      "commands/sandbox-recreate-prompts-v2026.12.26.json",
+      "commands/failover-provider-account-copy-v2026.12.27.json",
+      "commands/mcp-gateway-handshake-v2026.12.27.json",
+      "commands/meeting-browser-audio-warning-v2026.12.27.json",
+      "commands/provider-login-setup-only-v2026.12.27.json",
+      "commands/setup-inference-free-start-v2026.12.27.json",
+      "commands/setup-inference-usage-limit-v2026.12.27.json",
+      "commands/onboard-guided-free-start-v2026.12.27.json",
+      "commands/onboard-free-start-options-v2026.12.27.json",
+      "commands/remote-onboard-device-code-v2026.12.27.json",
+      "commands/agent-usage-report-warning-v2026.12.27.json",
+      "commands/worktree-cleanup-retry-v2026.12.27.json",
+      "commands/cron-run-continuation-prune-v2026.12.27.json"
     ],
     "daemon": [
       "daemon/systemd-hints.json"
@@ -731,7 +743,13 @@
       "extensions/memory-core-linked-folder-v2026.12.26.json",
       "extensions/memory-wiki-agent-selector-v2026.12.26.json",
       "extensions/voice-call-consult-error-v2026.12.26.json",
-      "extensions/whatsapp-logout-account-v2026.12.26.json"
+      "extensions/whatsapp-logout-account-v2026.12.26.json",
+      "extensions/anthropic-cli-transport-startup-v2026.12.27.json",
+      "extensions/clawrouter-model-discovery-v2026.12.27.json",
+      "extensions/ollama-small-model-warning-v2026.12.27.json",
+      "extensions/openai-realtime-follow-up-copy-v2026.12.27.json",
+      "extensions/openrouter-free-oauth-v2026.12.27.json",
+      "extensions/openrouter-free-auth-manifest-v2026.12.27.json"
     ],
     "plugins": [
       "plugins/provider-auth-mode.json",

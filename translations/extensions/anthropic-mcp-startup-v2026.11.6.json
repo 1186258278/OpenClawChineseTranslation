@@ -1,7 +1,10 @@
 {
   "file": "extensions/anthropic/cli.runtime.ts",
-  "description": "Claude Code 启动时 OpenClaw MCP 未连接提示",
+  "description": "Claude MCP 启动、重试连接与 CLI 启动中断提示",
   "replacements": {
-    "`Claude Code started without the OpenClaw MCP server (status ${String(openClawServer.status)}). The CLI process was retired; retry the request to start a fresh process.`": "`Claude Code 启动时未连接 OpenClaw MCP 服务器（状态：${String(openClawServer.status)}）。CLI 进程已退出；请重试请求以启动新进程。`"
+    "`Claude Code started without the OpenClaw MCP server (status ${status}). The CLI process was retired; retry the request to start a fresh process.`": "`Claude Code 启动时未连接 OpenClaw MCP 服务器（状态：${status}）。CLI 进程已退出；请重试请求以启动新进程。`",
+    "`Claude Code could not connect to the OpenClaw MCP server${attempts} (status ${status}). Your message was not sent. Resend it when the connection is available.`": "`Claude Code 无法连接到 OpenClaw MCP 服务器${attempts}（状态：${status}）。你的消息尚未发送。请在连接可用时重新发送。`",
+    "const attempts = attempt === 2 ? \" after two attempts\" : \"\";": "const attempts = attempt === 2 ? \"，已尝试两次\" : \"\";",
+    "\"Claude CLI closed during startup.\"": "\"Claude CLI 在启动期间已关闭。\""
   }
 }

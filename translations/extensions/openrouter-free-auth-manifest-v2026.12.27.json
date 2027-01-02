@@ -1,0 +1,9 @@
+{
+  "file": "extensions/openrouter/openclaw.plugin.json",
+  "description": "v2026.12.27 OpenRouter 免费模型向导清单",
+  "replacements": {
+    "\"choiceLabel\": \"OpenRouter free models\"": "\"choiceLabel\": \"OpenRouter 免费模型\"",
+    "\"choiceHint\": \"Browser sign-in, daily limit, messages may be used for training\"": "\"choiceHint\": \"浏览器登录；有每日限额，消息可能用于训练\"",
+    "\"groupHint\": \"OAuth or API key\"": "\"groupHint\": \"OAuth 或 API 密钥\""
+  }
+}

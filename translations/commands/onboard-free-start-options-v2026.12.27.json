@@ -1,0 +1,7 @@
+{
+  "file": "src/commands/onboard.ts",
+  "description": "v2026.12.27 免费开始与经典设置选项冲突提示",
+  "replacements": {
+    "`--auth-choice ${normalizedOpts.authChoice} uses guided setup. Remove options that need classic setup, such as --classic, --mode, or --skip-channels.`": "`--auth-choice ${normalizedOpts.authChoice} 使用引导式设置。请移除需要经典设置的选项，例如 --classic、--mode 或 --skip-channels。`"
+  }
+}

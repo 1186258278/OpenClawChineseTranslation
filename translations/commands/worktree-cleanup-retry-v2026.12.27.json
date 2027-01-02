@@ -1,0 +1,7 @@
+{
+  "file": "src/agents/worktrees/run-lease.ts",
+  "description": "v2026.12.27 工作树清理重试失败提示",
+  "replacements": {
+    "`Worktree ${cleanup.id} cleanup retry failed: ${errorMessage(error)}`": "`工作树 ${cleanup.id} 清理重试失败：${errorMessage(error)}`"
+  }
+}
